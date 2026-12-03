@@ -1,6 +1,72 @@
 {
-  "updated_at": "2026-12-03T20:04:34.870Z",
+  "updated_at": "2026-12-03T20:20:24.512Z",
   "items": [
+    {
+      "id": "alecrim-re-comporta-woods-nov-2026",
+      "lang": "PT",
+      "category": "Hotels",
+      "region": "Alentejo",
+      "title": "Alecrim RE investe 50M€ em empreendimento turístico na Comporta operado pelo Independente Hotels",
+      "summary": "A promotora imobiliária Alecrim Real Estate avançou com um investimento de 50 milhões de euros para erguer o Independente Comporta Woods na Comporta. O novo resort de luxo contará com 66 villas exclusivas integradas na natureza e gestão a cargo do grupo Independente Hotels, visando o segmento VIP que procura privacidade e sustentabilidade.",
+      "source_name": "TNews",
+      "source_url": "https://tnews.pt/alecrim-re-investe-50m-em-empreendimento-turistico-na-comporta-operado-pelo-independente-hotels/",
+      "published_at": "2026-12-03T20:20:24.512Z"
+    },
+    {
+      "id": "vitor-matos-chef-do-ano-boa-cama-abr-2026",
+      "lang": "PT",
+      "category": "Restaurants & Bars",
+      "region": "Porto",
+      "title": "Prémios Guia Boa Cama Boa Mesa: Vítor Matos é o Chef do Ano 2026",
+      "summary": "O aclamado chef Vítor Matos foi coroado Chef do Ano 2026 na prestigiada cerimónia do Guia Boa Cama Boa Mesa, realizada no Terminal de Cruzeiros do Porto de Leixões. A distinção reforça o brilhantismo do seu restaurante Antiqvvm no Porto, consolidando a alta gastronomia nortenha no panorama internacional de luxo.",
+      "source_name": "Marketeer",
+      "source_url": "https://marketeer.sapo.pt/premios-guia-boa-cama-boa-mesa-2026-estes-sao-os-melhores-restaurantes-e-alojamentos-em-portugal/",
+      "published_at": "2026-12-03T20:20:24.512Z"
+    },
+    {
+      "id": "porto-winter-routes-ana-oct-2026",
+      "lang": "PT",
+      "category": "Flights",
+      "region": "Porto",
+      "title": "Aeroporto do Porto com 24 novas rotas na programação de inverno",
+      "summary": "O Aeroporto Francisco Sá Carneiro reforçou significativamente a sua conectividade global para a temporada de inverno, introduzindo 24 novas opções e mantendo ligações transatlânticas de longo curso a Nova Iorque e Boston. Esta expansão estratégica reduz a sazonalidade e facilita o acesso direto de viajantes de luxo ao norte de Portugal.",
+      "source_name": "ANA Aeroportos de Portugal",
+      "source_url": "https://www.aeroportoporto.pt/pt/opo/aeroporto-e-municipio/noticias/aeroporto-do-porto-com-24-novas-rotas-na-programacao-de-inverno",
+      "published_at": "2026-12-03T20:20:24.512Z"
+    },
+    {
+      "id": "nav-portugal-lisbon-departures-nov-2026",
+      "lang": "PT",
+      "category": "Flights",
+      "region": "Lisboa",
+      "title": "NAV Portugal altera rotas de descolagem para norte do aeroporto de Lisboa",
+      "summary": "A NAV Portugal implementou novos procedimentos de descolagem a norte no Aeroporto Humberto Delgado, encurtando a trajetória inicial e otimizando o fluxo de tráfego aéreo. A medida moderniza a gestão do espaço aéreo da capital e otimiza a eficiência operacional para as companhias de aviação executiva e comercial.",
+      "source_name": "Jornal de Negócios",
+      "source_url": "https://www.jornaldenegocios.pt/empresas/detalhe/nav-portugal-altera-rotas-de-descolagem-para-norte-do-aeroporto-de-lisboa",
+      "published_at": "2026-12-03T20:20:24.512Z"
+    },
+    {
+      "id": "tivoli-kopke-porto-gaia-launch-2026",
+      "lang": "EN",
+      "category": "Hotels",
+      "region": "Porto",
+      "title": "Tivoli Kopke Porto Gaia Hotel Brings Historic Port Wine Heritage to Luxury Hospitality",
+      "summary": "Born from a partnership between Tivoli Hotels & Resorts and historic Port house Kopke, this new five-star property transforms ancient Gaia wine cellars into an elite riverside sanctuary. Featuring culinary direction by chef Nacho Manzano and exclusive wine-infused spa rituals, it offers high-end travelers an unmatched destination experience.",
+      "source_name": "NiT",
+      "source_url": "https://nit.pt/hototeis/os-novos-e-luxuosos-hoteis-que-vao-abrir-em-portugal-este-ano",
+      "published_at": "2026-12-03T20:20:24.512Z"
+    },
+    {
+      "id": "guia-boa-cama-boa-mesa-platina-apr-2026",
+      "lang": "PT",
+      "category": "Experiences",
+      "region": "Portugal",
+      "title": "Guia Boa Cama Boa Mesa distingue excelência da gastronomia e hotelaria nacionais com Chaves e Garfos de Platina",
+      "summary": "A edição de 2026 do Guia Boa Cama Boa Mesa galardoou o topo da hospitalidade portuguesa, distinguindo com Chaves de Platina refúgios de elite como o Six Senses Douro Valley e a Herdade da Malhadinha Nova. O diretório reafirma o estatuto de Portugal como um dos destinos mais sofisticados do mundo para turismo de autor.",
+      "source_name": "Magazine de Negócios AHRESP",
+      "source_url": "https://ahresp.com/2026/04/premios-boa-cama-boa-mesa-2026-distinguem-excelencia-da-gastronomia-e-hotelaria-nacionais/",
+      "published_at": "2026-12-03T20:20:24.512Z"
+    },
     {
       "id": "six-senses-lisbon-opening-2026",
       "category": "Hotels",
