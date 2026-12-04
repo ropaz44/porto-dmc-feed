@@ -1,6 +1,72 @@
 {
-  "updated_at": "2026-12-03T20:20:24.512Z",
+  "updated_at": "2026-12-04T16:15:23.659Z",
   "items": [
+    {
+      "id": "hyatt-andaz-lisbon-opening-2026",
+      "lang": "PT",
+      "category": "Hotels",
+      "region": "Lisboa",
+      "title": "Andaz Lisbon: O primeiro verdadeiro hotel de luxo e lifestyle abre na capital",
+      "summary": "A Hyatt inaugurou o aguardado Andaz Lisbon, contando com 170 quartos de alta gama e um sofisticado rooftop com vista panorâmica. Esta abertura marca a chegada da marca de luxo e lifestyle da rede a Portugal, reforçando a oferta de alto padrão para viajantes VIP.",
+      "source_name": "TNews",
+      "source_url": "https://tnews.pt/hyatt-preve-abrir-tres-novos-hoteis-em-portugal-nos-proximos-dois-anos/",
+      "published_at": "2026-12-04T16:15:23.659Z"
+    },
+    {
+      "id": "michelin-keys-portugal-september-2026",
+      "lang": "PT",
+      "category": "Hotels",
+      "region": "Portugal",
+      "title": "Guia Michelin distingue novos hotéis em Portugal com Chaves de Excelência",
+      "summary": "O Guia Michelin revelou a sua prestigiada seleção de Chaves para a hotelaria nacional, destacando novas unidades de referência de norte a sul do país. A distinção premeia o design excecional, a arquitetura e a autenticidade, elevando o perfil de Portugal no turismo de luxo global.",
+      "source_name": "NiT",
+      "source_url": "https://www.nit.pt/fora-de-casa/hoteis/portugal-tem-16-novos-hoteis-com-chaves-michelin-e-cinco-sao-no-porto",
+      "published_at": "2026-12-04T16:15:23.659Z"
+    },
+    {
+      "id": "voco-the-seven-lisbon-2026",
+      "lang": "PT",
+      "category": "Hotels",
+      "region": "Lisboa",
+      "title": "IHG traz a marca premium voco para o coração de Lisboa com a abertura do The 7",
+      "summary": "A IHG Hotels & Resorts concretizou a estreia da marca premium voco na capital através da reconversão do histórico edifício na Rua Áurea. O projeto combina um design contemporâneo e acolhedor com o conforto ideal para estadias executivas e de lazer de alto nível.",
+      "source_name": "TNews",
+      "source_url": "https://tnews.pt/lisboa-recebe-primeiro-hotel-voco-em-2026/",
+      "published_at": "2026-12-04T16:15:23.659Z"
+    },
+    {
+      "id": "ana-porto-winter-routes-2026",
+      "lang": "PT",
+      "category": "Flights",
+      "region": "Porto",
+      "title": "Aeroporto do Porto reforça conectividade global com 24 novas rotas e extensões de inverno",
+      "summary": "A ANA Aeroportos de Portugal anunciou uma programação robusta para o Aeroporto Francisco Sá Carneiro, destacando-se a manutenção de ligações transatlânticas e de médio curso durante todo o ano. Esta dinamização reduz a sazonalidade e consolida o Norte como porta de entrada de eleição para o turismo norte-americano.",
+      "source_name": "TNews",
+      "source_url": "https://tnews.pt/aeroporto-do-porto-soma-24-rotas-a-programacao-de-inverno/",
+      "published_at": "2026-12-04T16:15:23.659Z"
+    },
+    {
+      "id": "tap-porto-terceira-praia-2026",
+      "lang": "PT",
+      "category": "Flights",
+      "region": "Porto",
+      "title": "TAP Air Portugal expande ligações internacionais e insulares a partir do Porto",
+      "summary": "A TAP inaugurou novas rotas diretas a partir do Porto com destino à ilha Terceira e à cidade da Praia, reforçando simultaneamente a ligação a Boston para um formato anual. A estratégia consolida o aeroporto nortenho como um eixo fundamental para voos de longo curso e intercontinentais.",
+      "source_name": "TNews",
+      "source_url": "https://tnews.pt/tap-reforca-aposta-no-porto-com-novas-rotas-para-a-terceira-e-cidade-da-praia/",
+      "published_at": "2026-12-04T16:15:23.659Z"
+    },
+    {
+      "id": "westjet-lisboa-halifax-2026",
+      "lang": "PT",
+      "category": "Flights",
+      "region": "Lisboa",
+      "title": "WestJet estreia nova rota direta entre Lisboa e o Canadá com voos semanais",
+      "summary": "A companhia aérea canadiana WestJet iniciou a sua operação em território nacional com uma nova ligação entre Lisboa e Halifax. A rota amplia o leque de opções transatlânticas para passageiros executivos e turistas que procuram conveniência entre a América do Norte e Portugal.",
+      "source_name": "TNews",
+      "source_url": "https://tnews.pt/novas-ligacoes-aereas-chegam-a-portugal-em-2026-saiba-quais-sao/",
+      "published_at": "2026-12-04T16:15:23.659Z"
+    },
     {
       "id": "alecrim-re-comporta-woods-nov-2026",
       "lang": "PT",
