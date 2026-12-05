@@ -21,7 +21,7 @@ const todayStr = new Date().toLocaleDateString('en-GB', {
 });
 
 const recentHeadlines = existingItems
-  .slice(0, 50)
+  .slice(0, 60)
   .map(i => i.title || i.title_en)
   .join(' | ');
 
@@ -34,14 +34,14 @@ Search recent Portuguese news (published within the last 14 days, prioritizing t
 
 Cast a wide net across Portugal (equal balance across Porto/North, Douro, Lisbon, Comporta/Alentejo, Algarve, Madeira, and Azores) for:
 1. New hotel openings, luxury/boutique renovations, Michelin Keys/stars, notable restaurant & bar openings, and exclusive cultural/wine/yacht experiences.
-2. Aviation & route news: new flight routes, airline route suspensions/closures, airport/rail strikes, or infrastructure disruptions affecting travelers in Portugal (do not exclude budget airline route cuts/closures—those matter for connectivity).
+2. Aviation & route news: new flight routes, airline route suspensions/closures, airport/rail strikes, or infrastructure disruptions affecting travelers in Portugal (include budget airline route cuts/closures—those matter for connectivity).
 3. Portuguese tourism demand trends, occupancy shifts, or regulatory/tax changes affecting visitors.
 
 Exclude generic non-Portugal international airline financial struggles unless it directly involves TAP, SATA/Azores Airlines, or routes into Portugal.
 Keep each item in its ORIGINAL language ("PT" or "EN"). Do NOT translate.
 Exclude already-covered stories: ${recentHeadlines || 'None'}
 
-Return 6 to 8 items as ONLY valid JSON (no markdown fences):
+Return 5 to 6 items as ONLY valid JSON (no markdown fences):
 {
   "items": [
     {
@@ -60,20 +60,53 @@ Return 6 to 8 items as ONLY valid JSON (no markdown fences):
 `
   },
   {
+    wave: 'Global Prestige Press (BBC, NYT, Condé Nast, FT, NatGeo, Vogue)',
+    prompt: `
+Today's date is ${todayStr}.
+Search major global consumer, luxury, and prestige travel publications (published within the last 30 days) specifically for articles featuring Portugal, Porto, Douro Valley, Lisbon, Comporta, Alentejo, Algarve, Madeira, or Azores.
+
+Prioritize big-name outlets: BBC Travel, The New York Times (Travel / 36 Hours / Style), Condé Nast Traveler (US) & Condé Nast Traveller (UK), Travel + Leisure, Financial Times (HTSI / Travel), Bloomberg Pursuits, National Geographic Traveller, The Guardian Travel, The Telegraph Travel, Vogue, Wall Street Journal, Robb Report, and Afar.
+
+Look for:
+1. Destination spotlights, city guides, "Best Places to Go" rankings, Readers' Choice awards, and luxury hotel/restaurant reviews in Portugal.
+2. High-profile cultural, culinary, wine, or slow-travel features shaping international traveler perception of Portugal.
+
+Keep each item in its ORIGINAL language ("EN"). Do NOT translate.
+Exclude already-covered stories: ${recentHeadlines || 'None'}
+
+Return 5 to 6 items as ONLY valid JSON (no markdown fences):
+{
+  "items": [
+    {
+      "id": "unique-slug",
+      "lang": "EN",
+      "category": "Hotels | Restaurants & Bars | Flights & Routes | Experiences | Trends & Disruptions",
+      "region": "Porto & North | Douro | Lisboa | Alentejo & Comporta | Algarve | Madeira & Azores | Portugal Nationwide",
+      "published_date": "5 Dec 2026",
+      "title": "Headline in original language",
+      "summary": "2 concise sentences explaining what the publication highlighted and why it matters for a luxury Portugal DMC.",
+      "source_name": "Publication Name",
+      "source_url": "Direct URL to article"
+    }
+  ]
+}
+`
+  },
+  {
     wave: 'Americas, Australasia & EU Macro Travel Trends on Portugal',
     prompt: `
 Today's date is ${todayStr}.
-Search recent English-language and international travel/aviation/trend outlets (published within the last 14 days, prioritizing this week) from the **Americas** (US, Canada, Brazil—e.g., Skift, Travel + Leisure, Condé Nast Traveler, Robb Report, Afar, Bloomberg Pursuits, Forbes Travel, Panrotas), **Australasia** (Australia/New Zealand—e.g., Traveller/SMH, Executive Traveller, Karryon, Escape, Australian Financial Review), and **EU travel trend research** (e.g., PhocusWire, ETC/European Travel Commission, World Travel Market, Financial Times HTSI).
+Search recent travel industry, aviation, and consumer trend coverage (published within the last 21 days) from the **Americas** (US, Canada, Brazil—e.g., Skift, Panrotas, Forbes Travel, Globe and Mail), **Australasia** (Australia/New Zealand—e.g., Traveller/SMH, Executive Traveller, Karryon, Australian Financial Review), and **EU travel trend research** (e.g., PhocusWire, European Travel Commission, World Travel Market).
 
-Cast a wide net and filter specifically for:
-1. How travelers from the Americas (North & South) and Australasia are viewing Portugal right now (new long-haul routes, stopover programs, luxury demand, perception of Portugal as a safe/desirable destination, shoulder-season travel shifts, overtourism/crowd-avoidance trends).
-2. Broader global/EU travel trend research that directly impacts how a Portuguese DMC designs itineraries or positions Portugal to non-EU long-haul clients (e.g., demand for safe destinations, slow luxury, multi-generational travel, culinary/wine immersion).
+Filter specifically for:
+1. How travelers from the Americas (North & South) and Australasia are viewing Portugal right now (new long-haul routes, stopover programs, luxury demand, safety perception, shoulder-season shifts, crowd-avoidance trends).
+2. Broader global/EU travel trend research that impacts how a Portuguese DMC designs itineraries for non-EU long-haul clients.
 3. Exclude irrelevant international noise (e.g., US domestic airline struggles, non-Portugal hotel openings, generic European budget carrier profit warnings unless they affect Portugal routes).
 
 Keep each item in its ORIGINAL language ("EN" or "PT"). Do NOT translate.
 Exclude already-covered stories: ${recentHeadlines || 'None'}
 
-Return 5 to 7 items as ONLY valid JSON (no markdown fences):
+Return 4 to 5 items as ONLY valid JSON (no markdown fences):
 {
   "items": [
     {
@@ -127,7 +160,7 @@ async function run() {
     return true;
   });
 
-  const merged = [...uniqueNew, ...existingItems].slice(0, 75);
+  const merged = [...uniqueNew, ...existingItems].slice(0, 90);
 
   fs.mkdirSync('./public', { recursive: true });
   fs.writeFileSync(
