@@ -14,46 +14,89 @@ if (fs.existsSync(FEED_PATH)) {
   }
 }
 
+const todayStr = new Date().toLocaleDateString('en-GB', {
+  day: 'numeric',
+  month: 'long',
+  year: 'numeric'
+});
+
 const recentHeadlines = existingItems
-  .slice(0, 30)
+  .slice(0, 50)
   .map(i => i.title || i.title_en)
   .join(' | ');
 
-const prompt = `
-You are a luxury Destination Management Company (DMC) intelligence analyst based in Porto, Portugal.
-Search today's and this week's Portuguese and international hospitality, aviation, gastronomy, and luxury lifestyle news outlets (e.g., Publituris, Boa Cama Boa Mesa, Time Out Porto/Lisboa, NiT, Condé Nast Traveler, Travel + Leisure, TNews, airline route announcements).
+const SEARCH_WAVES = [
+  {
+    wave: 'Portugal Domestic Hospitality, Openings & Infrastructure',
+    prompt: `
+Today's date is ${todayStr}.
+Search recent Portuguese news (published within the last 14 days, prioritizing this week) across outlets like Publituris, TNews, Ambitur, Turisver, New in Porto (newinporto.nit.pt), NiT, Time Out Porto & Lisboa, Boa Cama Boa Mesa (Expresso), Público Fugas, Observador Lifestyle, ECO, and Jornal de Negócios.
 
-Find 6 to 8 high-buzz, genuinely noteworthy developments across Portugal (prioritizing Porto, Douro Valley, Lisbon, Comporta, Alentejo, Algarve, Madeira, and Azores) in these categories:
-- "Hotels" (new luxury/boutique hotel openings, major renovations, Michelin Keys)
-- "Restaurants & Bars" (hyped restaurant openings, rooftop bars, Michelin stars, celebrity chef projects)
-- "Flights" (new direct flight routes to OPO/LIS/FAO/FNC, business class upgrades, private aviation)
-- "Experiences" (exclusive wine estates, private yacht/river charters, cultural exhibitions, luxury rail/tours)
+Cast a wide net across Portugal (equal balance across Porto/North, Douro, Lisbon, Comporta/Alentejo, Algarve, Madeira, and Azores) for:
+1. New hotel openings, luxury/boutique renovations, Michelin Keys/stars, notable restaurant & bar openings, and exclusive cultural/wine/yacht experiences.
+2. Aviation & route news: new flight routes, airline route suspensions/closures, airport/rail strikes, or infrastructure disruptions affecting travelers in Portugal (do not exclude budget airline route cuts/closures—those matter for connectivity).
+3. Portuguese tourism demand trends, occupancy shifts, or regulatory/tax changes affecting visitors.
 
-Keep each item in the ORIGINAL language of the source article (Portuguese for Portuguese outlets, English for English outlets). Do NOT translate into a second language.
+Exclude generic non-Portugal international airline financial struggles unless it directly involves TAP, SATA/Azores Airlines, or routes into Portugal.
+Keep each item in its ORIGINAL language ("PT" or "EN"). Do NOT translate.
+Exclude already-covered stories: ${recentHeadlines || 'None'}
 
-Exclude these already-covered stories: ${recentHeadlines || 'None yet'}
-
-Return ONLY valid JSON (no markdown fences) matching this exact schema:
+Return 6 to 8 items as ONLY valid JSON (no markdown fences):
 {
   "items": [
     {
-      "id": "unique-slug-date",
-      "lang": "PT | EN",
-      "category": "Hotels | Restaurants & Bars | Flights | Experiences",
-      "region": "Porto | Douro | Lisboa | Alentejo | Algarve | Ilhas | Portugal",
-      "title": "Crisp headline in the article's original language",
-      "summary": "2 concise sentences in the article's original language explaining what it is and why it matters for luxury VIP travelers.",
+      "id": "unique-slug",
+      "lang": "PT",
+      "category": "Hotels | Restaurants & Bars | Flights & Routes | Experiences | Trends & Disruptions",
+      "region": "Porto & North | Douro | Lisboa | Alentejo & Comporta | Algarve | Madeira & Azores | Portugal Nationwide",
+      "published_date": "5 Dec 2026",
+      "title": "Headline in original language",
+      "summary": "2 concise sentences in original language explaining what happened and why it matters for a Portugal DMC.",
       "source_name": "Publication Name",
-      "source_url": "Direct URL to the article"
+      "source_url": "Direct URL to article"
     }
   ]
 }
-`;
+`
+  },
+  {
+    wave: 'Americas, Australasia & EU Macro Travel Trends on Portugal',
+    prompt: `
+Today's date is ${todayStr}.
+Search recent English-language and international travel/aviation/trend outlets (published within the last 14 days, prioritizing this week) from the **Americas** (US, Canada, Brazil—e.g., Skift, Travel + Leisure, Condé Nast Traveler, Robb Report, Afar, Bloomberg Pursuits, Forbes Travel, Panrotas), **Australasia** (Australia/New Zealand—e.g., Traveller/SMH, Executive Traveller, Karryon, Escape, Australian Financial Review), and **EU travel trend research** (e.g., PhocusWire, ETC/European Travel Commission, World Travel Market, Financial Times HTSI).
 
-async function run() {
+Cast a wide net and filter specifically for:
+1. How travelers from the Americas (North & South) and Australasia are viewing Portugal right now (new long-haul routes, stopover programs, luxury demand, perception of Portugal as a safe/desirable destination, shoulder-season travel shifts, overtourism/crowd-avoidance trends).
+2. Broader global/EU travel trend research that directly impacts how a Portuguese DMC designs itineraries or positions Portugal to non-EU long-haul clients (e.g., demand for safe destinations, slow luxury, multi-generational travel, culinary/wine immersion).
+3. Exclude irrelevant international noise (e.g., US domestic airline struggles, non-Portugal hotel openings, generic European budget carrier profit warnings unless they affect Portugal routes).
+
+Keep each item in its ORIGINAL language ("EN" or "PT"). Do NOT translate.
+Exclude already-covered stories: ${recentHeadlines || 'None'}
+
+Return 5 to 7 items as ONLY valid JSON (no markdown fences):
+{
+  "items": [
+    {
+      "id": "unique-slug",
+      "lang": "EN",
+      "category": "Hotels | Restaurants & Bars | Flights & Routes | Experiences | Trends & Disruptions",
+      "region": "Porto & North | Douro | Lisboa | Alentejo & Comporta | Algarve | Madeira & Azores | Portugal Nationwide",
+      "published_date": "5 Dec 2026",
+      "title": "Headline in original language",
+      "summary": "2 concise sentences explaining the trend or news and how a Portuguese DMC can act on it.",
+      "source_name": "Publication Name",
+      "source_url": "Direct URL to article"
+    }
+  ]
+}
+`
+  }
+];
+
+async function runWave(waveObj) {
   const response = await ai.models.generateContent({
     model: 'gemini-3.5-flash-lite',
-    contents: prompt,
+    contents: waveObj.prompt,
     config: {
       tools: [{ googleSearch: {} }]
     }
@@ -61,21 +104,37 @@ async function run() {
 
   const rawText = response.text.replace(/```json|```/g, '').trim();
   const parsed = JSON.parse(rawText);
+  return parsed.items || [];
+}
+
+async function run() {
+  const results = await Promise.allSettled(SEARCH_WAVES.map(runWave));
   const now = new Date().toISOString();
 
-  const newItems = (parsed.items || []).map(item => ({
-    ...item,
-    published_at: now
-  }));
+  const fetchedItems = results
+    .filter(r => r.status === 'fulfilled')
+    .flatMap(r => r.value)
+    .map(item => ({
+      ...item,
+      fetched_at: now
+    }));
 
-  const merged = [...newItems, ...existingItems].slice(0, 40);
+  const seen = new Set(existingItems.map(i => (i.title || i.title_en || '').toLowerCase().trim()));
+  const uniqueNew = fetchedItems.filter(item => {
+    const key = (item.title || '').toLowerCase().trim();
+    if (!key || seen.has(key)) return false;
+    seen.add(key);
+    return true;
+  });
+
+  const merged = [...uniqueNew, ...existingItems].slice(0, 75);
 
   fs.mkdirSync('./public', { recursive: true });
   fs.writeFileSync(
     FEED_PATH,
     JSON.stringify({ updated_at: now, items: merged }, null, 2)
   );
-  console.log(`Updated feed with ${newItems.length} new items.`);
+  console.log(`Added ${uniqueNew.length} new items (total in feed: ${merged.length}).`);
 }
 
 run().catch(err => {
