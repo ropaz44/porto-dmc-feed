@@ -4,6 +4,10 @@ on:
     - cron: '30 7 * * *'
   workflow_dispatch:
 
+concurrency:
+  group: daily-porto-dmc-feed
+  cancel-in-progress: false
+
 permissions:
   contents: write
   pages: write
@@ -16,10 +20,11 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
         with:
           node-version: '24'
+          package-manager-cache: false
       - run: npm install
       - run: node fetch-news.js
         env:
@@ -27,9 +32,11 @@ jobs:
       - run: |
           git config user.name "DMC News Bot"
           git config user.email "bot@users.noreply.github.com"
+          git fetch origin main
+          git checkout origin/main -- public/feed.json || true
+          node fetch-news.js
           git add public/feed.json
           git commit -m "Update daily feed" || exit 0
-          git pull --rebase origin main
           git push
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
