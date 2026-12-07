@@ -21,7 +21,7 @@ const todayStr = new Date().toLocaleDateString('en-GB', {
 });
 
 const recentHeadlines = existingItems
-  .slice(0, 60)
+  .slice(0, 70)
   .map(i => i.title || i.title_en)
   .join(' | ');
 
@@ -41,15 +41,15 @@ Exclude generic non-Portugal international airline financial struggles unless it
 Keep each item in its ORIGINAL language ("PT" or "EN"). Do NOT translate.
 Exclude already-covered stories: ${recentHeadlines || 'None'}
 
-Return 5 to 6 items as ONLY valid JSON (no markdown fences):
+Return 4 to 5 items as ONLY valid JSON (no markdown fences):
 {
   "items": [
     {
       "id": "unique-slug",
       "lang": "PT",
-      "category": "Hotels | Restaurants & Bars | Flights & Routes | Experiences | Trends & Disruptions",
+      "category": "Hotels | Restaurants & Bars | Flights & Routes | Experiences | Trends & Disruptions | Sustainability & Impact",
       "region": "Porto & North | Douro | Lisboa | Alentejo & Comporta | Algarve | Madeira & Azores | Portugal Nationwide",
-      "published_date": "5 Dec 2026",
+      "published_date": "7 Dec 2026",
       "title": "Headline in original language",
       "summary": "2 concise sentences in original language explaining what happened and why it matters for a Portugal DMC.",
       "source_name": "Publication Name",
@@ -74,15 +74,15 @@ Look for:
 Keep each item in its ORIGINAL language ("EN"). Do NOT translate.
 Exclude already-covered stories: ${recentHeadlines || 'None'}
 
-Return 5 to 6 items as ONLY valid JSON (no markdown fences):
+Return 4 to 5 items as ONLY valid JSON (no markdown fences):
 {
   "items": [
     {
       "id": "unique-slug",
       "lang": "EN",
-      "category": "Hotels | Restaurants & Bars | Flights & Routes | Experiences | Trends & Disruptions",
+      "category": "Hotels | Restaurants & Bars | Flights & Routes | Experiences | Trends & Disruptions | Sustainability & Impact",
       "region": "Porto & North | Douro | Lisboa | Alentejo & Comporta | Algarve | Madeira & Azores | Portugal Nationwide",
-      "published_date": "5 Dec 2026",
+      "published_date": "7 Dec 2026",
       "title": "Headline in original language",
       "summary": "2 concise sentences explaining what the publication highlighted and why it matters for a luxury Portugal DMC.",
       "source_name": "Publication Name",
@@ -106,17 +106,49 @@ Filter specifically for:
 Keep each item in its ORIGINAL language ("EN" or "PT"). Do NOT translate.
 Exclude already-covered stories: ${recentHeadlines || 'None'}
 
-Return 4 to 5 items as ONLY valid JSON (no markdown fences):
+Return 4 items as ONLY valid JSON (no markdown fences):
 {
   "items": [
     {
       "id": "unique-slug",
       "lang": "EN",
-      "category": "Hotels | Restaurants & Bars | Flights & Routes | Experiences | Trends & Disruptions",
+      "category": "Hotels | Restaurants & Bars | Flights & Routes | Experiences | Trends & Disruptions | Sustainability & Impact",
       "region": "Porto & North | Douro | Lisboa | Alentejo & Comporta | Algarve | Madeira & Azores | Portugal Nationwide",
-      "published_date": "5 Dec 2026",
+      "published_date": "7 Dec 2026",
       "title": "Headline in original language",
       "summary": "2 concise sentences explaining the trend or news and how a Portuguese DMC can act on it.",
+      "source_name": "Publication Name",
+      "source_url": "Direct URL to article"
+    }
+  ]
+}
+`
+  },
+  {
+    wave: 'Sustainability, Certifications & Local Impact Projects in Portugal',
+    prompt: `
+Today's date is ${todayStr}.
+Search recent Portuguese and international sustainability, regenerative tourism, and conservation news (published within the last 30 days) across Portugal (Porto, Douro Valley, Northern Portugal, Lisbon, Alentejo/Comporta, Algarve, Madeira, and Azores).
+
+Look across outlets such as Publituris, TNews, Ambitur, Grandes Escolhas, Jornal de Vinhos, Público Azul/Fugas, Expresso, Observador, Green Savers, Ambiente Magazine, Turismo de Portugal, and international sustainable luxury press (Condé Nast Traveller, Positive Luxury, GSTC, Travelife) for:
+1. Partner vetting signals: Portuguese hotels, wine estates (quintas), restaurants, or tour suppliers earning B Corp, Travelife, Green Key, Biosphere, Michelin Green Star, Douro + Sustentável, Best of Wine Tourism sustainability awards, or Ser Turismo Sustentável recognition.
+2. Local regenerative, biodiversity, river/ocean conservation, heritage restoration, zero-waste gastronomy, or community impact projects in Portugal that a luxury DMC can partner with or integrate into client itineraries.
+3. Major Portuguese environmental regulations, national park visitor caps, or sustainable mobility updates affecting travel operations.
+
+Keep each item in its ORIGINAL language ("PT" or "EN"). Do NOT translate.
+Exclude already-covered stories: ${recentHeadlines || 'None'}
+
+Return 4 to 5 items as ONLY valid JSON (no markdown fences):
+{
+  "items": [
+    {
+      "id": "unique-slug",
+      "lang": "PT",
+      "category": "Sustainability & Impact",
+      "region": "Porto & North | Douro | Lisboa | Alentejo & Comporta | Algarve | Madeira & Azores | Portugal Nationwide",
+      "published_date": "7 Dec 2026",
+      "title": "Headline in original language",
+      "summary": "2 concise sentences explaining the certification, initiative, or project and how it helps a DMC vet suppliers or enrich itineraries.",
       "source_name": "Publication Name",
       "source_url": "Direct URL to article"
     }
@@ -160,7 +192,7 @@ async function run() {
     return true;
   });
 
-  const merged = [...uniqueNew, ...existingItems].slice(0, 90);
+  const merged = [...uniqueNew, ...existingItems].slice(0, 100);
 
   fs.mkdirSync('./public', { recursive: true });
   fs.writeFileSync(
