@@ -1,6 +1,102 @@
 {
-  "updated_at": "2026-12-08T19:39:59.839Z",
+  "updated_at": "2026-12-09T22:40:42.442Z",
   "items": [
+    {
+      "id": "estrategia-turismo-2035-aprovada",
+      "lang": "PT",
+      "category": "Trends & Disruptions",
+      "region": "Portugal Nationwide",
+      "published_date": "3 Dec 2026",
+      "title": "Governo aprova Estratégia para o Turismo 2035 com um ano de atraso",
+      "summary": "O Conselho de Ministros aprovou formalmente a Estratégia do Turismo para 2035, focando-se na transição da busca por volume para a criação de valor acrescentado e sustentabilidade territorial. Esta diretriz nacional orientará o planeamento dos operadores turísticos e DMC em Portugal para a próxima década.",
+      "source_name": "Jornal de Negócios",
+      "source_url": "https://www.jornaldenegocios.pt/empresas/detalhe/governo-aprova-estrategia-para-o-turismo-2035-com-um-ano-de-atraso",
+      "fetched_at": "2026-12-09T22:40:42.442Z"
+    },
+    {
+      "id": "turismo-portugal-financia-projetos-crescer",
+      "lang": "PT",
+      "category": "Sustainability & Impact",
+      "region": "Porto & North | Alentejo & Comporta",
+      "published_date": "18 Nov 2026",
+      "title": "Do Douro às marinhas de Rio Maior, Turismo de Portugal financia mais 13 projetos avaliados em 8 milhões",
+      "summary": "O Turismo de Portugal atribuiu apoios a fundo perdido a 13 novas iniciativas regionais focadas no enoturismo, património e turismo equestre e de natureza. Estes investimentos dinamizam o interior do país e enriquecem o portfolio de experiências imersivas para visitantes.",
+      "source_name": "ECO",
+      "source_url": "https://eco.sapo.pt/2026/11/18/do-douro-as-marinhas-de-rio-maior-turismo-de-portugal-financia-mais-13-projetos-avaliados-em-8-milhoes/",
+      "fetched_at": "2026-12-09T22:40:42.442Z"
+    },
+    {
+      "id": "governo-revisa-lei-entidades-regioes-turismo",
+      "lang": "PT",
+      "category": "Trends & Disruptions",
+      "region": "Portugal Nationwide",
+      "published_date": "6 Dec 2026",
+      "title": "Governo quer dar competências às regiões turísticas para reduzir assimetrias do território",
+      "summary": "O Executivo avança com a revisão do enquadramento legal das entidades regionais de turismo, descentralizando competências para mitigar assimetrias geográficas. A medida visa fortalecer a gestão local da atividade turística e promover a descentralização dos fluxos de visitantes.",
+      "source_name": "Jornal de Negócios",
+      "source_url": "https://www.jornaldenegocios.pt/empresas/detalhe/governo-quer-dar-competencias-as-regioes-turisticas-para-reduzir-assimetrias-do-territorio",
+      "fetched_at": "2026-12-09T22:40:42.442Z"
+    },
+    {
+      "id": "forbes-two-days-in-porto",
+      "lang": "EN",
+      "category": "Hotels",
+      "region": "Porto & North",
+      "published_date": "3 Jun 2026",
+      "title": "How To Spend Two Days In Porto",
+      "summary": "Forbes Travel Guide highlights Porto's blend of azulejo-tiled architecture, vibrant wine bars, and the landmark Yeatman Hotel in Vila Nova de Gaia. This piece offers a curated luxury perspective valuable for high-end travel planners focusing on northern Portugal.",
+      "source_name": "Forbes Travel Guide",
+      "source_url": "https://www.forbes.com/sites/sarahbisacca/2026/06/03/how-to-spend-two-days-in-porto/",
+      "fetched_at": "2026-12-09T22:40:42.442Z"
+    },
+    {
+      "id": "forbes-whats-new-in-lisbon",
+      "lang": "EN",
+      "category": "Hotels & Restaurants & Bars",
+      "region": "Lisbon",
+      "published_date": "24 Mar 2026",
+      "title": "What's New In Lisbon—Hotels, Restaurants And Openings To Know",
+      "summary": "Forbes spotlights Lisbon's evolving luxury landscape, detailing butler-serviced boutique stays like the Mythic Sana in Baixa and new museum-integrated concepts. It underscores the capital's continuous draw as Europe's premier city-break destination for upscale travelers.",
+      "source_name": "Forbes",
+      "source_url": "https://www.forbes.com/sites/joanneshurvell/2026/03/24/whats-new-in-lisbonhotels-restaurants-and-openings-to-know/",
+      "fetched_at": "2026-12-09T22:40:42.442Z"
+    },
+    {
+      "id": "gol-rio-lisboa-expansion-2026",
+      "lang": "PT",
+      "category": "Flights & Routes",
+      "region": "Lisboa",
+      "published_date": "11 Nov 2026",
+      "title": "Gol amplia em 18% a oferta de assentos no Rio Galeão no verão",
+      "summary": "A Gol Linhas Aéreas aumentou para cinco frequências semanais os seus voos diretos entre o Rio de Janeiro (Galeão) e Lisboa para a temporada de verão, operados em Airbus A330. DMCs focados no mercado brasileiro podem aproveitar esta maior conectividade para estruturar pacotes estendidos para clientes do Sudeste.",
+      "source_name": "Panrotas",
+      "source_url": "https://www.panrotas.com.br/mercado/aviacao/2026/11/gol-amplia-em-18-a-oferta-de-assentos-no-rio-galeao-no-verao_237575.html",
+      "fetched_at": "2026-12-09T22:40:42.442Z"
+    },
+    {
+      "id": "tap-black-friday-promocao-2027",
+      "lang": "PT",
+      "category": "Trends & Disruptions",
+      "region": "Portugal Nationwide",
+      "published_date": "25 Nov 2026",
+      "title": "Tap Air Portugal lança campanha de Black Friday em voos para Europa",
+      "summary": "A TAP lançou campanhas promocionais com tarifas especiais para viagens a Portugal ocorrendo entre janeiro e maio de 2027. Uma DMC pode utilizar esta janela de estímulo de demanda para fechar reservas antecipadas de clientes sul-americanos focados na baixa e média temporada.",
+      "source_name": "Panrotas",
+      "source_url": "https://www.panrotas.com.br/mercado/aviacao/2026/11/tap-air-portugal-lanca-campanha-de-black-friday-em-voos-para-europa_237937.html",
+      "fetched_at": "2026-12-09T22:40:42.442Z"
+    },
+    {
+      "id": "phocuswright-europe-consumer-trends",
+      "lang": "EN",
+      "category": "Trends & Disruptions",
+      "region": "Portugal Nationwide",
+      "published_date": "7 Jul 2026",
+      "title": "European travelers are changing the rules",
+      "summary": "Recent European travel research highlights that online travel agencies have overtaken general search while booking behaviors become increasingly convenience-led and cost-sensitive. DMCs designing multi-market strategies should tailor direct trust signals to counteract reliance on automated distribution channels.",
+      "source_name": "PhocusWire",
+      "source_url": "https://www.phocuswire.com/european-travelers-are-changing-the-rules",
+      "fetched_at": "2026-12-09T22:40:42.442Z"
+    },
     {
       "id": "portugal-in-love-2026-lisboa",
       "lang": "PT",
