@@ -1,0 +1,81 @@
+name: Ingest Gmail Radar Items
+
+on:
+  repository_dispatch:
+    types: [ingest-gmail]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "feed-update"
+  cancel-in-progress: false
+
+jobs:
+  merge-and-deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+
+      - name: Merge incoming items into public/feed.json
+        env:
+          INCOMING_ITEMS: ${{ toJson(github.event.client_payload.items) }}
+        run: |
+          node << 'EOF'
+          const fs = require('fs');
+          const path = './public/feed.json';
+
+          const incoming = JSON.parse(process.env.INCOMING_ITEMS || '[]');
+          if (!Array.isArray(incoming) || incoming.length === 0) {
+            console.log('No incoming items to merge.');
+            process.exit(0);
+          }
+
+          let existing = [];
+          if (fs.existsSync(path)) {
+            existing = JSON.parse(fs.readFileSync(path, 'utf8'));
+          }
+
+          const seen = new Set(existing.map(i => (i.title || '').toLowerCase().trim()));
+          const fresh = [];
+
+          for (const item of incoming) {
+            const key = (item.title || '').toLowerCase().trim();
+            if (!key || seen.has(key)) continue;
+            seen.add(key);
+            fresh.push({
+              ...item,
+              id: item.id || `gmail-${Date.now()}-${Math.random().toString(36).slice(2, 7)}`,
+              fetched_at: item.fetched_at || new Date().toISOString()
+            });
+          }
+
+          const merged = [...fresh, ...existing].slice(0, 100);
+          fs.writeFileSync(path, JSON.stringify(merged, null, 2));
+          console.log(`Added ${fresh.length} new items. Total: ${merged.length}`);
+          EOF
+
+      - name: Commit and Push Feed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git fetch origin main
+          git reset --soft origin/main
+          git add public/feed.json
+          git diff --staged --quiet || (git commit -m "chore: ingest Gmail/PDF radar items" && git push origin HEAD:main)
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: './public'
+      - id: deployment
+        uses: actions/deploy-pages@v4
