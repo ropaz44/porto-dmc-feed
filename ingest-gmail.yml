@@ -40,12 +40,13 @@ jobs:
             process.exit(0);
           }
 
-          let existing = [];
+          let existingItems = [];
           if (fs.existsSync(path)) {
-            existing = JSON.parse(fs.readFileSync(path, 'utf8'));
+            const raw = JSON.parse(fs.readFileSync(path, 'utf8'));
+            existingItems = Array.isArray(raw) ? raw : (raw.items || []);
           }
 
-          const seen = new Set(existing.map(i => (i.title || '').toLowerCase().trim()));
+          const seen = new Set(existingItems.map(i => (i.title || '').toLowerCase().trim()));
           const fresh = [];
 
           for (const item of incoming) {
@@ -59,9 +60,13 @@ jobs:
             });
           }
 
-          const merged = [...fresh, ...existing].slice(0, 100);
-          fs.writeFileSync(path, JSON.stringify(merged, null, 2));
-          console.log(`Added ${fresh.length} new items. Total: ${merged.length}`);
+          const output = {
+            updated_at: new Date().toISOString(),
+            items: [...fresh, ...existingItems].slice(0, 100)
+          };
+
+          fs.writeFileSync(path, JSON.stringify(output, null, 2));
+          console.log(`Added ${fresh.length} new items. Total: ${output.items.length}`);
           EOF
 
       - name: Commit and Push Feed
