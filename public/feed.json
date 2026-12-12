@@ -1,6 +1,102 @@
 {
-  "updated_at": "2026-12-11T00:30:14.696Z",
+  "updated_at": "2026-12-12T00:42:48.115Z",
   "items": [
+    {
+      "id": "trabalhadores-handling-ryanair-greve-dezembro",
+      "lang": "PT",
+      "category": "Flights & Routes",
+      "region": "Portugal Nationwide",
+      "published_date": "11 Dec 2026",
+      "title": "Trabalhadores do handling da Ryanair convocam greve para 27 e 28 de dezembro",
+      "summary": "Os trabalhadores de assistência em terra da Ryanair avançam para uma greve total de 48 horas nos dias 27 e 28 de dezembro, além de paralisação do trabalho suplementar até janeiro. A contestação decorre da recusa da companhia em atualizar salários face à inflação, o que poderá afetar o fluxo de passageiros no pico festivo.",
+      "source_name": "TNews",
+      "source_url": "https://tnews.pt/trabalhadores-do-handling-da-ryanair-convocam-greve-para-27-e-28-de-dezembro/",
+      "fetched_at": "2026-12-12T00:42:48.115Z"
+    },
+    {
+      "id": "hoteis-porto-norte-ocupacao-natal-fim-de-ano",
+      "lang": "PT",
+      "category": "Trends & Disruptions",
+      "region": "Porto & North",
+      "published_date": "11 Dec 2026",
+      "title": "Hotéis do Porto e Norte com reservas de até 70% para o Natal e acima de 80% para a passagem de ano",
+      "summary": "A hotelaria da região Norte regista taxas de ocupação entre 65% e 70% para o Natal e ultrapassa os 80% na Passagem de Ano, impulsionada por fortes reservas de última hora. Esta dinâmica consolida as perspetivas de mais um ano recorde para o turismo na região norteada por visitantes nacionais, espanhóis e brasileiros.",
+      "source_name": "TNews",
+      "source_url": "https://tnews.pt/hoteis-do-porto-e-norte-com-reservas-de-ate-70-para-o-natal-e-acima-de-80-para-a-passagem-de-ano/",
+      "fetched_at": "2026-12-12T00:42:48.115Z"
+    },
+    {
+      "id": "ue-reembolsos-passageiros-intermediarios-otasa",
+      "lang": "PT",
+      "category": "Flights & Routes",
+      "region": "Portugal Nationwide",
+      "published_date": "11 Dec 2026",
+      "title": "UE obriga companhias aéreas a reembolsar passageiros quando os intermediários não o fazem",
+      "summary": "Um novo regulamento comunitário publicado em dezembro obriga as companhias aéreas a assumir o reembolso direto aos passageiros caso agências de viagens ou plataformas online falhem os prazos. A medida reforça a proteção jurídica dos viajantes internacionais a partir do final de 2027.",
+      "source_name": "TNews",
+      "source_url": "https://tnews.pt/ue-obriga-companhias-aereas-a-reembolsar-passageiros-quando-os-intermediarios-nao-o-fazem/",
+      "fetched_at": "2026-12-12T00:42:48.115Z"
+    },
+    {
+      "id": "travel-leisure-50-best-places-2027-portugal",
+      "lang": "EN",
+      "category": "Trends & Disruptions",
+      "region": "Porto & North | Algarve",
+      "published_date": "17 Nov 2026",
+      "title": "Travel + Leisure Reveals the 50 Best Places to Travel in 2027",
+      "summary": "Travel + Leisure's annual radar names Porto and the Algarve among the top global destinations to watch for the upcoming year. This inclusion provides luxury DMCs with strong editorial backing when positioning northern urban culture and southern coastal resorts for 2027 itineraries.",
+      "source_name": "Travel + Leisure",
+      "source_url": "https://www.luxurytravelmagazine.com/files/593/9/96479/traena-norway_bu.jpg",
+      "fetched_at": "2026-12-12T00:42:48.115Z"
+    },
+    {
+      "id": "conde-nast-traveler-spain-portugal-2027",
+      "lang": "EN",
+      "category": "Experiences",
+      "region": "Alentejo & Comporta",
+      "published_date": "17 Nov 2026",
+      "title": "The Best Places to Go in Spain and Portugal in 2027",
+      "summary": "Condé Nast Traveler highlights the Alentejo coast and Sublime Comporta as essential components for extended Iberian travel planning. For high-end operators, this endorsement emphasizes the seamless pairing of Évora's historical heritage with minimalist beach tranquility.",
+      "source_name": "Condé Nast Traveler",
+      "source_url": "https://www.sublimehotels.pt/xms/img/1900x/3cc7d/cT05MCZmPXdlYnAmZmx0cltdPQ/L08zbS8tME0zWnJTbS95enNlajdTRm1zYXUwRk0zU3NVajNram43Wi95enNiUlNzbFNtam43L1VqM2tqbjdac2JSU3NsU21qbjdzNDV0enRka3I.webp",
+      "fetched_at": "2026-12-12T00:42:48.115Z"
+    },
+    {
+      "id": "tap-porto-washington-route",
+      "lang": "EN",
+      "category": "Flights & Routes",
+      "region": "Porto & North",
+      "published_date": "18 Nov 2026",
+      "title": "TAP Air Portugal Adds Porto – Washington in NS27",
+      "summary": "TAP Air Portugal will launch a new thrice-weekly nonstop service between Porto and Washington Dulles starting March 30, 2027, utilizing Airbus A321LR aircraft. Portuguese DMCs should target mid-Atlantic US travelers looking for direct access into Northern Portugal without transiting through Lisbon.",
+      "source_name": "AeroRoutes",
+      "source_url": "https://www.aeroroutes.com/eng/261118-ns27opoicd",
+      "fetched_at": "2026-12-12T00:42:48.115Z"
+    },
+    {
+      "id": "park-hyatt-lisbon-palaces",
+      "lang": "EN",
+      "category": "Hotels",
+      "region": "Lisboa",
+      "published_date": "2 Dec 2026",
+      "title": "Park Hyatt is officially coming to Lisbon, in two 18th-century palaces",
+      "summary": "Hyatt Hotels Corporation has confirmed the historic restoration of two 18th-century palaces between Chiado and Bairro Alto to house the Park Hyatt Lisbon and 51 branded residences by 2030. This major luxury pipeline addition signals robust long-haul high-net-worth demand that DMCs can leverage for future ultra-luxury itineraries.",
+      "source_name": "Markets of Tomorrow",
+      "source_url": "https://marketsoftomorrow.com/2026/12/02/park-hyatt-is-officially-coming-to-lisbon-in-two-18th-century-palaces/",
+      "fetched_at": "2026-12-12T00:42:48.115Z"
+    },
+    {
+      "id": "me-lisbon-ecostars-certification",
+      "lang": "PT",
+      "category": "Sustainability & Impact",
+      "region": "Lisboa",
+      "published_date": "9 Dec 2026",
+      "title": "ME Lisbon obtém certificação internacional de sustentabilidade ECOSTARS",
+      "summary": "O novo hotel de luxo ME Lisbon conquistou a certificação internacional ECOSTARS com classificação Bronze, validando os seus sistemas eficientes de gestão de energia, água e redução de resíduos. Esta distinção auxilia operadores de viagens a selecionar alojamentos urbanos comprometidos com a pegada de carbono reduzida e parcerias com produtores locais.",
+      "source_name": "TNews",
+      "source_url": "https://tnews.pt/me-lisbon-obtem-certificacao-internacional-de-sustentabilidade-ecostars/",
+      "fetched_at": "2026-12-12T00:42:48.115Z"
+    },
     {
       "id": "tnews-azul-milhao-passageiros-internacionais",
       "lang": "PT",
