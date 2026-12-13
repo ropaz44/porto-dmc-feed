@@ -1,6 +1,66 @@
 {
-  "updated_at": "2026-12-12T23:17:15.802Z",
+  "updated_at": "2026-12-13T22:59:47.145Z",
   "items": [
+    {
+      "id": "celestyal-lisbon-premiere",
+      "lang": "PT",
+      "category": "Experiences",
+      "region": "Lisboa",
+      "published_date": "13 Dec 2026",
+      "title": "Celestyal estreia-se em Lisboa e triplica oferta de cruzeiros no Mediterrâneo Ocidental no próximo inverno",
+      "summary": "A Celestyal Cruises realizou a sua primeira escala oficial em Lisboa a 12 de dezembro, integrando a estratégia de expansão da companhia no Mediterrâneo Ocidental. A operação reforça a visibilidade da marca junto dos operadores turísticos nacionais e prepara novos itinerários para o mercado ibérico.",
+      "source_name": "TNews",
+      "source_url": "https://www.tnews.pt/celestyal-estreia-se-em-lisboa-e-triplica-oferta-de-cruzeiros-no-mediterraneo-ocidental-no-proximo-inverno/",
+      "fetched_at": "2026-12-13T22:59:47.145Z"
+    },
+    {
+      "id": "mediterranean-tourism-award-mandziuk",
+      "lang": "EN",
+      "category": "Sustainability & Impact",
+      "region": "Portugal Nationwide",
+      "published_date": "30 Nov 2026",
+      "title": "Glenn Mandziuk zdobywa nagrodę Mediterranean Tourism Award 2026",
+      "summary": "Global sustainable hospitality leadership is pushing destination management organizations to balance commercial interests with host community preservation. DMCs designing itineraries for non-EU long-haul clients should integrate certified sustainable properties and community-centric cultural encounters to meet rising eco-conscious standards.",
+      "source_name": "eTurboNews",
+      "source_url": "https://eturbonews.com/glenn-mandziuk-zdobywa-nagrode-mediterranean-tourism-award-2026/",
+      "fetched_at": "2026-12-13T22:59:47.145Z"
+    },
+    {
+      "id": "schengen-area-business-trip",
+      "lang": "EN",
+      "category": "Trends & Disruptions",
+      "region": "Portugal Nationwide",
+      "published_date": "16 Oct 2018",
+      "title": "What the Schengen Area Zone means for your European business trip",
+      "summary": "Understanding the mechanics of the Schengen Area remains critical for long-haul clients combining Portugal with multi-destination European itineraries. DMCs should smoothly coordinate border entry logistics and seamless internal transits to elevate the luxury friction-free travel experience.",
+      "source_name": "Executive Traveller",
+      "source_url": "https://www.executivetraveller.com/what-the-schengen-area-zone-means-for-your-european-business-trip",
+      "fetched_at": "2026-12-13T22:59:47.145Z"
+    },
+    {
+      "id": "yachting-europe-mediterranean",
+      "lang": "EN",
+      "category": "Gastronomy",
+      "region": "Algarve",
+      "published_date": "1 Aug 2025",
+      "title": "Yachting around Europe, one all-inclusive bite at a time",
+      "summary": "High-net-worth travelers from the Americas and Australasia are demanding hyper-localized culinary components seamlessly integrated into coastal and maritime journeys. DMCs can design specialized coastal excursions featuring regional gastronomy, wine pairings, and private chef experiences that reflect authentic local terroir.",
+      "source_name": "Executive Traveller",
+      "source_url": "https://www.executivetraveller.com/yachting-around-europe-one-all-inclusive-bite-at-a-time",
+      "fetched_at": "2026-12-13T22:59:47.145Z"
+    },
+    {
+      "id": "livro-verde-douro-2050",
+      "lang": "PT",
+      "category": "Sustainability & Impact",
+      "region": "Douro",
+      "published_date": "10 Dec 2026",
+      "title": "Livro Verde Douro 2050 quer preparar os próximos 25 anos do Património Mundial",
+      "summary": "No âmbito das comemorações dos 25 anos do Douro como Património Mundial da UNESCO, arranca formalmente a elaboração do Livro Verde Douro 2050 para moldar o futuro sustentável da região. A iniciativa serve como guia estratégico para operadores turísticos planearem experiências alinhadas com a preservação da paisagem e o clima.",
+      "source_name": "Green Savers",
+      "source_url": "https://greensavers.sapo.pt/livro-verde-douro-2050-quer-preparar-os-primos-25-anos-do-patrimonio-mundial/",
+      "fetched_at": "2026-12-13T22:59:47.145Z"
+    },
     {
       "id": "espanhois-ajudam-natal-reveillon-hotelaria",
       "lang": "PT",
@@ -1137,61 +1197,6 @@
       "source_name": "TNews",
       "source_url": "https://tnews.pt/lisboa-recebe-primeiro-hotel-voco-em-2026/",
       "published_at": "2026-12-04T16:15:23.659Z"
-    },
-    {
-      "id": "ana-porto-winter-routes-2026",
-      "lang": "PT",
-      "category": "Flights",
-      "region": "Porto",
-      "title": "Aeroporto do Porto reforça conectividade global com 24 novas rotas e extensões de inverno",
-      "summary": "A ANA Aeroportos de Portugal anunciou uma programação robusta para o Aeroporto Francisco Sá Carneiro, destacando-se a manutenção de ligações transatlânticas e de médio curso durante todo o ano. Esta dinamização reduz a sazonalidade e consolida o Norte como porta de entrada de eleição para o turismo norte-americano.",
-      "source_name": "TNews",
-      "source_url": "https://tnews.pt/aeroporto-do-porto-soma-24-rotas-a-programacao-de-inverno/",
-      "published_at": "2026-12-04T16:15:23.659Z"
-    },
-    {
-      "id": "tap-porto-terceira-praia-2026",
-      "lang": "PT",
-      "category": "Flights",
-      "region": "Porto",
-      "title": "TAP Air Portugal expande ligações internacionais e insulares a partir do Porto",
-      "summary": "A TAP inaugurou novas rotas diretas a partir do Porto com destino à ilha Terceira e à cidade da Praia, reforçando simultaneamente a ligação a Boston para um formato anual. A estratégia consolida o aeroporto nortenho como um eixo fundamental para voos de longo curso e intercontinentais.",
-      "source_name": "TNews",
-      "source_url": "https://tnews.pt/tap-reforca-aposta-no-porto-com-novas-rotas-para-a-terceira-e-cidade-da-praia/",
-      "published_at": "2026-12-04T16:15:23.659Z"
-    },
-    {
-      "id": "westjet-lisboa-halifax-2026",
-      "lang": "PT",
-      "category": "Flights",
-      "region": "Lisboa",
-      "title": "WestJet estreia nova rota direta entre Lisboa e o Canadá com voos semanais",
-      "summary": "A companhia aérea canadiana WestJet iniciou a sua operação em território nacional com uma nova ligação entre Lisboa e Halifax. A rota amplia o leque de opções transatlânticas para passageiros executivos e turistas que procuram conveniência entre a América do Norte e Portugal.",
-      "source_name": "TNews",
-      "source_url": "https://tnews.pt/novas-ligacoes-aereas-chegam-a-portugal-em-2026-saiba-quais-sao/",
-      "published_at": "2026-12-04T16:15:23.659Z"
-    },
-    {
-      "id": "alecrim-re-comporta-woods-nov-2026",
-      "lang": "PT",
-      "category": "Hotels",
-      "region": "Alentejo",
-      "title": "Alecrim RE investe 50M€ em empreendimento turístico na Comporta operado pelo Independente Hotels",
-      "summary": "A promotora imobiliária Alecrim Real Estate avançou com um investimento de 50 milhões de euros para erguer o Independente Comporta Woods na Comporta. O novo resort de luxo contará com 66 villas exclusivas integradas na natureza e gestão a cargo do grupo Independente Hotels, visando o segmento VIP que procura privacidade e sustentabilidade.",
-      "source_name": "TNews",
-      "source_url": "https://tnews.pt/alecrim-re-investe-50m-em-empreendimento-turistico-na-comporta-operado-pelo-independente-hotels/",
-      "published_at": "2026-12-03T20:20:24.512Z"
-    },
-    {
-      "id": "vitor-matos-chef-do-ano-boa-cama-abr-2026",
-      "lang": "PT",
-      "category": "Restaurants & Bars",
-      "region": "Porto",
-      "title": "Prémios Guia Boa Cama Boa Mesa: Vítor Matos é o Chef do Ano 2026",
-      "summary": "O aclamado chef Vítor Matos foi coroado Chef do Ano 2026 na prestigiada cerimónia do Guia Boa Cama Boa Mesa, realizada no Terminal de Cruzeiros do Porto de Leixões. A distinção reforça o brilhantismo do seu restaurante Antiqvvm no Porto, consolidando a alta gastronomia nortenha no panorama internacional de luxo.",
-      "source_name": "Marketeer",
-      "source_url": "https://marketeer.sapo.pt/premios-guia-boa-cama-boa-mesa-2026-estes-sao-os-melhores-restaurantes-e-alojamentos-em-portugal/",
-      "published_at": "2026-12-03T20:20:24.512Z"
     }
   ]
 }
