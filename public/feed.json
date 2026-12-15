@@ -1,6 +1,90 @@
 {
-  "updated_at": "2026-12-13T22:59:47.145Z",
+  "updated_at": "2026-12-15T03:57:15.417Z",
   "items": [
+    {
+      "id": "aeroportos-nacionais-dezembro-2026",
+      "lang": "PT",
+      "category": "Flights & Routes",
+      "region": "Portugal Nationwide",
+      "published_date": "14 Dec 2026",
+      "title": "Aeroportos nacionais movimentam 65,2M de passageiros até outubro, com Porto a liderar o crescimento",
+      "summary": "Os aeroportos nacionais atingiram 65,2 milhões de passageiros nos primeiros dez meses de 2026, com o aeroporto do Porto a impulsionar cerca de 73% do acréscimo total do país. Este indicador reforça a vitalidade das conexões aéreas nacionais para planeamento de fluxos recetivos.",
+      "source_name": "TNews",
+      "source_url": "https://tnews.pt/aeroportos-nacionais-movimentam-652m-de-passageiros-ate-outubro-com-porto-a-liderar-o-crescimento/",
+      "fetched_at": "2026-12-15T03:57:15.417Z"
+    },
+    {
+      "id": "details-certificacoes-sustentabilidade-2026",
+      "lang": "PT",
+      "category": "Sustainability & Impact",
+      "region": "Algarve",
+      "published_date": "14 Dec 2026",
+      "title": "Details termina 2026 com 77 certificações de sustentabilidade em 29 ativos turísticos",
+      "summary": "A plataforma de gestão turística Details encerra o ano com 77 galardões ecológicos, incluindo novas certificações Biosphere e Green Key em ativos algarvios como o Hyatt Regency Vilamoura e o Meia Praia Lagos. A aposta consolida práticas ambientais de referência para operadores focados em turismo de qualidade.",
+      "source_name": "TNews",
+      "source_url": "https://tnews.pt/details-termina-2026-com-77-certificacoes-de-sustentabilidade-em-29-ativos-turisticos/",
+      "fetched_at": "2026-12-15T03:57:15.417Z"
+    },
+    {
+      "id": "world-travel-awards-portugal-2026",
+      "lang": "PT",
+      "category": "Trends & Disruptions",
+      "region": "Portugal Nationwide",
+      "published_date": "14 Dec 2026",
+      "title": "Portugal conquista 16 prémios mundiais nos World Travel Awards 2026",
+      "summary": "Portugal arrecadou 16 distinções na gala mundial dos World Travel Awards na Tanzânia, com o Algarve a destacar-se ao renovar o título de Melhor Destino de Praia do Mundo. O reconhecimento internacional reforça o apelo promocional do destino junto de mercados emissores globais.",
+      "source_name": "TNews",
+      "source_url": "https://tnews.pt/portugal-conquista-16-premios-mundiais-nos-world-travel-awards-2026/",
+      "fetched_at": "2026-12-15T03:57:15.417Z"
+    },
+    {
+      "id": "ft-postcard-portugal-beach",
+      "lang": "EN",
+      "category": "Experiences",
+      "region": "Portugal Nationwide",
+      "published_date": "1 Jul 2026",
+      "title": "Postcard from Portugal: the beach we call home",
+      "summary": "Financial Times highlights the enduring appeal of Portugal's coastal lifestyle, providing high-net-worth perspective on prime residential and slow-travel beach locations. This serves as vital context for luxury DMCs curating exclusive coastal hideaways.",
+      "source_name": "Financial Times",
+      "source_url": "https://www.ft.com",
+      "fetched_at": "2026-12-15T03:57:15.417Z"
+    },
+    {
+      "id": "tap-reforma-tributaria-impact-2027",
+      "lang": "PT",
+      "category": "Flights & Routes",
+      "region": "Portugal Nationwide",
+      "published_date": "14 Dec 2026",
+      "title": "Tap Air Portugal prevê alta de até 12% nas passagens com reforma tributária",
+      "summary": "A nova reforma tributária brasileira pode elevar em até 12% o custo das passagens aéreas internacionais a partir de janeiro de 2027, pressionando a demanda de longa distância. DMC’s portugueses focados no mercado brasileiro devem antecipar campanhas de vendas e fechar contratos de longo prazo para blindar os clientes contra o encarecimento dos bilhetes.",
+      "source_name": "Panrotas",
+      "source_url": "https://www.panrotas.com.br/mercado/aviacao/2026/12/tap-air-portugal-preve-alta-de-ate-12-nas-passagens-com-reforma-tributaria/209939",
+      "fetched_at": "2026-12-15T03:57:15.417Z"
+    },
+    {
+      "id": "phocuswright-travel-forward-2027-trends",
+      "lang": "EN",
+      "category": "Trends & Disruptions",
+      "region": "Portugal Nationwide",
+      "published_date": "9 Dec 2026",
+      "title": "Phocuswright publishes 2027 Travel Forward report",
+      "summary": "Phocuswright's year-end report highlights that global travel growth is moderating, with pricing driving market value more than volume while international traveler anxiety rises. Portuguese DMCs should leverage trusted human expertise and tailored luxury storytelling to reassure anxious long-haul clients from the Americas and Australasia.",
+      "source_name": "PhocusWire",
+      "source_url": "https://www.phocuswire.com/phocuswright-publishes-2027-travel-forward-report",
+      "fetched_at": "2026-12-15T03:57:15.417Z"
+    },
+    {
+      "id": "explora-journeys-mediterraneo-inverno-2026-2027",
+      "lang": "PT",
+      "category": "Experiences",
+      "region": "Lisboa & Madeira & Azores",
+      "published_date": "30 Mar 2026",
+      "title": "Explora Journeys anuncia temporada de inverno 2026-2027 no Mediterrâneo",
+      "summary": "A coleção de inverno da Explora Journeys destaca pernoites prolongados em Lisboa e na Madeira entre novembro de 2026 e março de 2027, apostando no turismo contemplativo e de baixa estação. Um DMC português pode desenhar experiências terrestres exclusivas em terra para atender a esse fluxo de cruzeiristas de alto padrão em busca de descompressão fora do verão.",
+      "source_name": "Panrotas",
+      "source_url": "https://www.panrotas.com.br/segmentos/cruzeiros/2026/03/explora-journeys-anuncia-temporada-de-inverno-2026-2027-no-mediterraneo/204938",
+      "fetched_at": "2026-12-15T03:57:15.417Z"
+    },
     {
       "id": "celestyal-lisbon-premiere",
       "lang": "PT",
@@ -1116,87 +1200,6 @@
       "source_name": "The Guardian Travel",
       "source_url": "https://www.theguardian.com/travel/article/2026/nov/18/proper-portugal-six-great-adventures-without-the-crowds",
       "fetched_at": "2026-12-05T16:29:20.855Z"
-    },
-    {
-      "id": "tap-expands-brazil-network-lisbon-saoluis",
-      "lang": "EN",
-      "category": "Flights & Routes",
-      "region": "Portugal Nationwide",
-      "published_date": "4 Nov 2026",
-      "title": "New Route of the Day (26 October 2026): TAP Air Portugal between Lisbon and Sao Luis",
-      "summary": "TAP Air Portugal has expanded its extensive South American footprint by launching a direct link to São Luís, bringing its total destination count in Brazil to 15. Portuguese DMCs can capitalize on this increased long-haul connectivity by crafting dual-continent luxury packages or specialized heritage tours tailored for high-net-worth Brazilian travelers.",
-      "source_name": "Skift / Airline Route",
-      "source_url": "https://routesonline.com/news-and-events/entry/new-route-of-the-day-26-october-2026-tap-air-portugal-between-lisbon-and-sao-luis/",
-      "fetched_at": "2026-12-05T16:29:20.855Z"
-    },
-    {
-      "id": "phocuswright-global-traveler-trends-2026",
-      "lang": "EN",
-      "category": "Trends & Disruptions",
-      "region": "Portugal Nationwide",
-      "published_date": "7 Jan 2026",
-      "title": "Global Traveler Trends 2026",
-      "summary": "Phocuswright's updated 2026 consumer research highlights a fundamental shift among long-haul travelers toward authentic regional exploration, AI-assisted trip-planning tools, and seamless digital payments. DMCs should integrate frictionless digital touchpoints and hyper-personalized local immersion into itineraries to capture tech-forward North American and Latin American markets.",
-      "source_name": "PhocusWire",
-      "source_url": "https://www.phocuswire.com/global-traveler-trends-2026-phocuswright",
-      "fetched_at": "2026-12-05T16:29:20.855Z"
-    },
-    {
-      "id": "tap-air-portugal-international-routes-expansion",
-      "lang": "EN",
-      "category": "Flights & Routes",
-      "region": "Madeira & Azores",
-      "published_date": "18 Nov 2026",
-      "title": "TAP Air Portugal Expands International Routes",
-      "summary": "TAP Air Portugal continues to bolster its global network with strategic additions connecting secondary European and Atlantic nodes, alongside robust North American stopover programs. DMCs can leverage these air corridors to seamlessly package multi-destination itineraries that combine mainland Portugal with island escapes like the Azores and Cabo Verde.",
-      "source_name": "Recommend Magazine",
-      "source_url": "https://recommend.com/the-latest/tap-air-portugal-expands-international-routes/",
-      "fetched_at": "2026-12-05T16:29:20.855Z"
-    },
-    {
-      "id": "oecd-tourism-trends-policies-2026-portugal",
-      "lang": "EN",
-      "category": "Trends & Disruptions",
-      "region": "Portugal Nationwide",
-      "published_date": "6 Jun 2026",
-      "title": "Portugal: OECD Tourism Trends and Policies 2026",
-      "summary": "The OECD’s 2026 tourism report emphasizes a national policy push across Portugal toward geographical dispersal, visitor-flow management, and sustainable resilience against climate shifts. DMCs can adapt by routing long-haul clients away from congested urban centers into emerging interior regions like the Alentejo and lesser-visited northern valleys.",
-      "source_name": "OECD",
-      "source_url": "https://www.oecd.org/en/publications/reports/2026/06/oecd-tourism-trends-policies-2026_13326fe2.html",
-      "fetched_at": "2026-12-05T16:29:20.855Z"
-    },
-    {
-      "id": "hyatt-andaz-lisbon-opening-2026",
-      "lang": "PT",
-      "category": "Hotels",
-      "region": "Lisboa",
-      "title": "Andaz Lisbon: O primeiro verdadeiro hotel de luxo e lifestyle abre na capital",
-      "summary": "A Hyatt inaugurou o aguardado Andaz Lisbon, contando com 170 quartos de alta gama e um sofisticado rooftop com vista panorâmica. Esta abertura marca a chegada da marca de luxo e lifestyle da rede a Portugal, reforçando a oferta de alto padrão para viajantes VIP.",
-      "source_name": "TNews",
-      "source_url": "https://tnews.pt/hyatt-preve-abrir-tres-novos-hoteis-em-portugal-nos-proximos-dois-anos/",
-      "published_at": "2026-12-04T16:15:23.659Z"
-    },
-    {
-      "id": "michelin-keys-portugal-september-2026",
-      "lang": "PT",
-      "category": "Hotels",
-      "region": "Portugal",
-      "title": "Guia Michelin distingue novos hotéis em Portugal com Chaves de Excelência",
-      "summary": "O Guia Michelin revelou a sua prestigiada seleção de Chaves para a hotelaria nacional, destacando novas unidades de referência de norte a sul do país. A distinção premeia o design excecional, a arquitetura e a autenticidade, elevando o perfil de Portugal no turismo de luxo global.",
-      "source_name": "NiT",
-      "source_url": "https://www.nit.pt/fora-de-casa/hoteis/portugal-tem-16-novos-hoteis-com-chaves-michelin-e-cinco-sao-no-porto",
-      "published_at": "2026-12-04T16:15:23.659Z"
-    },
-    {
-      "id": "voco-the-seven-lisbon-2026",
-      "lang": "PT",
-      "category": "Hotels",
-      "region": "Lisboa",
-      "title": "IHG traz a marca premium voco para o coração de Lisboa com a abertura do The 7",
-      "summary": "A IHG Hotels & Resorts concretizou a estreia da marca premium voco na capital através da reconversão do histórico edifício na Rua Áurea. O projeto combina um design contemporâneo e acolhedor com o conforto ideal para estadias executivas e de lazer de alto nível.",
-      "source_name": "TNews",
-      "source_url": "https://tnews.pt/lisboa-recebe-primeiro-hotel-voco-em-2026/",
-      "published_at": "2026-12-04T16:15:23.659Z"
     }
   ]
 }
