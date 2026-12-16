@@ -1,6 +1,102 @@
 {
-  "updated_at": "2026-12-16T03:03:21.598Z",
+  "updated_at": "2026-12-16T18:12:05.929Z",
   "items": [
+    {
+      "id": "sky-express-lisboa-atenas",
+      "lang": "PT",
+      "category": "Flights & Routes",
+      "region": "Lisboa",
+      "published_date": "16 Dec 2026",
+      "title": "SKY express quer chegar aos voos diários entre Lisboa e Atenas e prevê superar os 44 mil passageiros em 2026",
+      "summary": "A companhia aérea SKY express ambiciona operar voos diários na rota entre Lisboa e Atenas, antecipando ultrapassar os 44 mil passageiros transportados nesta ligação durante 2026. Este reforço consolida a conectividade aérea direta entre Portugal e a Grécia, impulsionando o fluxo turístico bilateral.",
+      "source_name": "TNews",
+      "source_url": "https://tnews.pt/sky-express-quer-chegar-aos-voos-diarios-entre-lisboa-e-atenas-e-preve-superar-os-44-mil-passageiros-em-2026/",
+      "fetched_at": "2026-12-16T18:12:05.929Z"
+    },
+    {
+      "id": "sata-air-acores-natal",
+      "lang": "PT",
+      "category": "Flights & Routes",
+      "region": "Madeira & Azores",
+      "published_date": "16 Dec 2026",
+      "title": "SATA Air Açores prevê realizar 16 voos no dia de Natal",
+      "summary": "A SATA Air Açores programou a realização de 16 voos operacionais durante o próprio dia de Natal para assegurar a mobilidade inter-ilhas no arquipélago. A operação garante a coesão territorial e o transporte essencial para residentes e passageiros a circular na região durante a época festiva.",
+      "source_name": "TNews",
+      "source_url": "https://tnews.pt/sata-air-acores-preve-realizar-16-voos-no-dia-de-natal/",
+      "fetched_at": "2026-12-16T18:12:05.929Z"
+    },
+    {
+      "id": "barometro-anav-natal-2026",
+      "lang": "PT",
+      "category": "Trends & Disruptions",
+      "region": "Portugal Nationwide",
+      "published_date": "16 Dec 2026",
+      "title": "63% das agências de viagens registam quebra nas reservas para o Natal e Passagem de Ano",
+      "summary": "Um barómetro recente da ANAV em conjunto com a Universidade Europeia indica que 63% das agências de viagens apontam para quebras nas reservas turísticas na época festiva devido à subida de preços. A tendência reflete uma maior pressão orçamentária para os consumidores e cautela redobrada no mercado interno.",
+      "source_name": "TNews",
+      "source_url": "https://tnews.pt/63-das-agencias-de-viagens-registam-quebra-nas-reservas-para-o-natal-e-passagem-de-ano/",
+      "fetched_at": "2026-12-16T18:12:05.929Z"
+    },
+    {
+      "id": "estrategia-turismo-2035-financiamento",
+      "lang": "PT",
+      "category": "Sustainability & Impact",
+      "region": "Portugal Nationwide",
+      "published_date": "15 Dec 2026",
+      "title": "Estratégia Turismo 2035 prevê 500 milhões para financiar empresas do setor",
+      "summary": "A recém-apresentada Estratégia Turismo 2035 destina 500 milhões de euros ao financiamento e capitalização de empresas turísticas, com forte foco na competitividade do interior e no alargamento do programa REVIVE. A medida visa transitar o foco do volume para a criação sustentável de valor no ecossistema turístico nacional.",
+      "source_name": "ECO",
+      "source_url": "https://eco.sapo.pt/2026/12/15/estrategia-turismo-2035-preve-500-milhoes-para-financiar-empresas-do-setor/",
+      "fetched_at": "2026-12-16T18:12:05.929Z"
+    },
+    {
+      "id": "portugal-lidera-mercados-brasil",
+      "lang": "PT",
+      "category": "Trends & Disruptions",
+      "region": "Portugal Nationwide",
+      "published_date": "16 Dec 2026",
+      "title": "Portugal lidera mercados europeus para o Brasil com crescimento de 17,7% até novembro",
+      "summary": "Portugal consolidou a liderança destacada entre os mercados emissores europeus rumo ao Brasil, registando um crescimento de 17,7% nas viagens acumuladas até novembro. Os dados reforçam a forte complementaridade transatlântica e o dinamismo das ligações aéreas regulares entre os dois países.",
+      "source_name": "TNews",
+      "source_url": "https://tnews.pt/portugal-lidera-mercados-europeus-para-o-brasil-com-crescimento-de-177-ate-novembro/",
+      "fetched_at": "2026-12-16T18:12:05.929Z"
+    },
+    {
+      "id": "guardian-matosinhos-porto-2026",
+      "lang": "EN",
+      "category": "Experiences",
+      "region": "Porto & North",
+      "published_date": "9 Jun 2026",
+      "title": "How Porto's gritty, industrial neighbour became a cool coastal hotspot",
+      "summary": "The Guardian spotlights Matosinhos, detailing how the former industrial fishing district near Porto has evolved into a vibrant coastal hotspot featuring cutting-edge architecture by Álvaro Siza and exceptional seafood. This cultural revitalization offers luxury DMCs a compelling new extension for travelers seeking contemporary design paired with authentic maritime heritage.",
+      "source_name": "The Guardian Travel",
+      "source_url": "https://www.theguardian.com/travel/article/2026/jun/09/how-portos-gritty-industrial-neighbour-became-a-cool-coastal-hotspot",
+      "fetched_at": "2026-12-16T18:12:05.929Z"
+    },
+    {
+      "id": "tap-amplia-operacao-brasil-inverno-2026",
+      "lang": "PT",
+      "category": "Flights & Routes",
+      "region": "Portugal Nationwide",
+      "published_date": "17 Nov 2026",
+      "title": "Tap amplia operação para o Brasil no inverno europeu com 97 voos semanais",
+      "summary": "A TAP Air Portugal consolidou sua malha de inverno com 97 voos semanais ligando 15 cidades brasileiras aos hubs de Lisboa e Porto. Essa alta conectividade fortalece a captação de turistas sul-americanos na temporada de menor movimento na Europa, permitindo aos DMCs desenhar roteiros focados em turismo desacelerado.",
+      "source_name": "Panrotas",
+      "source_url": "https://www.panrotas.com.br/mercado/aviacao/2026/11/tap-amplia-operacao-para-o-brasil-no-inverno-europeu-com-97-voos-semanais/234394",
+      "fetched_at": "2026-12-16T18:12:05.929Z"
+    },
+    {
+      "id": "turismo-portugal-empresas-360-2027",
+      "lang": "PT",
+      "category": "Sustainability & Impact",
+      "region": "Portugal Nationwide",
+      "published_date": "16 Dec 2026",
+      "title": "Turismo de Portugal quer alargar Programa Empresas Turismo 360º a todo o setor e atribuir primeiro selo ESG Leader em 2027",
+      "summary": "O Turismo de Portugal anunciou para 2027 a expansão do programa Empresas Turismo 360º e a introdução do selo ESG Leader, reforçando o alinhamento do setor com dados e métricas rigorosas de sustentabilidade. A iniciativa apoia DMCs na avaliação de risco e na integração de fornecedores nacionais que demonstrem desempenho ambiental e de governação transparente.",
+      "source_name": "TNews",
+      "source_url": "https://www.tnews.pt/turismo-de-portugal-quer-alargar-programa-empresas-turismo-360o-a-todo-o-setor-e-atribuir-primeiro-selo-esg-leader-em-2027/",
+      "fetched_at": "2026-12-16T18:12:05.929Z"
+    },
     {
       "id": "estrategia-turismo-2035-valor-500m",
       "lang": "PT",
@@ -1104,102 +1200,6 @@
       "source_name": "TNews",
       "source_url": "https://tnews.pt/apeno-lanca-primeira-certificacao-de-enoturismo-em-portugal-para-incentivar-praticas-sustentaveis/",
       "fetched_at": "2026-12-07T10:02:48.314Z"
-    },
-    {
-      "id": "altis-prime-quarto-limpa-mar",
-      "lang": "PT",
-      "category": "Regenerative & Conservation",
-      "region": "Lisboa",
-      "published_date": "26 Oct 2026",
-      "title": "Altis Prime adere a iniciativa que envolve hotéis na recolha de resíduos plásticos do mar",
-      "summary": "O hotel Altis Prime integrou o projeto \"O Quarto que Limpa o Mar\" em parceria com a ECO-ONE e a Gravity Wave, permitindo que os hóspedes financiem a retirada de plástico do Atlântico através da abdicação da limpeza diária. O projeto integra pescadores locais de Lisboa e Setúbal, oferecendo aos clientes de luxo uma opção direta de impacto comunitário e ambiental.",
-      "source_name": "TNews",
-      "source_url": "https://tnews.pt/altis-prime-adere-a-iniciativa-que-envolve-hoteis-na-recolha-de-residuos-plasticos-do-mar/",
-      "fetched_at": "2026-12-07T10:02:48.314Z"
-    },
-    {
-      "id": "moeve-world2fly-saf-lisbon-flight",
-      "lang": "PT",
-      "category": "Sustainability & Impact",
-      "region": "Lisboa",
-      "published_date": "23 Nov 2026",
-      "title": "Moeve e World2Fly operam voo entre Madrid e Lisboa com 6% de combustível sustentável e discutem descarbonização da aviação",
-      "summary": "A Moeve e a World2Fly realizaram um voo pioneiro entre Madrid e Lisboa utilizando uma mistura inovadora de combustíveis sustentáveis (SAF e e-SAF) para reduzir a pegada carbónica. Este marco reforça as discussões sobre a descarbonização da aviação na Península Ibérica, com relevância direta para as operações de viagens corporativas e de luxo.",
-      "source_name": "TNews",
-      "source_url": "https://tnews.pt/moeve-e-world2fly-operam-voo-entre-madrid-e-lisboa-com-6-de-combustivel-sustentavel-e-discutem-descarbonizacao-da-aviacao/",
-      "fetched_at": "2026-12-07T10:02:48.314Z"
-    },
-    {
-      "id": "ryanair-porto-novas-rotas-verao-2027",
-      "lang": "PT",
-      "category": "Flights & Routes",
-      "region": "Porto & North",
-      "published_date": "9 Oct 2026",
-      "title": "Ryanair vai abrir três novas rotas em direção a Portugal, mas só chegam ao Porto",
-      "summary": "A Ryanair anunciou o reforço da sua capacidade no Aeroporto Francisco Sá Carneiro com três novas rotas para o verão de 2027, ligando o Porto a Friedrichshafen, Exeter e Bournemouth. Esta expansão a norte contrasta com as restrições de slots apontadas pela companhia em Lisboa, reforçando a conectividade britânica e alemã da região.",
-      "source_name": "Jornal de Negócios",
-      "source_url": "https://www.jornaldenegocios.pt/empresas/detalhe/ryanair-vai-baixar-tres-novas-rotas-em-direcao-a-portugal-mas-so-chegam-ao-porto",
-      "fetched_at": "2026-12-06T16:30:58.383Z"
-    },
-    {
-      "id": "ahp-balanco-turismo-outono-inverno-2026",
-      "lang": "PT",
-      "category": "Trends & Disruptions",
-      "region": "Portugal Nationwide",
-      "published_date": "19 Oct 2026",
-      "title": "Preço médio da hotelaria no verão sobe 3%, mas reservas para outono abrandam",
-      "summary": "Dados revelados pela Associação da Hotelaria de Portugal indicam que, apesar do crescimento registado no verão, os hoteleiros enfrentam perspetivas mais cautelosas para o final do ano, com quebras nas reservas em carteira. A instabilidade geopolítica e o aumento dos custos operacionais e energéticos lideram as principais preocupações do setor.",
-      "source_name": "ECO",
-      "source_url": "https://eco.sapo.pt/2026/10/19/preco-medio-da-hotelaria-no-verao-sobe-3-mas-reservas-para-outono-abrandam/",
-      "fetched_at": "2026-12-06T16:30:58.383Z"
-    },
-    {
-      "id": "ponta-delgada-novas-companhias-canada-austria",
-      "lang": "PT",
-      "category": "Flights & Routes",
-      "region": "Madeira & Azores",
-      "published_date": "5 May 2026",
-      "title": "Ponta Delgada vai ter novas companhias e aumentar voos para o Canadá e Áustria",
-      "summary": "O Aeroporto de Ponta Delgada reforça a sua acessibilidade transatlântica e europeia com a entrada da Air Canada e da WestJet em rotas diretas para Toronto, concorrendo com a Azores Airlines. Em simultâneo, a Austrian Airlines passa a ligar o arquipélago a Viena, dinamizando o turismo açoriano.",
-      "source_name": "Jornal de Negócios",
-      "source_url": "https://www.jornaldenegocios.pt/empresas/detalhe/ponta-delgada-vai-ter-novas-companhias-e-aumentar-voos-para-o-canada-e-austria",
-      "fetched_at": "2026-12-06T16:30:58.383Z"
-    },
-    {
-      "id": "aci-europe-trafego-aereo-outubro-2026",
-      "lang": "PT",
-      "category": "Flights & Routes",
-      "region": "Portugal Nationwide",
-      "published_date": "4 Dec 2026",
-      "title": "Tráfego aéreo europeu cresce 1,9% em outubro, mas pequenos aeroportos perdem passageiros",
-      "summary": "O relatório da ACI Europe aponta para um crescimento moderado de 1,9% no tráfego de passageiros na rede aeroportuária europeia durante o mês de outubro de 2026. A associação destaca a resiliência das viagens de lazer, embora persista um cenário de ajustamentos seletivos de capacidade devido aos custos com combustíveis e fatores geopolíticos.",
-      "source_name": "TNEWS",
-      "source_url": "https://tnews.pt/trafego-aereo-europeu-cresce-19-em-outubro-mas-pequenos-aeroportos-perdem-passageiros/",
-      "fetched_at": "2026-12-06T16:30:58.383Z"
-    },
-    {
-      "id": "turismo-portugal-foco-em-valor-2026",
-      "lang": "PT",
-      "category": "Trends & Disruptions",
-      "region": "Portugal Nationwide",
-      "published_date": "17 Aug 2026",
-      "title": "Turismo português abranda, mas não “quebra”. Setor navega nova fase focada em valor",
-      "summary": "Os principais líderes associativos do turismo nacional confirmam a transição para um ciclo de crescimento mais maduro e exigente em 2026, com foco na subida de proveitos e estadias em unidades de alta gama. O objetivo central passa por priorizar serviços de maior valor acrescentado em detrimento do simples aumento bruto de visitantes.",
-      "source_name": "ECO",
-      "source_url": "https://eco.sapo.pt/2026/08/17/turismo-portugues-abranda-mas-nao-quebra-setor-navega-nova-fase-focada-em-valor/",
-      "fetched_at": "2026-12-06T16:30:58.383Z"
-    },
-    {
-      "id": "guardian-matosinhos-portugal-2026",
-      "lang": "EN",
-      "category": "Experiences",
-      "region": "Porto & North",
-      "published_date": "9 Jun 2026",
-      "title": "Zoning in: How Porto's gritty, industrial neighbour became a cool coastal hotspot",
-      "summary": "The Guardian spotlights Matosinhos, detailing how its retro seafood canneries and industrial edge have transformed into a contemporary coastal hotspot with great art spaces. This evolution provides luxury DMCs with fresh, off-the-beaten-path culinary excursions adjacent to Porto.",
-      "source_name": "The Guardian Travel",
-      "source_url": "https://www.theguardian.com/travel/article/2026/jun/09/how-portos-gritty-industrial-neighbour-became-a-cool-coastal-hotspot",
-      "fetched_at": "2026-12-06T16:30:58.383Z"
     }
   ]
 }
