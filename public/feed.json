@@ -1,6 +1,90 @@
 {
-  "updated_at": "2026-12-18T14:12:52.550Z",
+  "updated_at": "2026-12-19T13:28:26.255Z",
   "items": [
+    {
+      "id": "experimental-porto-opening",
+      "lang": "PT",
+      "category": "Hotels",
+      "region": "Porto & North",
+      "published_date": "2 Dec 2026",
+      "title": "Experimental abre primeiro hotel em Portugal em dezembro e prepara estreia na Comporta",
+      "summary": "O grupo francês Experimental inaugurou a 10 de dezembro o Experimental Porto no histórico Hotel Infante Sagres, contando com 85 quartos e um restaurante com assinatura da chef Manu Buffara. Esta abertura reforça a oferta hoteleira de luxo no Norte e antecede a prevista expansão do grupo para a Comporta em 2027.",
+      "source_name": "TNews",
+      "source_url": "https://tnews.pt/experimental-abre-primeiro-hotel-em-portugal-em-dezembro-e-prepara-estreia-na-comporta/",
+      "fetched_at": "2026-12-19T13:28:26.255Z"
+    },
+    {
+      "id": "metro-lisboa-greve-dezembro",
+      "lang": "PT",
+      "category": "Trends & Disruptions",
+      "region": "Lisboa",
+      "published_date": "17 Dec 2026",
+      "title": "Metro de Lisboa: trabalhadores em greve a 31 de dezembro",
+      "summary": "Os trabalhadores do Metro de Lisboa convocaram uma greve para o dia 31 de dezembro, coincidindo com as celebrações da Passagem de Ano na capital. Esta paralisação representa uma disrupção significativa na mobilidade urbana e na logística de transporte para visitantes e residentes durante a época festiva.",
+      "source_name": "ECO",
+      "source_url": "https://eco.sapo.pt/2026/12/17/metro-de-lisboa-trabalhadores-em-greve-a-31-de-dezembro/",
+      "fetched_at": "2026-12-19T13:28:26.255Z"
+    },
+    {
+      "id": "guardian-fishermens-trail-algarve-2026",
+      "lang": "EN",
+      "category": "Sustainability & Impact",
+      "region": "Algarve",
+      "published_date": "24 Jun 2026",
+      "title": "The ultimate beach hike: Portugal's Fishermen's Trail reveals the Algarve's wild side",
+      "summary": "This feature examines the rugged coastal paths of the Fishermen's Trail, emphasizing low-impact slow travel along the southern shores. It showcases the shifting demand toward protected natural landscapes and wild coastal walks over traditional resort tourism.",
+      "source_name": "The Guardian Travel",
+      "source_url": "https://www.theguardian.com/travel/article/2026/jun/24/the-ultimate-beach-hike-portugals-fishermens-trail-reveals-the-algarves-wild-side",
+      "fetched_at": "2026-12-19T13:28:26.255Z"
+    },
+    {
+      "id": "guardian-autumn-sun-portugal-2026",
+      "lang": "EN",
+      "category": "Trends & Disruptions",
+      "region": "Portugal Nationwide",
+      "published_date": "18 Oct 2026",
+      "title": "'We hang on to summer a little longer here': five of the best places for autumn sun in Europe and Turkey",
+      "summary": "The Guardian highlights shoulder-season destinations across Portugal that maintain warm climates and vibrant local life long after peak summer crowds dissipate. This trend reinforces the strategic value of booking autumn luxury escapes focused on unhurried coastal discovery.",
+      "source_name": "The Guardian Travel",
+      "source_url": "https://www.theguardian.com/travel/article/2026/oct/18/we-hang-on-to-summer-a-little-longer-here-five-of-the-best-places-for-autumn-sun-in-europe-and-turkey",
+      "fetched_at": "2026-12-19T13:28:26.255Z"
+    },
+    {
+      "id": "porto-nonstop-us-routes-2027",
+      "lang": "EN",
+      "category": "Flights & Routes",
+      "region": "Porto & North",
+      "published_date": "15 Dec 2026",
+      "title": "Porto Nonstop from the U.S.: 2 New Routes for 2027 (and Our Guides' 2-Day Plan)",
+      "summary": "Expanding direct North American air connectivity—including Delta's New York JFK service, American Airlines' upcoming Philadelphia-Porto route using the A321XLR, and TAP's Washington Dulles connection—is shifting long-haul arrivals straight to northern gateways. Portuguese DMCs should immediately update arrival logistics to anchor multi-day regional itineraries directly in Porto and the Douro Valley rather than routing exclusively via Lisbon.",
+      "source_name": "Voldeluxe",
+      "source_url": "https://voldeluxe.com/porto-nonstop-from-the-us-2-new-routes-for-2027/",
+      "fetched_at": "2026-12-19T13:28:26.255Z"
+    },
+    {
+      "id": "portugal-luxury-travel-trends-2027",
+      "lang": "EN",
+      "category": "Experiences",
+      "region": "Douro | Alentejo & Comporta | Madeira & Azores",
+      "published_date": "2 Sep 2026",
+      "title": "Portugal's Luxury Travel Trends for 2027",
+      "summary": "High-net-worth long-haul travelers are increasingly prioritizing deep privacy, secluded villa estates in Comporta or private quintas in the Douro, and slow-travel immersion over multi-city whirlwind circuits. DMC itinerary design must shift away from fragmented regional hopping toward extended, single-region stays focused on discreet luxury and local authenticity.",
+      "source_name": "Luxury Travel Intelligence",
+      "source_url": "https://www.luxurytravelintel.com/portugals-luxury-travel-trends-for-2027",
+      "fetched_at": "2026-12-19T13:28:26.255Z"
+    },
+    {
+      "id": "lisbon-2027-routes-hotels-expansion",
+      "lang": "EN",
+      "category": "Hotels | Restaurants & Bars",
+      "region": "Lisboa",
+      "published_date": "14 Dec 2026",
+      "title": "Lisbon Heads Into 2027 With New Routes and Hotels: What It Means for Visitors and Tour Operators",
+      "summary": "Lisbon is ramping up its hospitality capacity and long-haul connections—highlighted by new direct routes like GOL from Rio de Janeiro and upcoming seasonal services—driving a surge in stopover and short-stay traffic. Local DMCs must curate high-impact, time-efficient urban modules to convert transit passengers into deeply engaged cultural explorers.",
+      "source_name": "FTN News",
+      "source_url": "https://ftnnews.com/news/lisbon-heads-into-2027-with-new-routes-and-hotels-what-it-means-for-visitors-and-tour-operators",
+      "fetched_at": "2026-12-19T13:28:26.255Z"
+    },
     {
       "id": "radar-tnews-bernardo-trindade-2026",
       "lang": "PT",
@@ -1116,90 +1200,6 @@
       "source_name": "Afar",
       "source_url": "https://www.afar.com/travel-guides/portugal/things-to-do",
       "fetched_at": "2026-12-08T19:39:59.839Z"
-    },
-    {
-      "id": "afar-douro-river-cruise-roam-tauck",
-      "lang": "EN",
-      "category": "Experiences",
-      "region": "Douro",
-      "published_date": "10 Apr 2026",
-      "title": "How a Douro River Cruise Brings the Vineyards to You",
-      "summary": "Afar evaluates the active river cruise experience along the Douro Valley aboard custom vessel MS Andorinha. It highlights how immersive wine tastings and vineyard hikes shape modern luxury travel preferences in northern Portugal.",
-      "source_name": "Afar",
-      "source_url": "https://www.afar.com/magazine/douro-river-cruise-with-wine-food-and-hiking",
-      "fetched_at": "2026-12-08T19:39:59.839Z"
-    },
-    {
-      "id": "sul-mediterraneo-dependencia-verao",
-      "lang": "PT",
-      "category": "Trends & Disruptions",
-      "region": "Portugal Nationwide",
-      "published_date": "29 May 2026",
-      "title": "Sul do Mediterrâneo ainda depende do verão para sucesso do Turismo, diz pesquisa",
-      "summary": "Um levantamento da The Data Appeal Company indica que Portugal apresenta uma taxa de dependência do verão de 54,5%, equilibrando melhor a sazonalidade que concorrentes como Grécia e Croácia. DMCs portugueses podem aproveitar essa resiliência para intensificar campanhas focadas em experiências de outono e inverno direcionadas a mercados de longa distância.",
-      "source_name": "Panrotas",
-      "source_url": "https://www.panrotas.com.br/mercado/pesquisas/2026/05/sul-do-mediterraneo-ainda-depende-do-verao-para-sucesso-do-turismo-diz-pesquisa_231189.html",
-      "fetched_at": "2026-12-08T19:39:59.839Z"
-    },
-    {
-      "id": "europe-travel-trends-phocuswright",
-      "lang": "EN",
-      "category": "Trends & Disruptions",
-      "region": "Portugal Nationwide",
-      "published_date": "7 Sep 2026",
-      "title": "Discussing the latest trends in travel demand and dispersal",
-      "summary": "Discussions at Phocuswright Europe highlight that intentional destination dispersal and shoulder-season promotion are critical to mitigating overcrowding. A Portuguese DMC can leverage this trend by routing non-EU long-haul clients away from saturated hotspots into emerging regions like the Alentejo and central Portugal.",
-      "source_name": "PhocusWire",
-      "source_url": "https://www.phocuswire.com/discussing-the-latest-trends-in-travel-demand-and-dispersal",
-      "fetched_at": "2026-12-08T19:39:59.839Z"
-    },
-    {
-      "id": "turismo-outlook-outubro-2026",
-      "lang": "PT",
-      "category": "Trends & Disruptions",
-      "region": "Portugal Nationwide",
-      "published_date": "30 Nov 2026",
-      "title": "Tourism Outlook - October 2026",
-      "summary": "TravelBI data from Turismo de Portugal demonstrates strong year-to-date growth with significant regional increases in the North, Alentejo, and Centro. DMC itinerary designers should capitalize on these shifting regional performance metrics to position off-the-beaten-path cultural packages for incoming long-haul travelers.",
-      "source_name": "TravelBI by Turismo de Portugal",
-      "source_url": "https://travelbi.turismodeportugal.pt/en/news/tourism-outlook-october-2026/",
-      "fetched_at": "2026-12-08T19:39:59.839Z"
-    },
-    {
-      "id": "congresso-turismo-interior-guarda",
-      "lang": "PT",
-      "category": "Sustainability & Impact",
-      "region": "Porto & North",
-      "published_date": "16 Nov 2026",
-      "title": "Guarda recebe Congresso Mundial de Turismo do Interior com mais de 650 participantes de 18 países",
-      "summary": "A segunda edição do Congresso Mundial de Turismo do Interior reuniu especialistas na Guarda para debater a identidade dos territórios e a sustentabilidade ambiental em regiões de baixa densidade. O evento fomenta parcerias comunitárias valiosas para enriquecer itinerários fora dos grandes centros urbanos.",
-      "source_name": "TNews",
-      "source_url": "https://tnews.pt/guarda-recebe-congresso-mundial-de-turismo-do-interior-com-mais-de-650-participantes-de-18-pais-de-18-paises/",
-      "fetched_at": "2026-12-08T19:39:59.839Z"
-    },
-    {
-      "id": "wttc-eu-sustainable-tourism-strategy",
-      "lang": "PT",
-      "category": "Sustainability & Impact",
-      "region": "Portugal Nationwide",
-      "published_date": "11 Nov 2026",
-      "title": "WTTC pede maior cooperação público-privada para concretizar Estratégia de Sustentabilidade da UE",
-      "summary": "O Conselho Mundial de Viagens e Turismo manifestou apoio à primeira Estratégia de Turismo Sustentável da União Europeia, destacando prioridades como a gestão de destinos e a transição verde. A diretriz orienta os operadores locais na adoção de políticas de descarbonização e cooperação institucional a longo prazo.",
-      "source_name": "TNews",
-      "source_url": "https://tnews.pt/wttc-pede-maior-cooperacao-publico-privada-para-concretizar-estrategia-de-turismo-sustentavel-da-ue/",
-      "fetched_at": "2026-12-08T19:39:59.839Z"
-    },
-    {
-      "id": "delta-porto-nova-iorque-jfk-2027",
-      "lang": "PT",
-      "category": "Flights & Routes",
-      "region": "Porto & North",
-      "published_date": "4 Dec 2026",
-      "title": "Delta vai ligar o Porto a Nova Iorque durante quase todo o ano a partir de 2027",
-      "summary": "A Delta Air Lines vai prolongar a sua operação direta entre o Porto e Nova Iorque-JFK para dez meses por ano a partir de 2027, operando com exceção de janeiro e fevereiro. Esta medida consolida a forte procura norte-americana na região Norte e otimiza a conectividade transatlântica para operadores turísticos.",
-      "source_name": "TNEWS",
-      "source_url": "https://tnews.pt/delta-vai-ligar-o-porto-a-nova-iorque-durante-quase-todo-o-ano-a-partir-de-2027/",
-      "fetched_at": "2026-12-07T20:56:16.859Z"
     }
   ]
 }
