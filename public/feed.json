@@ -1,6 +1,102 @@
 {
-  "updated_at": "2026-12-19T13:28:26.255Z",
+  "updated_at": "2026-12-20T13:37:58.487Z",
   "items": [
+    {
+      "id": "concessao-pousadas-portugal-fim",
+      "lang": "PT",
+      "category": "Trends & Disruptions",
+      "region": "Portugal Nationwide",
+      "published_date": "16 Dec 2026",
+      "title": "Concessão das Pousadas de Portugal acaba (mesmo) a 31 de dezembro",
+      "summary": "A Enatur notificou o Grupo Pestana de que a exploração das Pousadas de Portugal termina a 31 de dezembro de 2026, contrariando extensões propostas pelo Ministério da Economia. Esta mudança afeta diretamente o panorama da hotelaria histórica e de charme gerida em rede no país.",
+      "source_name": "Jornal de Negócios",
+      "source_url": "https://www.jornaldenegocios.pt/empresas/turismo---lazer/detalhe/concessao-das-pousadas-de-portugal-acaba-mesmo-a-31-de-dezembro",
+      "fetched_at": "2026-12-20T13:37:58.487Z"
+    },
+    {
+      "id": "ctp-congresso-apavt-marraquexe",
+      "lang": "PT",
+      "category": "Trends & Disruptions",
+      "region": "Portugal Nationwide",
+      "published_date": "05 Dec 2026",
+      "title": "“Queremos e podemos criar mais riqueza” no turismo, diz Francisco Calheiros",
+      "summary": "Durante o 51º Congresso da APAVT em Marraquexe, o presidente da CTP defendeu que o turismo nacional mantém forte capacidade de crescimento em valor. O posicionamento estratégico reforça a atater o foco para mercados de alto rendimento e maior competitividade internacional.",
+      "source_name": "Jornal de Negócios",
+      "source_url": "https://www.jornaldenegocios.pt/empresas/detalhe/queremos-e-podemos-criar-mais-riqueza-no-turismo-diz-francisco-calheiros",
+      "fetched_at": "2026-12-20T13:37:58.487Z"
+    },
+    {
+      "id": "afar-porto-flights-2025",
+      "lang": "EN",
+      "category": "Flights & Routes",
+      "region": "Porto & North",
+      "published_date": "2 Oct 2025",
+      "title": "Delta Announces New Flights to Porto, Portugal",
+      "summary": "AFAR breaks down Delta Air Lines' seasonal nonstop service connecting New York-JFK directly to Porto. This route expansion significantly streamlines travel logistics for North American luxury clients seeking direct access to northern Portugal and the Douro Valley.",
+      "source_name": "Afar",
+      "source_url": "https://www.afar.com/news/delta-announces-new-flights-to-porto-portugal",
+      "fetched_at": "2026-12-20T13:37:58.487Z"
+    },
+    {
+      "id": "braztoa-alentejo-convencao",
+      "lang": "PT",
+      "category": "Experiences",
+      "region": "Alentejo & Comporta",
+      "published_date": "23 Oct 2026",
+      "title": "Encontro com ministro do Turismo de Portugal encerra Convenção Braztoa no Alentejo",
+      "summary": "A convenção anual da Braztoa reuniu operadores brasileiros no Alentejo para uma imersão cultural em vinhos, azeites e turismo de alto padrão, reforçando o posicionamento da região para o mercado sul-americano. DMC's podem capitalizar essa tendência criando roteiros enogastronômicos exclusivos focados na herança romana e produtores locais do Alentejo.",
+      "source_name": "Panrotas",
+      "source_url": "https://www.panrotas.com.br/mercado/operadoras/2026/10/23/encontro-com-ministro-do-turismo-de-portugal-encerra-convencao-braztoa-no-alentejo/218320",
+      "fetched_at": "2026-12-20T13:37:58.487Z"
+    },
+    {
+      "id": "tap-orlando-nova-rota",
+      "lang": "PT",
+      "category": "Flights & Routes",
+      "region": "Lisboa",
+      "published_date": "30 Oct 2026",
+      "title": "Tap Air Portugal lança nova rota direta entre Lisboa e Orlando",
+      "summary": "A TAP inaugurou uma nova ligação direta entre Lisboa e Orlando operada três vezes por semana em Airbus A330, ampliando as portas de entrada para viajantes norte-americanos. Uma DMC portuguesa pode desenhar pacotes combinados de stopover em Lisboa direcionados a famílias e turistas dos EUA que voam por esta nova rota.",
+      "source_name": "Panrotas",
+      "source_url": "https://www.panrotas.com.br/aviacao/novas-rotas/2026/10/30/tap-air-portugal-lanca-nova-rota-direta-entre-lisboa-e-orlando/218465",
+      "fetched_at": "2026-12-20T13:37:58.487Z"
+    },
+    {
+      "id": "data-appeal-mediterraneo-sazonalidade",
+      "lang": "PT",
+      "category": "Trends & Disruptions",
+      "region": "Portugal Nationwide",
+      "published_date": "29 May 2026",
+      "title": "Sul do Mediterrâneo ainda depende do verão para sucesso do Turismo, diz pesquisa",
+      "summary": "Um levantamento recente indica que Portugal apresenta uma taxa de dependência do verão de 54,5% e aponta o crescimento da conectividade aérea na baixa temporada, além de destacar que viajantes de longa distância buscam hotéis superiores fora dos meses de pico. DMCs devem utilizar esses dados para atrair clientes overseas com propostas de viagens na shoulder-season, fugindo da superlotação estival.",
+      "source_name": "Panrotas",
+      "source_url": "https://www.panrotas.com.br/mercado/pesquisas-e-estatisticas/2026/05/29/sul-do-mediterraneo-ainda-depende-do-verao-para-sucesso-do-turismo-diz-pesquisa/215783",
+      "fetched_at": "2026-12-20T13:37:58.487Z"
+    },
+    {
+      "id": "scenic-azure-douro-slow-travel",
+      "lang": "EN",
+      "category": "Experiences",
+      "region": "Douro",
+      "published_date": "09 Jun 2026",
+      "title": "Why the Douro is Portugal's ultimate slow travel escape",
+      "summary": "Australasian long-haul travelers are increasingly viewing the Douro Valley as a premier slow-travel escape, prioritizing immersive river cruising over rushed sightseeing. Portuguese DMCs should package slow-paced, boutique estate visits and river excursions to cater to this high-yielding luxury demographic.",
+      "source_name": "Executive Traveller",
+      "source_url": "https://www.executivetraveller.com/why-the-douro-is-portugals-ultimate-slow-travel-escape",
+      "fetched_at": "2026-12-20T13:37:58.487Z"
+    },
+    {
+      "id": "eu-app-digital-fronteiras-schengen",
+      "lang": "PT",
+      "category": "Major Regulations & Mobility",
+      "region": "Portugal Nationwide",
+      "published_date": "4 Dec 2026",
+      "title": "União Europeia avança com aplicação digital para desatravancar fronteiras externas do espaço Schengen",
+      "summary": "A União Europeia alcançou um acordo para criar uma aplicação digital gratuita que permite aos viajantes submeter antecipadamente documentos de viagem, mitigando filas nas fronteiras externas. A medida otimiza a logística de chegada para clientes internacionais de alto padrão em trânsito para Portugal.",
+      "source_name": "TNews",
+      "source_url": "https://tnews.pt/a-informacao-para-os-profissionais-do-turismo-pagina-5/",
+      "fetched_at": "2026-12-20T13:37:58.487Z"
+    },
     {
       "id": "experimental-porto-opening",
       "lang": "PT",
@@ -1104,102 +1200,6 @@
       "source_name": "PhocusWire",
       "source_url": "https://www.phocuswire.com/european-travelers-are-changing-the-rules",
       "fetched_at": "2026-12-09T22:40:42.442Z"
-    },
-    {
-      "id": "portugal-in-love-2026-lisboa",
-      "lang": "PT",
-      "category": "Experiences",
-      "region": "Lisboa",
-      "published_date": "7 Dec 2026",
-      "title": "Portugal in Love 2026: Veja os melhores momentos da maior edição de sempre",
-      "summary": "A 6.ª edição do fórum internacional Portugal in Love decorreu no Evolution Cascais-Estoril, reunindo wedding planners de 13 mercados. O evento reforçou a posição de Portugal como destino de excelência para casamentos de luxo e eventos exclusivos.",
-      "source_name": "TNews",
-      "source_url": "https://tnews.pt/portugal-in-love-2026-veja-os-melhores-momentos-da-maior-edicao-de-sempre-video-da-its-all-about/",
-      "fetched_at": "2026-12-08T19:39:59.839Z"
-    },
-    {
-      "id": "onu-turismo-previsoes-2026",
-      "lang": "PT",
-      "category": "Trends & Disruptions",
-      "region": "Portugal Nationwide",
-      "published_date": "7 Dec 2026",
-      "title": "Turismo internacional deverá crescer entre 1% e 2% em 2026 apesar da instabilidade geopolítica, prevê ONU Turismo",
-      "summary": "O mais recente Barómetro Mundial do Turismo indica que a Europa e Portugal mantêm resiliência na procura turística global. Esta tendência dita o ritmo estratégico para operadores e DMCs planearem a oferta de valor face aos desafios macroeconómicos.",
-      "source_name": "TNews",
-      "source_url": "https://tnews.pt/turismo-internacional-devera-crescer-entre-1-e-2-em-2026-apesar-da-instabilidade-geopolitica-preve-onu-turismo/",
-      "fetched_at": "2026-12-08T19:39:59.839Z"
-    },
-    {
-      "id": "edreams-lisboa-destinos-2026",
-      "lang": "PT",
-      "category": "Trends & Disruptions",
-      "region": "Lisboa",
-      "published_date": "6 Nov 2026",
-      "title": "Lisboa entre os destinos mais reservados em 2026, revela estudo da eDreams",
-      "summary": "O relatório 'Year in Travel' da eDreams Odigeo posiciona Lisboa no sétimo lugar dos destinos globais mais procurados pelos viajantes. O dado consolida a forte atratividade da capital portuguesa nas reservas antecipadas de curta e média distância.",
-      "source_name": "TNews",
-      "source_url": "https://tnews.pt/lisboa-entre-os-destinos-mais-reservados-em-2026-revela-estudo-da-edreams/",
-      "fetched_at": "2026-12-08T19:39:59.839Z"
-    },
-    {
-      "id": "calheta-acores-taxa-turistica",
-      "lang": "PT",
-      "category": "Sustainability & Impact",
-      "region": "Madeira & Azores",
-      "published_date": "6 Nov 2026",
-      "title": "Calheta, nos Açores, propõe taxa turística de dois euros por noite",
-      "summary": "O município da Calheta propôs a implementação de uma taxa turística de dois euros por noite, com reduções para alojamentos certificados com o selo Green Key. As receitas revertem inteiramente para a preservação ambiental e sustentabilidade local.",
-      "source_name": "TNews",
-      "source_url": "https://tnews.pt/calheta-nos-acores-propoe-taxa-turistica-de-dois-euros-por-noite/",
-      "fetched_at": "2026-12-08T19:39:59.839Z"
-    },
-    {
-      "id": "second-serve-douro-algarve",
-      "lang": "PT",
-      "category": "Sustainability & Impact",
-      "region": "Douro",
-      "published_date": "19 Nov 2026",
-      "title": "Second Serve coloca à venda mobiliário de hotéis da Discovery Hotel Management no Douro e Algarve",
-      "summary": "Unidades hoteleiras como o Douro Royal Valley integraram mercados de circularidade para escoar mobiliário de qualidade em segunda mão. A iniciativa promove a economia circular na hotelaria de luxo e reduz o desperdício em renovações.",
-      "source_name": "TNews",
-      "source_url": "https://tnews.pt/second-serve-coloca-a-venda-mobiliario-de-hoteis-da-discovery-hotel-management-no-douro-e-algarve/",
-      "fetched_at": "2026-12-08T19:39:59.839Z"
-    },
-    {
-      "id": "afar-sao-lourenco-do-barrocal-review",
-      "lang": "EN",
-      "category": "Hotels",
-      "region": "Alentejo & Comporta",
-      "published_date": "27 Aug 2026",
-      "title": "One of Portugal's Most Enchanting Slow-Travel Retreats Is a 200-Year-Old Working Farm",
-      "summary": "Afar explores São Lourenço do Barrocal as it marks its 10th year as a luxury hotel, highlighting its status as an exceptional rural estate in the Alentejo. This deep-dive serves as a core reference for luxury travelers seeking authentic slow-travel and heritage farmstays in southern Portugal.",
-      "source_name": "Afar",
-      "source_url": "https://www.afar.com/magazine/in-depth-review-of-sao-lourenco-do-barrocal-in-portugal",
-      "fetched_at": "2026-12-08T19:39:59.839Z"
-    },
-    {
-      "id": "afar-best-hotels-in-lisbon",
-      "lang": "EN",
-      "category": "Hotels",
-      "region": "Lisboa",
-      "published_date": "28 Jul 2026",
-      "title": "The 12 Best Hotels in Lisbon, Portugal to Book Right Now",
-      "summary": "Afar curates a definitive selection of top-tier properties across Lisbon, emphasizing historic palace transformations and design-forward boutique hotels. The curated ranking aids upscale travelers navigating the capital's expanding luxury hospitality landscape.",
-      "source_name": "Afar",
-      "source_url": "https://www.afar.com/places/the-best-hotels-in-lisbon",
-      "fetched_at": "2026-12-08T19:39:59.839Z"
-    },
-    {
-      "id": "afar-portugal-destination-guide",
-      "lang": "EN",
-      "category": "Experiences",
-      "region": "Portugal Nationwide",
-      "published_date": "23 Jul 2026",
-      "title": "12 Places You Must Visit on a Trip to Portugal",
-      "summary": "Afar outlines essential regional highlights spanning from Lisbon's historic quarters to the dramatic landscapes of the Azores and Douro Valley. The guide highlights enduring cultural touchstones that sustain high international interest in multi-stop Portuguese itineraries.",
-      "source_name": "Afar",
-      "source_url": "https://www.afar.com/travel-guides/portugal/things-to-do",
-      "fetched_at": "2026-12-08T19:39:59.839Z"
     }
   ]
 }
