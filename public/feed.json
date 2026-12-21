@@ -1,6 +1,78 @@
 {
-  "updated_at": "2026-12-20T13:37:58.487Z",
+  "updated_at": "2026-12-21T17:01:47.228Z",
   "items": [
+    {
+      "id": "lisboa-aprova-palacete-iglesias",
+      "lang": "PT",
+      "category": "Hotels",
+      "region": "Lisboa",
+      "published_date": "18 Dec 2026",
+      "title": "Lisboa aprova requalificação do Palacete Iglésias em hotel",
+      "summary": "A Câmara Municipal de Lisboa aprovou a requalificação do histórico Palacete Iglésias para dar lugar a uma nova unidade hoteleira na cidade. Este projeto reforça a oferta de alojamento boutique de alto padrão na capital, sendo de alto interesse para operadores turísticos que procuram produtos diferenciados.",
+      "source_name": "ECO",
+      "source_url": "https://eco.sapo.pt/2026/12/17/lisboa-aprova-requalificacao-do-palacete-iglesias-em-hotel/",
+      "fetched_at": "2026-12-21T17:01:47.228Z"
+    },
+    {
+      "id": "idyllic-grupo-passeios-luxo",
+      "lang": "PT",
+      "category": "Experiences",
+      "region": "Portugal Nationwide",
+      "published_date": "18 Dec 2026",
+      "title": "Idyllic cria grupo de quatro milhões para passeios de luxo",
+      "summary": "A Idyllic avançou com a criação de um grupo estruturado com um investimento de quatro milhões de euros dedicado a passeios turísticos de luxo em Portugal. A iniciativa expande a capacidade de experiências exclusivas para viajantes de alto poder aquisitivo no território nacional.",
+      "source_name": "ECO",
+      "source_url": "https://eco.sapo.pt/2026/12/17/idyllic-cria-grupo-de-quatro-milhoes-para-passeios-de-luxo/",
+      "fetched_at": "2026-12-21T17:01:47.228Z"
+    },
+    {
+      "id": "tripulantes-easyjet-greve",
+      "lang": "PT",
+      "category": "Trends & Disruptions",
+      "region": "Portugal Nationwide",
+      "published_date": "11 Dec 2026",
+      "title": "Tripulantes da easyJet convocam greve de cinco dias",
+      "summary": "Os tripulantes de cabine da easyJet avançaram com a convocatória de uma greve de cinco dias, gerando preocupações operacionais para a conectividade aérea durante o período festivo. Esta paralisação afeta diretamente os planos de viagem de passageiros que utilizam a companhia de baixo custo em rotas portuguesas.",
+      "source_name": "ECO",
+      "source_url": "https://eco.sapo.pt/2026/12/11/tripulantes-da-easyjet-convocam-greve-de-cinco-dias/",
+      "fetched_at": "2026-12-21T17:01:47.228Z"
+    },
+    {
+      "id": "guardian-grand-hotels-winter-deals-portugal",
+      "lang": "EN",
+      "category": "Hotels",
+      "region": "Lisboa",
+      "published_date": "12 Dec 2026",
+      "title": "15 grand hotels with great winter deals in the UK, France, Spain, Italy and Portugal",
+      "summary": "The Guardian highlights Lisbon's luxury Torel Palace and Alentejo's L'AND Vineyards as prime examples of high-end properties offering exceptional seasonal value. This showcases how top-tier Portuguese retreats maintain high cultural and culinary appeal during the quieter winter months.",
+      "source_name": "The Guardian Travel",
+      "source_url": "https://www.theguardian.com/travel/2026/dec/12/15-grand-hotels-with-great-winter-deals-in-the-uk-france-spain-italy-and-portugal",
+      "fetched_at": "2026-12-21T17:01:47.228Z"
+    },
+    {
+      "id": "ees-portugal-airports-december-2026",
+      "lang": "PT",
+      "category": "Trends & Disruptions",
+      "region": "Lisboa",
+      "published_date": "18 Dec 2026",
+      "title": "EES: Portugal busca evitar longas filas em aeroportos durante Natal e Réveillon",
+      "summary": "O governo português adota medidas preventivas para mitigar constrangimentos e longas filas nos aeroportos nacionais decorrentes da aplicação do novo sistema de entradas e saídas (EES) da União Europeia durante o pico festivo. DMCs em Portugal devem monitorizar os tempos de trânsito dos passageiros overseas para otimizar os transfers privados à chegada.",
+      "source_name": "PANROTAS",
+      "source_url": "https://www.panrotas.com.br/mercado/destinos/2026/12/ees-portugal-busca-evitar-longas-filas-em-aeroportos-durante-natal-e-reveillon/232420/",
+      "fetched_at": "2026-12-21T17:01:47.228Z"
+    },
+    {
+      "id": "etias-australia-eu-travel-2025-2027",
+      "lang": "EN",
+      "category": "Trends & Disruptions",
+      "region": "Portugal Nationwide",
+      "published_date": "31 Jul 2025",
+      "title": "Australians to pay $36 for visa-free European ETIAS travel",
+      "summary": "With upcoming European travel authorization requirements impacting travelers from Australasia, pre-trip compliance remains a critical consideration for long-haul planning. DMCs should proactively brief incoming Australian and New Zealand clients on ETIAS prerequisites to ensure seamless entry into Portugal.",
+      "source_name": "Executive Traveller",
+      "source_url": "https://www.executivetraveller.com/australians-to-pay-36-for-visa-free-european-etias-travel",
+      "fetched_at": "2026-12-21T17:01:47.228Z"
+    },
     {
       "id": "concessao-pousadas-portugal-fim",
       "lang": "PT",
@@ -1127,78 +1199,6 @@
       "summary": "O Turismo de Portugal atribuiu apoios a fundo perdido a 13 novas iniciativas regionais focadas no enoturismo, património e turismo equestre e de natureza. Estes investimentos dinamizam o interior do país e enriquecem o portfolio de experiências imersivas para visitantes.",
       "source_name": "ECO",
       "source_url": "https://eco.sapo.pt/2026/11/18/do-douro-as-marinhas-de-rio-maior-turismo-de-portugal-financia-mais-13-projetos-avaliados-em-8-milhoes/",
-      "fetched_at": "2026-12-09T22:40:42.442Z"
-    },
-    {
-      "id": "governo-revisa-lei-entidades-regioes-turismo",
-      "lang": "PT",
-      "category": "Trends & Disruptions",
-      "region": "Portugal Nationwide",
-      "published_date": "6 Dec 2026",
-      "title": "Governo quer dar competências às regiões turísticas para reduzir assimetrias do território",
-      "summary": "O Executivo avança com a revisão do enquadramento legal das entidades regionais de turismo, descentralizando competências para mitigar assimetrias geográficas. A medida visa fortalecer a gestão local da atividade turística e promover a descentralização dos fluxos de visitantes.",
-      "source_name": "Jornal de Negócios",
-      "source_url": "https://www.jornaldenegocios.pt/empresas/detalhe/governo-quer-dar-competencias-as-regioes-turisticas-para-reduzir-assimetrias-do-territorio",
-      "fetched_at": "2026-12-09T22:40:42.442Z"
-    },
-    {
-      "id": "forbes-two-days-in-porto",
-      "lang": "EN",
-      "category": "Hotels",
-      "region": "Porto & North",
-      "published_date": "3 Jun 2026",
-      "title": "How To Spend Two Days In Porto",
-      "summary": "Forbes Travel Guide highlights Porto's blend of azulejo-tiled architecture, vibrant wine bars, and the landmark Yeatman Hotel in Vila Nova de Gaia. This piece offers a curated luxury perspective valuable for high-end travel planners focusing on northern Portugal.",
-      "source_name": "Forbes Travel Guide",
-      "source_url": "https://www.forbes.com/sites/sarahbisacca/2026/06/03/how-to-spend-two-days-in-porto/",
-      "fetched_at": "2026-12-09T22:40:42.442Z"
-    },
-    {
-      "id": "forbes-whats-new-in-lisbon",
-      "lang": "EN",
-      "category": "Hotels & Restaurants & Bars",
-      "region": "Lisbon",
-      "published_date": "24 Mar 2026",
-      "title": "What's New In Lisbon—Hotels, Restaurants And Openings To Know",
-      "summary": "Forbes spotlights Lisbon's evolving luxury landscape, detailing butler-serviced boutique stays like the Mythic Sana in Baixa and new museum-integrated concepts. It underscores the capital's continuous draw as Europe's premier city-break destination for upscale travelers.",
-      "source_name": "Forbes",
-      "source_url": "https://www.forbes.com/sites/joanneshurvell/2026/03/24/whats-new-in-lisbonhotels-restaurants-and-openings-to-know/",
-      "fetched_at": "2026-12-09T22:40:42.442Z"
-    },
-    {
-      "id": "gol-rio-lisboa-expansion-2026",
-      "lang": "PT",
-      "category": "Flights & Routes",
-      "region": "Lisboa",
-      "published_date": "11 Nov 2026",
-      "title": "Gol amplia em 18% a oferta de assentos no Rio Galeão no verão",
-      "summary": "A Gol Linhas Aéreas aumentou para cinco frequências semanais os seus voos diretos entre o Rio de Janeiro (Galeão) e Lisboa para a temporada de verão, operados em Airbus A330. DMCs focados no mercado brasileiro podem aproveitar esta maior conectividade para estruturar pacotes estendidos para clientes do Sudeste.",
-      "source_name": "Panrotas",
-      "source_url": "https://www.panrotas.com.br/mercado/aviacao/2026/11/gol-amplia-em-18-a-oferta-de-assentos-no-rio-galeao-no-verao_237575.html",
-      "fetched_at": "2026-12-09T22:40:42.442Z"
-    },
-    {
-      "id": "tap-black-friday-promocao-2027",
-      "lang": "PT",
-      "category": "Trends & Disruptions",
-      "region": "Portugal Nationwide",
-      "published_date": "25 Nov 2026",
-      "title": "Tap Air Portugal lança campanha de Black Friday em voos para Europa",
-      "summary": "A TAP lançou campanhas promocionais com tarifas especiais para viagens a Portugal ocorrendo entre janeiro e maio de 2027. Uma DMC pode utilizar esta janela de estímulo de demanda para fechar reservas antecipadas de clientes sul-americanos focados na baixa e média temporada.",
-      "source_name": "Panrotas",
-      "source_url": "https://www.panrotas.com.br/mercado/aviacao/2026/11/tap-air-portugal-lanca-campanha-de-black-friday-em-voos-para-europa_237937.html",
-      "fetched_at": "2026-12-09T22:40:42.442Z"
-    },
-    {
-      "id": "phocuswright-europe-consumer-trends",
-      "lang": "EN",
-      "category": "Trends & Disruptions",
-      "region": "Portugal Nationwide",
-      "published_date": "7 Jul 2026",
-      "title": "European travelers are changing the rules",
-      "summary": "Recent European travel research highlights that online travel agencies have overtaken general search while booking behaviors become increasingly convenience-led and cost-sensitive. DMCs designing multi-market strategies should tailor direct trust signals to counteract reliance on automated distribution channels.",
-      "source_name": "PhocusWire",
-      "source_url": "https://www.phocuswire.com/european-travelers-are-changing-the-rules",
       "fetched_at": "2026-12-09T22:40:42.442Z"
     }
   ]
