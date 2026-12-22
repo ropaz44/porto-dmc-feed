@@ -1,0 +1,59 @@
+name: Weekly Competitor & Luxury Tours Intel
+
+on:
+  schedule:
+    - cron: '0 8 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "feed-update"
+  cancel-in-progress: false
+
+jobs:
+  update-weekly-intel:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+
+      - name: Install dependencies
+        run: |
+          if [ -f package-lock.json ]; then
+            npm ci
+          else
+            npm install --no-audit --no-fund
+          fi
+
+      - name: Run weekly competitors and luxury tours scan
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: node fetch-weekly-intel.js
+
+      - name: Commit and push updated feeds
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git fetch origin main
+          git reset --soft origin/main
+          git reset HEAD
+          git checkout origin/main -- public/feed.json 2>/dev/null || true
+          git add public/competitors.json public/tours.json
+          git diff --staged --quiet || (git commit -m "chore: update weekly competitors and luxury tours feeds" && git push origin HEAD:main)
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: './public'
+      - id: deployment
+        uses: actions/deploy-pages@v5
