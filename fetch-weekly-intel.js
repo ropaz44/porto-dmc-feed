@@ -4,6 +4,7 @@ import crypto from 'node:crypto';
 import { GoogleGenAI } from '@google/genai';
 
 const MODEL = process.env.GEMINI_MODEL || 'gemini-3.5-flash-lite';
+const ONLY_COMPETITOR = String(process.env.ONLY_COMPETITOR || '').trim();
 const WATCHLIST_PATH = path.resolve('./config/watchlist.json');
 const PUBLIC_DIR = path.resolve('./public');
 const COMPETITORS_PATH = path.join(PUBLIC_DIR, 'competitors.json');
@@ -15,9 +16,13 @@ const WAVE_SIZE = 3;
 const WAVE_PAUSE_MS = 1200;
 const MAX_RETRIES = 4;
 
+const IMAGE_EXT_REGEX = /\.(?:png|jpe?g|gif|webp|svg|bmp|ico)(?:[?#]|$)/i;
+
 const SIGNAL_TYPES = new Set([
   'Press',
+  'Website/Blog',
   'New Product',
+  'Social/Announcement',
   'Partnership/Consortia',
   'Leadership/Hiring',
   'Awards/Sustainability'
@@ -67,6 +72,10 @@ function makeId(prefix, seed) {
   return `${prefix}-${slug}-${hash}`;
 }
 
+function isImageUrl(url) {
+  return IMAGE_EXT_REGEX.test(String(url || ''));
+}
+
 function sanitizeUrl(raw) {
   if (!raw || typeof raw !== 'string') return '';
   const trimmed = raw.trim();
@@ -79,6 +88,12 @@ function sanitizeUrl(raw) {
     return '';
   }
   return '';
+}
+
+function sanitizePageUrl(raw) {
+  const cleaned = sanitizeUrl(raw);
+  if (!cleaned || isImageUrl(cleaned)) return '';
+  return cleaned;
 }
 
 function normalizeDate(raw, fallbackDate) {
@@ -131,7 +146,7 @@ function extractGroundingInfo(response) {
   const urls = chunks
     .map((c) => ({
       title: String(c?.web?.title || '').trim(),
-      uri: sanitizeUrl(c?.web?.uri || '')
+      uri: sanitizePageUrl(c?.web?.uri || '')
     }))
     .filter((c) => c.uri);
   return { queriesCount: queries.length, urls };
@@ -228,9 +243,18 @@ async function runInWaves(tasks, waveSize = WAVE_SIZE) {
 
 function buildCompetitorPrompt(competitor, todayStr, year) {
   return `You are a competitive intelligence analyst for Patamar Select, a boutique luxury Portugal DMC.
-Search the web for recent news, press coverage, new itineraries/products, partnerships or consortia announcements (Virtuoso, Signature, Travel Leaders, Serandipians, Forbes Travel Guide, etc.), leadership/hiring moves, or awards/sustainability certifications for the luxury travel operator/DMC: "${competitor}" (Portugal / Iberia luxury travel context).
+Search the web thoroughly for ANY online news, updates, or public activity published by or about the luxury travel operator/DMC: "${competitor}" (Portugal / Iberia travel context).
 
-Today's date is ${todayStr}. Prioritize updates from the last 14 to 45 days in ${year} (or the most recent notable ${year} activity if nothing newer exists). Do NOT invent facts, URLs, or dates. Only include items backed by search results you found. Keep each item in its ORIGINAL language (EN or PT).
+Look across all public web sources:
+- Their own website newsroom, blog posts, press releases, or newly launched itineraries/experiences
+- Trade or consumer press mentions, features, and interviews
+- Public LinkedIn, Instagram, Facebook, or industry forum posts/announcements indexed on the web
+- Partnerships, consortia news (Virtuoso, Signature, Travel Leaders, Serandipians, Amex, Forbes Travel Guide, etc.)
+- Leadership changes, hiring, office openings, awards, or sustainability certifications
+
+Today's date is ${todayStr}. Prioritize updates from the last 30 to 60 days in ${year} (or the most recent notable ${year} online updates if nothing newer exists). Do NOT invent facts, URLs, or dates. Only include items backed by search results you found. Keep each item in its ORIGINAL language (EN or PT).
+
+CRITICAL URL RULE: "source_url" MUST be a real webpage URL (article, blog post, press release, social post, or company webpage). NEVER return an image file URL ending in .png, .jpg, .jpeg, .webp, .gif, or .svg.
 
 Return ONLY a valid JSON array (no markdown fences, no commentary) using this exact schema:
 [
@@ -240,15 +264,15 @@ Return ONLY a valid JSON array (no markdown fences, no commentary) using this ex
     "signal_type": "Press",
     "published_date": "${todayStr}",
     "title": "Concise factual headline",
-    "summary": "Exactly 2 sentences summarizing what changed and the competitive takeaway for Patamar Select.",
-    "source_name": "Publisher or site name",
-    "source_url": "https://direct-url-from-search-results"
+    "summary": "Exactly 2 sentences summarizing what they posted or announced and the competitive takeaway for Patamar Select.",
+    "source_name": "Publisher, platform, or site name",
+    "source_url": "https://direct-webpage-url-from-search-results"
   }
 ]
 
-Allowed signal_type values: "Press", "New Product", "Partnership/Consortia", "Leadership/Hiring", "Awards/Sustainability".
+Allowed signal_type values: "Press", "Website/Blog", "New Product", "Social/Announcement", "Partnership/Consortia", "Leadership/Hiring", "Awards/Sustainability".
 Allowed lang values: "EN", "PT".
-Aim for 0 to 3 high-signal items. If no genuine Portugal/luxury-travel news is found for "${competitor}", return [].`;
+Aim for 0 to 4 high-signal items. If no verifiable online updates are found for "${competitor}", return [].`;
 }
 
 function buildSuggestedCompetitorsPrompt(watchlist, todayStr, year) {
@@ -259,7 +283,7 @@ Search the web in ${year} (today is ${todayStr}) to discover 4 to 6 notable luxu
 Current watchlist to EXCLUDE:
 ${watchlist.map((name) => `- ${name}`).join('\n')}
 
-Only include real, verifiable companies with an active Portugal luxury footprint. Do NOT invent URLs.
+Only include real, verifiable companies with an active Portugal luxury footprint. Do NOT invent URLs or return image URLs.
 Return ONLY a valid JSON array (no markdown fences, no commentary) using this exact schema:
 [
   {
@@ -299,7 +323,7 @@ function buildTourQueries(todayStr, year) {
     prompt: `You are a luxury travel product researcher for Patamar Select (a boutique Portugal DMC).
 Today is ${todayStr} (${year}). Search the web for newly listed or actively promoted ${q.focus} priced around $4,000 USD / EUR 4,000 or higher per person for roughly a week (around 5 to 10 days, roughly $600+ / EUR 550+ per person per day, flexible range or higher).
 
-Only include REAL tours with verified operator names, pages, and published or clearly listed pricing from your search results. Do NOT invent prices or URLs.
+Only include REAL tours with verified operator names, pages, and published or clearly listed pricing from your search results. Do NOT invent prices or URLs. Never return image file URLs.
 
 Return ONLY a valid JSON array (no markdown fences, no commentary) using this exact schema:
 [
@@ -347,7 +371,7 @@ function fallbackUrlFromGrounding(groundingUrls, indexHint = 0) {
   return groundingUrls[indexHint]?.uri || groundingUrls[0]?.uri || '';
 }
 
-async function runCompetitorsPipeline(watchlist, todayStr, year, nowIso) {
+async function runCompetitorsPipeline(watchlist, todayStr, year, nowIso, onlyCompetitor = '') {
   const existing = readJsonSafe(COMPETITORS_PATH, {
     updated_at: nowIso,
     watchlist,
@@ -361,8 +385,16 @@ async function runCompetitorsPipeline(watchlist, todayStr, year, nowIso) {
     : [];
 
   const watchlistKeys = new Set(watchlist.map(normalizeKey));
+  let targetsToScan = watchlist;
 
-  const competitorTasks = watchlist.map(
+  if (onlyCompetitor) {
+    const targetKey = normalizeKey(onlyCompetitor);
+    const matched = watchlist.find((n) => normalizeKey(n) === targetKey) || onlyCompetitor;
+    targetsToScan = [matched];
+    watchlistKeys.add(targetKey);
+  }
+
+  const competitorTasks = targetsToScan.map(
     (name) => () => callGeminiGrounded(`comp:${name}`, buildCompetitorPrompt(name, todayStr, year))
   );
   const compResults = await runInWaves(competitorTasks, WAVE_SIZE);
@@ -373,7 +405,7 @@ async function runCompetitorsPipeline(watchlist, todayStr, year, nowIso) {
   for (let i = 0; i < compResults.length; i++) {
     const res = compResults[i];
     if (res.status !== 'fulfilled') continue;
-    const targetCompetitor = watchlist[i];
+    const targetCompetitor = targetsToScan[i];
     const { items, groundingUrls } = res.value;
 
     items.forEach((raw, idx) => {
@@ -381,7 +413,7 @@ async function runCompetitorsPipeline(watchlist, todayStr, year, nowIso) {
       const titleKey = normalizeKey(title);
       if (!titleKey || seenTitles.has(titleKey)) return;
 
-      const sourceUrl = sanitizeUrl(raw?.source_url) || fallbackUrlFromGrounding(groundingUrls, idx);
+      const sourceUrl = sanitizePageUrl(raw?.source_url) || fallbackUrlFromGrounding(groundingUrls, idx);
       if (!sourceUrl) return;
 
       seenTitles.add(titleKey);
@@ -403,14 +435,30 @@ async function runCompetitorsPipeline(watchlist, todayStr, year, nowIso) {
     });
   }
 
+  const cleanedExistingSuggestions = existingSuggestions.filter(
+    (s) => s?.name && !watchlistKeys.has(normalizeKey(s.name))
+  );
+  const mergedItems = [...freshItems, ...existingItems].slice(0, MAX_ITEMS);
+
+  if (onlyCompetitor) {
+    const output = {
+      updated_at: nowIso,
+      watchlist,
+      items: mergedItems,
+      suggested_competitors: cleanedExistingSuggestions.slice(0, MAX_SUGGESTIONS)
+    };
+    fs.writeFileSync(COMPETITORS_PATH, JSON.stringify(output, null, 2) + '\n');
+    console.log(
+      `competitors.json updated (single scan "${onlyCompetitor}"): +${freshItems.length} items (total ${mergedItems.length}), suggestions remaining=${output.suggested_competitors.length}`
+    );
+    return;
+  }
+
   let freshSuggestions = [];
   try {
     const sugResult = await callGeminiGrounded(
       'suggested-competitors',
       buildSuggestedCompetitorsPrompt(watchlist, todayStr, year)
-    );
-    const cleanedExistingSuggestions = existingSuggestions.filter(
-      (s) => s?.name && !watchlistKeys.has(normalizeKey(s.name))
     );
     const seenNames = new Set([
       ...watchlistKeys,
@@ -423,9 +471,9 @@ async function runCompetitorsPipeline(watchlist, todayStr, year, nowIso) {
       if (!key || seenNames.has(key)) return;
       seenNames.add(key);
 
-      const website = sanitizeUrl(raw?.website);
+      const website = sanitizePageUrl(raw?.website);
       const sourceUrl =
-        sanitizeUrl(raw?.source_url) || website || fallbackUrlFromGrounding(sugResult.groundingUrls, idx);
+        sanitizePageUrl(raw?.source_url) || website || fallbackUrlFromGrounding(sugResult.groundingUrls, idx);
 
       freshSuggestions.push({
         id: makeId('sug', name),
@@ -438,8 +486,6 @@ async function runCompetitorsPipeline(watchlist, todayStr, year, nowIso) {
     });
 
     const mergedSuggestions = [...freshSuggestions, ...cleanedExistingSuggestions].slice(0, MAX_SUGGESTIONS);
-    const mergedItems = [...freshItems, ...existingItems].slice(0, MAX_ITEMS);
-
     const output = {
       updated_at: nowIso,
       watchlist,
@@ -452,10 +498,6 @@ async function runCompetitorsPipeline(watchlist, todayStr, year, nowIso) {
       `competitors.json updated: +${freshItems.length} items (total ${mergedItems.length}), +${freshSuggestions.length} suggestions (total ${mergedSuggestions.length})`
     );
   } catch (err) {
-    const cleanedExistingSuggestions = existingSuggestions.filter(
-      (s) => s?.name && !watchlistKeys.has(normalizeKey(s.name))
-    );
-    const mergedItems = [...freshItems, ...existingItems].slice(0, MAX_ITEMS);
     const output = {
       updated_at: nowIso,
       watchlist,
@@ -494,7 +536,7 @@ async function runToursPipeline(todayStr, year, nowIso) {
       const dedupeKey = normalizeKey(`${operator} ${title}`);
       if (!operator || !title || !dedupeKey || seenTours.has(dedupeKey)) return;
 
-      const sourceUrl = sanitizeUrl(raw?.source_url) || fallbackUrlFromGrounding(groundingUrls, idx);
+      const sourceUrl = sanitizePageUrl(raw?.source_url) || fallbackUrlFromGrounding(groundingUrls, idx);
       const durationRaw = coerceTourNumber(raw?.duration_days);
       const durationDays = durationRaw && durationRaw > 0 && durationRaw <= 30 ? durationRaw : 7;
       const estimatedUsd = coerceTourNumber(raw?.estimated_pp_usd);
@@ -539,11 +581,21 @@ async function main() {
   const year = now.getUTCFullYear();
 
   const watchlist = loadWatchlist();
-  console.log(`Starting weekly intel scan for ${todayStr} (${watchlist.length} competitors)...`);
 
+  if (ONLY_COMPETITOR) {
+    const targetKey = normalizeKey(ONLY_COMPETITOR);
+    if (!watchlist.some((n) => normalizeKey(n) === targetKey)) {
+      watchlist.push(ONLY_COMPETITOR);
+    }
+    console.log(`Starting quick single-competitor scan for "${ONLY_COMPETITOR}" (${todayStr})...`);
+    await runCompetitorsPipeline(watchlist, todayStr, year, nowIso, ONLY_COMPETITOR);
+    console.log('Quick single-competitor scan completed.');
+    return;
+  }
+
+  console.log(`Starting weekly intel scan for ${todayStr} (${watchlist.length} competitors)...`);
   await runCompetitorsPipeline(watchlist, todayStr, year, nowIso);
   await runToursPipeline(todayStr, year, nowIso);
-
   console.log('Weekly intel scan completed.');
 }
 
