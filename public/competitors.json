@@ -1,0 +1,60 @@
+{
+  "updated_at": "2026-12-22T13:56:09.385Z",
+  "watchlist": [
+    "TempoVIP",
+    "Tours For You",
+    "Buzz DMC",
+    "The Boutique Traveler",
+    "Adler & Marlow",
+    "MR Travel",
+    "Spain and Beyond"
+  ],
+  "items": [
+    {
+      "id": "comp-buzz-dmc-buzz-dmc-named-best-destina-955fd9bf",
+      "competitor": "Buzz DMC",
+      "lang": "EN",
+      "signal_type": "Awards/Sustainability",
+      "published_date": "2026-11-27",
+      "title": "Buzz DMC Named Best Destination Management Company in Europe for 2026",
+      "summary": "Buzz DMC was awarded Best Destination Management Company in Europe at the World Luxury Travel Awards gala. This recognition strengthens their competitive positioning in Iberia, signaling to Patamar Select the importance of highlighting localized luxury service credentials in upcoming pitches.",
+      "source_name": "Passages of Distinction",
+      "source_url": "https://passagesofdistinction.com/wp-content/uploads/2026/11/Buzz-header-with-2026-Award.png",
+      "fetched_at": "2026-12-22T13:56:09.385Z"
+    }
+  ],
+  "suggested_competitors": [
+    {
+      "id": "sug-immersa-global-e4b26bcf",
+      "name": "Immersa Global",
+      "website": "https://www.immersaglobal.com/",
+      "positioning": "Upscale destination management company specializing in exclusive, tailor-made food, wine, and cultural travel in Portugal, competing directly for high-end advisor business.",
+      "source_url": "https://www.immersaglobal.com/",
+      "discovered_at": "2026-12-22T13:56:09.385Z"
+    },
+    {
+      "id": "sug-lisboa-panorama-tours-dmc-91d24aee",
+      "name": "Lisboa Panorama Tours DMC",
+      "website": "https://www.lisboapanoramatours.com/",
+      "positioning": "Independent luxury destination management company offering bespoke travel experiences, wine tours, and personalized destination management throughout Portugal for travel advisors.",
+      "source_url": "https://www.lisboapanoramatours.com/",
+      "discovered_at": "2026-12-22T13:56:09.385Z"
+    },
+    {
+      "id": "sug-endless-luxe-travel-ef54c839",
+      "name": "Endless Luxe Travel",
+      "website": "https://www.endlessluxetravel.com/",
+      "positioning": "Boutique luxury DMC designing private wine, food, and cultural journeys in Portugal and Spain exclusively for travel advisors.",
+      "source_url": "https://www.endlessluxetravel.com/",
+      "discovered_at": "2026-12-22T13:56:09.385Z"
+    },
+    {
+      "id": "sug-lux-and-unique-d0c4fb60",
+      "name": "Lux & Unique",
+      "website": "https://www.luxandunique.com/",
+      "positioning": "Premier destination management company crafting bespoke, ultra-luxury travel experiences, private wine estates, and cultural touring across Portugal.",
+      "source_url": "https://www.luxandunique.com/",
+      "discovered_at": "2026-12-22T13:56:09.385Z"
+    }
+  ]
+}

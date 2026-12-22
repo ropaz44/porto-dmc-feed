@@ -1,0 +1,88 @@
+{
+  "updated_at": "2026-12-22T13:56:09.385Z",
+  "items": [
+    {
+      "id": "tour-the-vinho-7-day-guided-tour-of-north-248d82ca",
+      "operator": "The Vinho",
+      "title": "7-Day Guided Tour of Northern Portugal",
+      "theme": "Wine, Food & Culture",
+      "regions": [
+        "Porto/North",
+        "Douro"
+      ],
+      "duration_days": 7,
+      "price_pp_display": "from $3,450 to $3,850 pp",
+      "estimated_pp_usd": 3850,
+      "summary": "Features 6 nights in a historic countryside manor with a private chef, unlimited boutique wine pairings, and immersive visits to family-owned vineyards across Vinho Verde and the Douro Valley.",
+      "source_url": "https://thevinho.com/products/7-day-guided-tour-of-northern-portugal",
+      "fetched_at": "2026-12-22T13:56:09.385Z"
+    },
+    {
+      "id": "tour-wine-tourism-in-portugal-7-day-premi-6d7f67db",
+      "operator": "Wine Tourism in Portugal",
+      "title": "7-Day Premium Tour in Douro aboard a Private Yacht Cruise",
+      "theme": "Wine",
+      "regions": [
+        "Porto/North",
+        "Douro"
+      ],
+      "duration_days": 7,
+      "price_pp_display": "from EUR 13,750 pp",
+      "estimated_pp_usd": 14850,
+      "summary": "An ultra-luxury week combining 5 nights aboard a private luxury yacht on the Douro River with a night at a premier wine hotel, featuring exclusive chef's table dinners and private tastings at top quintas like Quinta Nova.",
+      "source_url": "https://tours.winetourismportugal.com/7-day-premium-tour-in-douro-aboard-a-private-yacht-cruise",
+      "fetched_at": "2026-12-22T13:56:09.385Z"
+    },
+    {
+      "id": "tour-culture-discovery-vacations-luxury-t-a4fe7fd3",
+      "operator": "Culture Discovery Vacations",
+      "title": "Luxury Tours of Portugal: Small Group and Hosted",
+      "theme": "Wine, Food & Culture",
+      "regions": [
+        "Porto/North",
+        "Douro"
+      ],
+      "duration_days": 8,
+      "price_pp_display": "$6,295 pp",
+      "estimated_pp_usd": 6295,
+      "summary": "Immersive weeklong culinary program featuring 20 gourmet meals with wine, three hands-on cooking classes, private winemaker tastings, and boutique coastal accommodations.",
+      "source_url": "https://www.culturediscovery.com/portugal-small-group-tours",
+      "fetched_at": "2026-12-22T13:56:09.385Z"
+    },
+    {
+      "id": "tour-jacada-travel-portugal-for-food-and--2e5efc8f",
+      "operator": "Jacada Travel",
+      "title": "Portugal for Food and Wine Lovers",
+      "theme": "Wine, Food & Culture",
+      "regions": [
+        "Lisbon",
+        "Douro",
+        "Porto/North"
+      ],
+      "duration_days": 9,
+      "price_pp_display": "$15,724 PP",
+      "estimated_pp_usd": 15724,
+      "summary": "High-end private journey seamlessly moving from Lisbon's vibrant dining scene to the terraced vineyards of the Douro Valley and Porto, featuring elite culinary experiences and luxury stays.",
+      "source_url": "https://www.jacadatravel.com/europe/portugal/portugal-food-wine-lovers.htm",
+      "fetched_at": "2026-12-22T13:56:09.385Z"
+    },
+    {
+      "id": "tour-inov-travel-exclusive-portugal-food--4428d485",
+      "operator": "Inov Travel",
+      "title": "Exclusive Portugal Food Experience",
+      "theme": "Wine, Food & Culture",
+      "regions": [
+        "Porto/North",
+        "Douro",
+        "Lisbon",
+        "Algarve"
+      ],
+      "duration_days": 14,
+      "price_pp_display": "from $4,749 pp",
+      "estimated_pp_usd": 4749,
+      "summary": "A multi-region luxury itinerary moving from Douro Valley wine estates to Lisbon and the Algarve, featuring private chauffeured transfers, 13 curated culinary tastings, and hands-on cooking workshops.",
+      "source_url": "https://www.inovtravel.com/",
+      "fetched_at": "2026-12-22T13:56:09.385Z"
+    }
+  ]
+}
