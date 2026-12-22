@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T14:28:44.345Z",
+  "updated_at": "2026-12-22T14:47:02.068Z",
   "watchlist": [
     "TempoVIP",
     "Tours For You",
@@ -8,7 +8,10 @@
     "Adler & Marlow",
     "MR Travel",
     "Spain and Beyond",
-    "Lux & Unique"
+    "Lux & Unique",
+    "Immersa Global",
+    "Lisboa Panorama Tours DMC",
+    "Endless Luxe Travel"
   ],
   "items": [
     {
@@ -24,30 +27,5 @@
       "fetched_at": "2026-12-22T13:56:09.385Z"
     }
   ],
-  "suggested_competitors": [
-    {
-      "id": "sug-immersa-global-e4b26bcf",
-      "name": "Immersa Global",
-      "website": "https://www.immersaglobal.com/",
-      "positioning": "Upscale destination management company specializing in exclusive, tailor-made food, wine, and cultural travel in Portugal, competing directly for high-end advisor business.",
-      "source_url": "https://www.immersaglobal.com/",
-      "discovered_at": "2026-12-22T13:56:09.385Z"
-    },
-    {
-      "id": "sug-lisboa-panorama-tours-dmc-91d24aee",
-      "name": "Lisboa Panorama Tours DMC",
-      "website": "https://www.lisboapanoramatours.com/",
-      "positioning": "Independent luxury destination management company offering bespoke travel experiences, wine tours, and personalized destination management throughout Portugal for travel advisors.",
-      "source_url": "https://www.lisboapanoramatours.com/",
-      "discovered_at": "2026-12-22T13:56:09.385Z"
-    },
-    {
-      "id": "sug-endless-luxe-travel-ef54c839",
-      "name": "Endless Luxe Travel",
-      "website": "https://www.endlessluxetravel.com/",
-      "positioning": "Boutique luxury DMC designing private wine, food, and cultural journeys in Portugal and Spain exclusively for travel advisors.",
-      "source_url": "https://www.endlessluxetravel.com/",
-      "discovered_at": "2026-12-22T13:56:09.385Z"
-    }
-  ]
+  "suggested_competitors": []
 }
