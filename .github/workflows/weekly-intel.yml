@@ -37,8 +37,8 @@ jobs:
             npm install --no-audit --no-fund
           fi
 
-      - name: Add competitor to watchlist
-        id: watchlist
+      - name: Validate incoming competitor name
+        id: validate
         if: github.event_name == 'repository_dispatch'
         env:
           NEW_COMPETITOR: ${{ github.event.client_payload.competitor }}
@@ -54,48 +54,16 @@ jobs:
             process.exit(1);
           }
 
-          const normalizeKey = (str) =>
-            String(str || '')
-              .replace(/&/g, ' and ')
-              .normalize('NFD')
-              .replace(/[\u0300-\u036f]/g, '')
-              .toLowerCase()
-              .replace(/[^a-z0-9\s]/g, ' ')
-              .replace(/\s+/g, ' ')
-              .trim();
-
-          const path = './config/watchlist.json';
-          const current = JSON.parse(fs.readFileSync(path, 'utf8'));
-          const list = Array.isArray(current)
-            ? current
-            : (Array.isArray(current.competitors) ? current.competitors : []);
-
-          const targetKey = normalizeKey(clean);
-          if (!targetKey) {
-            console.error('Competitor name produced empty normalized key.');
-            process.exit(1);
-          }
-
-          const existingMatch = list.find((n) => normalizeKey(n) === targetKey);
-          const finalName = existingMatch || clean;
-
-          if (!existingMatch) {
-            list.push(clean);
-            fs.writeFileSync(path, JSON.stringify({ competitors: list }, null, 2) + '\n');
-            console.log(`Added "${clean}" to config/watchlist.json (total: ${list.length}).`);
-          } else {
-            console.log(`"${existingMatch}" is already in config/watchlist.json; running scan.`);
-          }
-
           if (process.env.GITHUB_OUTPUT) {
-            fs.appendFileSync(process.env.GITHUB_OUTPUT, `competitor=${finalName}\n`);
+            fs.appendFileSync(process.env.GITHUB_OUTPUT, `competitor=${clean}\n`);
           }
+          console.log(`Validated competitor scan target: "${clean}"`);
           EOF
 
       - name: Run weekly competitors and luxury tours scan
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          ONLY_COMPETITOR: ${{ steps.watchlist.outputs.competitor || '' }}
+          ONLY_COMPETITOR: ${{ steps.validate.outputs.competitor || '' }}
         run: node fetch-weekly-intel.js
 
       - name: Commit and push updated feeds
@@ -108,10 +76,11 @@ jobs:
           git reset --soft origin/main
           git reset HEAD
           git checkout origin/main -- public/feed.json 2>/dev/null || true
+          git checkout origin/main -- config/watchlist.json 2>/dev/null || true
           if [ "$EVENT_NAME" = "repository_dispatch" ]; then
             git checkout origin/main -- public/tours.json 2>/dev/null || true
-            git add config/watchlist.json public/competitors.json
-            git diff --staged --quiet || (git commit -m "chore: add competitor to watchlist and scan" && git push origin HEAD:main)
+            git add public/competitors.json
+            git diff --staged --quiet || (git commit -m "chore: scan newly added competitor" && git push origin HEAD:main)
           else
             git add public/competitors.json public/tours.json
             git diff --staged --quiet || (git commit -m "chore: update weekly competitors and luxury tours feeds" && git push origin HEAD:main)
