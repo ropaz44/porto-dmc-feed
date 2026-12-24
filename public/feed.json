@@ -1,6 +1,78 @@
 {
-  "updated_at": "2026-12-23T15:02:02.179Z",
+  "updated_at": "2026-12-24T14:59:38.922Z",
   "items": [
+    {
+      "id": "ahp-perspetivas-natal-reveillon-2026",
+      "lang": "PT",
+      "category": "Trends & Disruptions",
+      "region": "Portugal Nationwide",
+      "published_date": "21 Dec 2026",
+      "title": "AHP prevê quebra na ocupação no Natal e Réveillon, mas subida de preço médio",
+      "summary": "Um inquérito da Associação da Hotelaria de Portugal revela que os hoteleiros antecipam uma taxa de ocupação inferior face ao período festivo anterior. Contudo, o preço médio regista subidas significativas, refletindo uma estratégia de valorização da oferta hoteleira nacional.",
+      "source_name": "TNEWS",
+      "source_url": "https://www.tnews.pt/ahp-preve-quebra-na-ocupacao-no-natal-e-reveillon-mas-subida-de-preco-medio/",
+      "fetched_at": "2026-12-24T14:59:38.922Z"
+    },
+    {
+      "id": "ue-eua-acordo-viagens-sem-visto-esta",
+      "lang": "PT",
+      "category": "Trends & Disruptions",
+      "region": "Portugal Nationwide",
+      "published_date": "22 Dec 2026",
+      "title": "UE e EUA assinam acordo para manter viagens sem visto para os europeus",
+      "summary": "A União Europeia e os Estados Unidos assinaram um acordo-quadro de partilha de dados para assegurar a continuidade das viagens sem visto ao abrigo do ESTA. Esta medida é crucial para manter a fluidez do tráfego turístico transatlântico de e para Portugal sem perturbações burocráticas adicionais.",
+      "source_name": "TNEWS",
+      "source_url": "https://www.tnews.pt/ue-e-eua-assinam-acordo-para-manter-viagens-sem-visto-para-os-europeus/",
+      "fetched_at": "2026-12-24T14:59:38.922Z"
+    },
+    {
+      "id": "sata-quatro-propostas-azores-airlines",
+      "lang": "PT",
+      "category": "Flights & Routes",
+      "region": "Madeira & Azores",
+      "published_date": "21 Dec 2026",
+      "title": "SATA recebeu quatro propostas firmes pela Azores Airlines",
+      "summary": "O processo de privatização da Azores Airlines registou um desenvolvimento importante com a receção de quatro propostas firmes de investidores. O desfecho desta operação influenciará diretamente a conectividade aérea e a autonomia estratégica do arquipélago dos Açores.",
+      "source_name": "ECO",
+      "source_url": "https://eco.sapo.pt/2026/12/21/sata-recebeu-quatro-propostas-firmes-pela-azores-airlines/",
+      "fetched_at": "2026-12-24T14:59:38.922Z"
+    },
+    {
+      "id": "braztoa-convencao-alentejo-2026",
+      "lang": "PT",
+      "category": "Trends & Disruptions",
+      "region": "Alentejo & Comporta",
+      "published_date": "20 Oct 2026",
+      "title": "Com 80 participantes, Braztoa inicia convenção e imersão em Portugal; veja fotos",
+      "summary": "Profissionais de turismo do Brasil se reuniram em Portugal para debater tendências de mercado e realizar imersões técnicas na região do Alentejo. A DMC pode aproveitar essa aproximação para estruturar novos roteiros imersivos voltados a operadores latino-americanos em busca de destinos menos massificados.",
+      "source_name": "Panrotas",
+      "source_url": "https://www.panrotas.com.br/mercado/destinos/2026/10/com-80-participantes-braztoa-inicia-convencao-e-imersao-em-portugal-veja-fotos_232675.html",
+      "fetched_at": "2026-12-24T14:59:38.922Z"
+    },
+    {
+      "id": "w-algarve-vanessa-barragao-christmas",
+      "lang": "PT",
+      "category": "Sustainability & Impact",
+      "region": "Algarve",
+      "published_date": "18 Dec 2026",
+      "title": "W Algarve celebra a época festiva com uma Árvore de Natal sustentável assinada por Vanessa Barragão",
+      "summary": "O W Algarve uniu-se à artista têxtil Vanessa Barragão para expor uma árvore de Natal artesanal feita inteiramente com desperdícios de fios e fibras recicladas, inspirada nos ecossistemas marinhos. Esta parceria artística e de zero desperdício enriquece roteiros de luxo consciente, expondo os clientes a propostas de design local regenerativo.",
+      "source_name": "Green Savers",
+      "source_url": "https://greensavers.sapo.pt/w-algarve-celebra-a-epoca-festiva-com-uma-arvore-de-natal-sustentavel-assinada-por-vanessa-barragao/",
+      "fetched_at": "2026-12-24T14:59:38.922Z"
+    },
+    {
+      "id": "turismo-portugal-climatised-refuges",
+      "lang": "PT",
+      "category": "Sustainability & Impact",
+      "region": "Portugal Nationwide",
+      "published_date": "14 Oct 2026",
+      "title": "Turismo de Portugal financia três projetos de Refúgios Climáticos no valor de 210 mil euros",
+      "summary": "O Turismo de Portugal atribuiu financiamento para criar a rede oficial de Refúgios Climáticos públicos e interiores em zonas urbanas e rurais para mitigar impactos de ondas de calor. O projeto ajuda os planeadores de viagens a redesenhar percursos urbanos seguros e confortáveis para clientes em épocas de temperaturas extremas.",
+      "source_name": "Green Savers",
+      "source_url": "https://greensavers.sapo.pt/turismo-de-portugal-financia-tres-projetos-de-refugios-climaticos-no-valor-de-210-mil-euros/",
+      "fetched_at": "2026-12-24T14:59:38.922Z"
+    },
     {
       "id": "comporta-quinta-do-lago-mckinsey-2026",
       "lang": "PT",
@@ -1127,78 +1199,6 @@
       "summary": "Condé Nast Traveler features southwest Portugal's Rota Vicentina corridor, highlighting slow-travel highlights from coastal walks to local craft traditions. It serves as a vital blueprint for luxury DMCs crafting authentic, off-the-beaten-path Alentejo itineraries.",
       "source_name": "Condé Nast Traveler",
       "source_url": "https://www.rotavicentina.com/",
-      "fetched_at": "2026-12-12T23:17:15.802Z"
-    },
-    {
-      "id": "lisboa-concentra-pernoites-americas",
-      "lang": "PT",
-      "category": "Trends & Disruptions",
-      "region": "Lisboa",
-      "published_date": "23 Nov 2026",
-      "title": "Lisboa concentra a metade dos pernoites de brasileiros e forte demanda dos EUA e Canadá em Portugal",
-      "summary": "Dados oficiais mostram que a Grande Lisboa concentrou quase metade das pernoites de turistas brasileiros (49,2%), além de liderar expressivamente entre visitantes dos Estados Unidos (44,5%) e Canadá (40,4%). DMCs devem utilizar esses dados para estruturar pacotes urbanos customizados e balancear a estadia inicial com escapadas regionais menos adensadas.",
-      "source_name": "Panrotas",
-      "source_url": "https://www.panrotas.com.br/mercado/destinos/2026/11/lisboa-concentra-a-metade-dos-pernoites-de-brasileiros-em-portugal/213565",
-      "fetched_at": "2026-12-12T23:17:15.802Z"
-    },
-    {
-      "id": "teresa-perez-guia-portugal-2026",
-      "lang": "PT",
-      "category": "Experiences",
-      "region": "Portugal Nationwide",
-      "published_date": "25 Nov 2026",
-      "title": "Teresa Perez lança guia de viagem com mais de 200 atrativos de Portugal focado em alto padrão",
-      "summary": "A operadora de luxo brasileira lançou um guia abrangente mapeando 15 regiões portuguesas com foco em design, arquitetura, enoturismo no Douro e experiências exclusivas. O material serve como excelente referência para DMCs refinarem roteiros sob medida voltados ao público sul-americano de alto poder aquisitivo.",
-      "source_name": "Panrotas",
-      "source_url": "https://www.panrotas.com.br/viagens-de-luxo/operadoras/2026/11/teresa-perez-lanca-guia-de-viagem-com-mais-de-200-atrativos-de-portugal/213600",
-      "fetched_at": "2026-12-12T23:17:15.802Z"
-    },
-    {
-      "id": "lufthansa-jfk-t6-star-alliance-hub",
-      "lang": "EN",
-      "category": "Flights & Routes",
-      "region": "Portugal Nationwide",
-      "published_date": "2 Dec 2026",
-      "title": "Lufthansa's new JFK Terminal 6 First, Business lounges to anchor major transatlantic carriers",
-      "summary": "The opening of New York JFK’s Terminal 6 establishes a major new infrastructure hub housing transatlantic partners like TAP Air Portugal to streamline connections. Portuguese DMCs targeting North American luxury travelers should monitor these terminal enhancements for seamless multi-segment routing.",
-      "source_name": "Executive Traveller",
-      "source_url": "https://www.executivetraveller.com/news/lufthansa-new-jfk-terminal-6-first-business-lounges",
-      "fetched_at": "2026-12-12T23:17:15.802Z"
-    },
-    {
-      "id": "oecd-cpi-tourism-value-europe",
-      "lang": "EN",
-      "category": "Trends & Disruptions",
-      "region": "Portugal Nationwide",
-      "published_date": "16 Sep 2026",
-      "title": "Travel & Tourism Development Index 2026: Balancing Cost, Infrastructure and Service Quality",
-      "summary": "Recent OECD data highlights that rising accommodation and restaurant consumer price indices across Western Europe place pressure on destinations to justify pricing through superior infrastructure and destination management. DMCs must emphasize deep experiential value and service reliability to non-EU long-haul clients facing higher regional costs.",
-      "source_name": "World Economic Forum",
-      "source_url": "https://www.weforum.org/publications/travel-tourism-development-index-2026/",
-      "fetched_at": "2026-12-12T23:17:15.802Z"
-    },
-    {
-      "id": "governo-fixa-meta-renovavel-2030",
-      "lang": "PT",
-      "category": "Sustainability & Impact",
-      "region": "Portugal Nationwide",
-      "published_date": "7 Dec 2026",
-      "title": "Governo fixa meta de 49% de energia renovável em Portugal até 2030",
-      "summary": "O Decreto-Lei n.º 219-A/2026, publicado a 3 de dezembro, estabelece novas metas e obrigações para acelerar a utilização de energias renováveis nos transportes, na indústria e nos edifícios. Esta regulamentação orienta os operadores turísticos e fornecedores de mobilidade na transição energética da frota e infraestruturas em Portugal.",
-      "source_name": "Green Savers",
-      "source_url": "https://greensavers.sapo.pt/governo-fixa-meta-de-49-de-energia-renovavel-em-portugal-ate-2030/",
-      "fetched_at": "2026-12-12T23:17:15.802Z"
-    },
-    {
-      "id": "campos-ferias-natal-zoo-santo-inacio",
-      "lang": "PT",
-      "category": "Conservation & Biodiversity",
-      "region": "Porto & North",
-      "published_date": "3 Dec 2026",
-      "title": "Seis dias na pele de um tratador: regressam os Campos de Férias de Natal do Zoo Santo Inácio",
-      "summary": "O Zoo Santo Inácio, situado a 10 minutos do Porto, promove programas educativos e de conservação de biodiversidade direcionados para as férias de Natal de 2026. A iniciativa constitui uma excelente opção de turismo familiar e comunitário para integrar em itinerários locais com foco pedagógico.",
-      "source_name": "Green Savers",
-      "source_url": "https://greensavers.sapo.pt/seis-dias-na-pele-de-um-tratador-regressam-os-campos-de-ferias-de-natal-do-zoo-santo-inacio/",
       "fetched_at": "2026-12-12T23:17:15.802Z"
     }
   ]
