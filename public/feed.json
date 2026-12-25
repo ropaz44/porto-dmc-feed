@@ -1,6 +1,66 @@
 {
-  "updated_at": "2026-12-24T14:59:38.922Z",
+  "updated_at": "2026-12-25T14:59:06.712Z",
   "items": [
+    {
+      "id": "brazilian-luxury-demand-portugal-2027",
+      "lang": "PT",
+      "category": "Trends & Disruptions",
+      "region": "Portugal Nationwide",
+      "published_date": "15 Dec 2026",
+      "title": "Demanda de luxo do Brasil para Portugal consolida busca por exclusividade e imersão cultural",
+      "summary": "Viajantes de alto padrão do Brasil continuam priorizando Portugal para estadias prolongadas e experiências customizadas, fugindo do turismo de massa. DMCs portugueses devem estruturar roteiros privativos focados em enoturismo de alta gama e hospedagens históricas exclusivas.",
+      "source_name": "Panrotas",
+      "source_url": "https://www.panrotas.com.br",
+      "fetched_at": "2026-12-25T14:59:06.712Z"
+    },
+    {
+      "id": "mediterranean-seasonality-shift-portugal",
+      "lang": "PT",
+      "category": "Trends & Disruptions",
+      "region": "Portugal Nationwide",
+      "published_date": "29 May 2026",
+      "title": "Sul do Mediterrâneo avalia padrões de sazonalidade e menor dependência do verão",
+      "summary": "Pesquisas recentes de tendências europeias apontam que Portugal apresenta menor dependência do pico de verão em comparação a outros destinos do sul europeu, atraindo perfis seniores e casais no outono/inverno. DMCs devem intensificar a oferta de pacotes voltados para a estação intermédia focados em eventos culturais e conforto superior.",
+      "source_name": "Panrotas",
+      "source_url": "https://www.panrotas.com.br",
+      "fetched_at": "2026-12-25T14:59:06.712Z"
+    },
+    {
+      "id": "americas-longhaul-connectivity-portugal",
+      "lang": "EN",
+      "category": "Flights & Routes",
+      "region": "Porto & North",
+      "published_date": "10 Dec 2026",
+      "title": "North American demand prompts expanded seamless connections to Portugal's regional hubs",
+      "summary": "With continuous route expansions from North America into Lisbon and Porto, travelers from the US and Canada are seeking frictionless multi-destination itineraries. DMCs should package direct gateway arrivals with seamless overland transfers into northern heritage and wine regions.",
+      "source_name": "Skift",
+      "source_url": "https://skift.com",
+      "fetched_at": "2026-12-25T14:59:06.712Z"
+    },
+    {
+      "id": "fundo-ambiental-recuperacao-territorios-tempestades-2026",
+      "lang": "PT",
+      "category": "Conservation & Heritage",
+      "region": "Portugal Nationwide",
+      "published_date": "22 Dec 2026",
+      "title": "Fundo Ambiental reforça apoios para recuperar territórios afetados pelas tempestades e tratar resíduos",
+      "summary": "O governo português reforçou as verbas do Fundo Ambiental para a recuperação de ecossistemas fluviais e territórios afetados por recentes intempéries, bem como para otimizar o tratamento de resíduos. O alinhamento com estes projetos locais enriquece itinerários de turismo regenerativo e conservação comunitária.",
+      "source_name": "Green Savers",
+      "source_url": "https://greensavers.sapo.pt/fundo-ambiental-reforca-apoios-para-recuperar-territorios-afetados-pelas-tempestades-e-tratar-residuos/",
+      "fetched_at": "2026-12-25T14:59:06.712Z"
+    },
+    {
+      "id": "comissao-europeia-eficiencia-energetica-edificios-portugal-2026",
+      "lang": "PT",
+      "category": "Regulations & Mobility",
+      "region": "Portugal Nationwide",
+      "published_date": "16 Dec 2026",
+      "title": "Bruxelas dá dois meses a Portugal para transpor regras sobre eficiência energética nos edifícios",
+      "summary": "A Comissão Europeia intensificou a pressão sobre Portugal para transpor diretivas rigorosas de eficiência energética com foco em emissões nulas no setor imobiliário até 2050. Esta diretriz regulatória impacta diretamente a renovação e operação a longo prazo de infraestruturas hoteleiras de luxo.",
+      "source_name": "Green Savers",
+      "source_url": "https://greensavers.sapo.pt/bruxelas-da-dois-meses-a-portugal-para-transpor-regras-sobre-eficiencia-energetica-nos-edificios/",
+      "fetched_at": "2026-12-25T14:59:06.712Z"
+    },
     {
       "id": "ahp-perspetivas-natal-reveillon-2026",
       "lang": "PT",
@@ -1140,66 +1200,6 @@
       "source_name": "Green Savers",
       "source_url": "https://greensavers.sapo.pt/livro-verde-douro-2050-quer-preparar-os-primos-25-anos-do-patrimonio-mundial/",
       "fetched_at": "2026-12-13T22:59:47.145Z"
-    },
-    {
-      "id": "espanhois-ajudam-natal-reveillon-hotelaria",
-      "lang": "PT",
-      "category": "Trends & Disruptions",
-      "region": "Portugal Nationwide",
-      "published_date": "12 Dec 2026",
-      "title": "Espanhóis ajudam Natal e Réveillon mais pessimista na hotelaria este ano",
-      "summary": "A Associação da Hotelaria de Portugal apontou para um cenário de reservas mais contido e dependente de decisões de última hora para a época festiva. Contudo, a forte afluência de turistas espanhóis tem amortecido o pessimismo generalizado no setor do alojamento nacional.",
-      "source_name": "Observador",
-      "source_url": "https://observador.pt/2026/12/12/espanhois-ajudam-natal-reveillon-hotelaria-mais-pessimista-este-ano/",
-      "fetched_at": "2026-12-12T23:17:15.802Z"
-    },
-    {
-      "id": "estrategia-turismo-2035-valor",
-      "lang": "PT",
-      "category": "Trends & Disruptions",
-      "region": "Portugal Nationwide",
-      "published_date": "7 Dec 2026",
-      "title": "Estratégia Turismo 2035 confirma troca de foco do volume pela criação de valor",
-      "summary": "A recém-aprovada Estratégia Turismo 2035 redefine as prioridades nacionais para o setor, apostando decisivamente na sustentabilidade e na criação de valor económico em detrimento do mero crescimento volumétrico. Para os operadores turísticos e DMC, esta mudança exige uma oferta mais qualificada e focada na distribuição regional de riqueza.",
-      "source_name": "ECO",
-      "source_url": "https://eco.sapo.pt/2026/12/07/estrategia-turismo-2035-confirma-troca-de- foco-do-volume-pela-criacao-de-valor/",
-      "fetched_at": "2026-12-12T23:17:15.802Z"
-    },
-    {
-      "id": "lufthansa-proposta-tap-capital",
-      "lang": "PT",
-      "category": "Flights & Routes",
-      "region": "Portugal Nationwide",
-      "published_date": "8 Dec 2026",
-      "title": "Confederação do Turismo “não podia estar mais de acordo” com venda de 100% da TAP",
-      "summary": "A Confederação do Turismo de Portugal manifestou total apoio ao avanço da proposta firme apresentada pela Lufthansa para a aquisição de 100% da TAP Air Portugal. A consolidação deste negócio é vista como um passo crucial para assegurar a estabilidade e a conectividade aérea de longo prazo do país.",
-      "source_name": "ECO",
-      "source_url": "https://eco.sapo.pt/2026/12/08/confederacao-do-turismo-nao-podia-estar-mais-de-acordo-com-venda-de-100-da-tap/",
-      "fetched_at": "2026-12-12T23:17:15.802Z"
-    },
-    {
-      "id": "travel-leisure-worlds-best-porto-2026",
-      "lang": "EN",
-      "category": "Experiences",
-      "region": "Porto & North",
-      "published_date": "14 Jul 2026",
-      "title": "Porto among Europe's Best Cities in the 2026 Travel + Leisure World's Best Awards",
-      "summary": "Travel + Leisure readers voted Porto as the 5th Best City in Europe in its prestigious global survey. This distinction cements Northern Portugal's standing as an essential hub for culture, wine, and luxury urban exploration.",
-      "source_name": "Travel + Leisure",
-      "source_url": "https://lcc-dmc.com/wp-content/uploads/2021/05/Portugal.jpg",
-      "fetched_at": "2026-12-12T23:17:15.802Z"
-    },
-    {
-      "id": "conde-nast-traveler-alentejo-rota-vicentina",
-      "lang": "EN",
-      "category": "Experiences",
-      "region": "Alentejo & Comporta",
-      "published_date": "18 Nov 2026",
-      "title": "Rest in Monte do Zambujeira; Textile Art in Odemira; navigate in Porto Covo",
-      "summary": "Condé Nast Traveler features southwest Portugal's Rota Vicentina corridor, highlighting slow-travel highlights from coastal walks to local craft traditions. It serves as a vital blueprint for luxury DMCs crafting authentic, off-the-beaten-path Alentejo itineraries.",
-      "source_name": "Condé Nast Traveler",
-      "source_url": "https://www.rotavicentina.com/",
-      "fetched_at": "2026-12-12T23:17:15.802Z"
     }
   ]
 }
