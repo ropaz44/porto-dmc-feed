@@ -1,6 +1,78 @@
 {
-  "updated_at": "2026-12-25T14:59:06.712Z",
+  "updated_at": "2026-12-26T14:22:08.091Z",
   "items": [
+    {
+      "id": "guardian-alentejo-autumn",
+      "lang": "EN",
+      "category": "Experiences",
+      "region": "Alentejo & Comporta",
+      "published_date": "5 Nov 2025",
+      "title": "Autumn in Alentejo: ancient city sites and golden vineyards in Portugal",
+      "summary": "The Guardian highlights the golden vineyards, ancient history, and boutique organic wine estates of the Alentejo region, such as Fitapreta Winery. This serves as a vital slow-travel blueprint for luxury itineraries emphasizing wine immersion and cultural depth away from crowded tourist centers.",
+      "source_name": "The Guardian Travel",
+      "source_url": "https://www.theguardian.com/travel/article/2025/nov/05/autumn-in-alentejo-ancient-city-sites-and-golden-vineyards-in-portugal",
+      "fetched_at": "2026-12-26T14:22:08.091Z"
+    },
+    {
+      "id": "guardian-southwest-coast",
+      "lang": "EN",
+      "category": "Experiences",
+      "region": "Algarve",
+      "published_date": "19 May 2025",
+      "title": "Our perfect slice of Portugal: a family holiday on 'the best beach in the world'",
+      "summary": "The Guardian spotlights the dramatic, less-populated borderlands between the Algarve and Alentejo coasts for low-impact coastal exploration. It underscores the value of wild, pristine nature and uncrowded shores for exclusive family travel planning.",
+      "source_name": "The Guardian Travel",
+      "source_url": "https://www.theguardian.com/travel/article/2025/may/19/our-perfect-slice-of-portugal-a-family-holiday-on-the-best-beach-in-the-world",
+      "fetched_at": "2026-12-26T14:22:08.091Z"
+    },
+    {
+      "id": "international-living-portugal-2027",
+      "lang": "EN",
+      "category": "Trends & Disruptions",
+      "region": "Portugal Nationwide",
+      "published_date": "10 Dec 2026",
+      "title": "The 10 Best Countries To Live In 2027—According To An Expat Report From International Living",
+      "summary": "Portugal has climbed back to claim the No. 1 spot in International Living's 2027 Global Retirement Index, signaling a strong wave of North American interest looking for long-term relocation and extended stays. A Portuguese DMC can capitalize on this by designing specialized scouting itineraries and slow-travel immersion packages for prospective North American expats.",
+      "source_name": "Forbes",
+      "source_url": "https://www.forbes.com/sites/laurabegleybloom/2026/12/10/the-10-best-countries-to-live-in-2027according-to-an-expat-report-from-international-living/",
+      "fetched_at": "2026-12-26T14:22:08.091Z"
+    },
+    {
+      "id": "oecd-global-tourism-trends-costs",
+      "lang": "PT",
+      "category": "Trends & Disruptions",
+      "region": "Portugal Nationwide",
+      "published_date": "03 Jul 2026",
+      "title": "Turismo global segue crescendo, mas guerra afeta fluxos e eleva custos em 2026",
+      "summary": "O relatório da OCDE aponta que pressões geopolíticas e custos elevados afetam os fluxos globais de viagens, exigindo que os destinos adaptem estratégias de resiliência e valor. Para um DMC em Portugal, isso reforça a necessidade de antecipar variações orçamentárias de clientes internacionais de longa distância e focar em experiências de alto valor agregado.",
+      "source_name": "PANROTAS",
+      "source_url": "https://www.panrotas.com.br/mercado/economia/2026/07/turismo-global-segue-crescendo-mas-guerra-afeta-fluxos-e-eleva-custos-em-2026_214876.html",
+      "fetched_at": "2026-12-26T14:22:08.091Z"
+    },
+    {
+      "id": "deep-luxury-travel-trend-comporta",
+      "lang": "EN",
+      "category": "Hotels",
+      "region": "Alentejo & Comporta",
+      "published_date": "19 Nov 2025",
+      "title": "Deep Luxury Is The Travel Trend That Will Set The Tone For 2026",
+      "summary": "Affluent travelers are moving past material excess toward sensory design, heritage connections, and low-density sanctuaries such as new independent properties opening near Comporta. DMCs should design private itineraries emphasizing seclusion, nature reserves, and human-centric local craftsmanship for high-net-worth clients.",
+      "source_name": "Forbes",
+      "source_url": "https://www.forbes.com/sites/angelinavillaclarke/2025/11/19/deep-luxury-is-the-travel-trend-that-will-set-the-tone-for-2026/",
+      "fetched_at": "2026-12-26T14:22:08.091Z"
+    },
+    {
+      "id": "quercus-balanco-ambiental-2026",
+      "lang": "PT",
+      "category": "Conservation",
+      "region": "Portugal Nationwide",
+      "published_date": "24 Dec 2026",
+      "title": "Lamas, aterros, centros de dados e COP31: o pior de 2026 no balanço ambiental da Quercus",
+      "summary": "No balanço ambiental anual, a Quercus destacou desafios críticos na gestão de resíduos e na pressão urbanística sobre os recursos hídricos e naturais em Portugal. Estes dados alertam os DMC para a necessidade de auditar cuidadosamente as práticas ecológicas locais dos parceiros de cadeia de abastecimento.",
+      "source_name": "Green Savers",
+      "source_url": "https://greensavers.sapo.pt/lamas-aterros-centros-de-dados-e-cop31-o-pior-de-2026-no-balanco-ambiental-da-quercus/",
+      "fetched_at": "2026-12-26T14:22:08.091Z"
+    },
     {
       "id": "brazilian-luxury-demand-portugal-2027",
       "lang": "PT",
@@ -1128,78 +1200,6 @@
       "source_name": "PhocusWire",
       "source_url": "https://www.phocuswire.com/phocuswright-publishes-2027-travel-forward-report",
       "fetched_at": "2026-12-15T03:57:15.417Z"
-    },
-    {
-      "id": "explora-journeys-mediterraneo-inverno-2026-2027",
-      "lang": "PT",
-      "category": "Experiences",
-      "region": "Lisboa & Madeira & Azores",
-      "published_date": "30 Mar 2026",
-      "title": "Explora Journeys anuncia temporada de inverno 2026-2027 no Mediterrâneo",
-      "summary": "A coleção de inverno da Explora Journeys destaca pernoites prolongados em Lisboa e na Madeira entre novembro de 2026 e março de 2027, apostando no turismo contemplativo e de baixa estação. Um DMC português pode desenhar experiências terrestres exclusivas em terra para atender a esse fluxo de cruzeiristas de alto padrão em busca de descompressão fora do verão.",
-      "source_name": "Panrotas",
-      "source_url": "https://www.panrotas.com.br/segmentos/cruzeiros/2026/03/explora-journeys-anuncia-temporada-de-inverno-2026-2027-no-mediterraneo/204938",
-      "fetched_at": "2026-12-15T03:57:15.417Z"
-    },
-    {
-      "id": "celestyal-lisbon-premiere",
-      "lang": "PT",
-      "category": "Experiences",
-      "region": "Lisboa",
-      "published_date": "13 Dec 2026",
-      "title": "Celestyal estreia-se em Lisboa e triplica oferta de cruzeiros no Mediterrâneo Ocidental no próximo inverno",
-      "summary": "A Celestyal Cruises realizou a sua primeira escala oficial em Lisboa a 12 de dezembro, integrando a estratégia de expansão da companhia no Mediterrâneo Ocidental. A operação reforça a visibilidade da marca junto dos operadores turísticos nacionais e prepara novos itinerários para o mercado ibérico.",
-      "source_name": "TNews",
-      "source_url": "https://www.tnews.pt/celestyal-estreia-se-em-lisboa-e-triplica-oferta-de-cruzeiros-no-mediterraneo-ocidental-no-proximo-inverno/",
-      "fetched_at": "2026-12-13T22:59:47.145Z"
-    },
-    {
-      "id": "mediterranean-tourism-award-mandziuk",
-      "lang": "EN",
-      "category": "Sustainability & Impact",
-      "region": "Portugal Nationwide",
-      "published_date": "30 Nov 2026",
-      "title": "Glenn Mandziuk zdobywa nagrodę Mediterranean Tourism Award 2026",
-      "summary": "Global sustainable hospitality leadership is pushing destination management organizations to balance commercial interests with host community preservation. DMCs designing itineraries for non-EU long-haul clients should integrate certified sustainable properties and community-centric cultural encounters to meet rising eco-conscious standards.",
-      "source_name": "eTurboNews",
-      "source_url": "https://eturbonews.com/glenn-mandziuk-zdobywa-nagrode-mediterranean-tourism-award-2026/",
-      "fetched_at": "2026-12-13T22:59:47.145Z"
-    },
-    {
-      "id": "schengen-area-business-trip",
-      "lang": "EN",
-      "category": "Trends & Disruptions",
-      "region": "Portugal Nationwide",
-      "published_date": "16 Oct 2018",
-      "title": "What the Schengen Area Zone means for your European business trip",
-      "summary": "Understanding the mechanics of the Schengen Area remains critical for long-haul clients combining Portugal with multi-destination European itineraries. DMCs should smoothly coordinate border entry logistics and seamless internal transits to elevate the luxury friction-free travel experience.",
-      "source_name": "Executive Traveller",
-      "source_url": "https://www.executivetraveller.com/what-the-schengen-area-zone-means-for-your-european-business-trip",
-      "fetched_at": "2026-12-13T22:59:47.145Z"
-    },
-    {
-      "id": "yachting-europe-mediterranean",
-      "lang": "EN",
-      "category": "Gastronomy",
-      "region": "Algarve",
-      "published_date": "1 Aug 2025",
-      "title": "Yachting around Europe, one all-inclusive bite at a time",
-      "summary": "High-net-worth travelers from the Americas and Australasia are demanding hyper-localized culinary components seamlessly integrated into coastal and maritime journeys. DMCs can design specialized coastal excursions featuring regional gastronomy, wine pairings, and private chef experiences that reflect authentic local terroir.",
-      "source_name": "Executive Traveller",
-      "source_url": "https://www.executivetraveller.com/yachting-around-europe-one-all-inclusive-bite-at-a-time",
-      "fetched_at": "2026-12-13T22:59:47.145Z"
-    },
-    {
-      "id": "livro-verde-douro-2050",
-      "lang": "PT",
-      "category": "Sustainability & Impact",
-      "region": "Douro",
-      "published_date": "10 Dec 2026",
-      "title": "Livro Verde Douro 2050 quer preparar os próximos 25 anos do Património Mundial",
-      "summary": "No âmbito das comemorações dos 25 anos do Douro como Património Mundial da UNESCO, arranca formalmente a elaboração do Livro Verde Douro 2050 para moldar o futuro sustentável da região. A iniciativa serve como guia estratégico para operadores turísticos planearem experiências alinhadas com a preservação da paisagem e o clima.",
-      "source_name": "Green Savers",
-      "source_url": "https://greensavers.sapo.pt/livro-verde-douro-2050-quer-preparar-os-primos-25-anos-do-patrimonio-mundial/",
-      "fetched_at": "2026-12-13T22:59:47.145Z"
     }
   ]
 }
