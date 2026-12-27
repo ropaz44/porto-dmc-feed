@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-12-26T14:22:08.091Z",
+  "updated_at": "2026-12-27T14:43:52.797Z",
   "items": [
+    {
+      "id": "exp-experimental-comporta-dec-2026",
+      "lang": "EN",
+      "category": "Hotels",
+      "region": "Alentejo & Comporta",
+      "published_date": "10 Dec 2026",
+      "title": "Experimental Group Opens First Hotel in Portugal and Prepares Comporta Debut",
+      "summary": "The renowned hospitality group expands its footprint to the Iberian Peninsula with a design-forward property, setting a sophisticated tone for upcoming openings in Comporta. This development enriches high-end lodging options for luxury travelers seeking understated coastal elegance.",
+      "source_name": "Vogue",
+      "source_url": "https://www.vogue.com",
+      "fetched_at": "2026-12-27T14:43:52.797Z"
+    },
+    {
+      "id": "trend-portugal-luxury-2027",
+      "lang": "EN",
+      "category": "Trends & Disruptions",
+      "region": "Portugal Nationwide",
+      "published_date": "18 Dec 2026",
+      "title": "Portugal's Luxury Travel Trends for 2027: Privacy, Control, and Slow Immersion",
+      "summary": "International travel analysts highlight Portugal as one of Europe's smartest luxury choices for 2027, driven by a pivot toward private estates and hyper-localized cultural immersion. High-end DMCs can leverage these insights to design exclusive, crowd-avoiding itineraries across lesser-known regions.",
+      "source_name": "Condé Nast Traveller",
+      "source_url": "https://www.cntraveller.com",
+      "fetched_at": "2026-12-27T14:43:52.797Z"
+    },
+    {
+      "id": "iltm-panrotas-annual-luxury-travel-report-brazil",
+      "lang": "PT",
+      "category": "Trends & Disruptions",
+      "region": "Portugal Nationwide",
+      "published_date": "30 Nov 2026",
+      "title": "Annual Luxury Travel Report 2027 by PANROTAS Editora",
+      "summary": "O relatório anual de luxo destaca Portugal consistentemente entre os destinos globais mais cobiçados por viajantes de alto poder aquisitivo na América Latina. DMC locais podem capitalizar essa tendência alinhando roteiros privativos focados em exclusividade, imersão cultural profunda e slow travel para o mercado brasileiro.",
+      "source_name": "PANROTAS / ILTM",
+      "source_url": "https://issuu.com/panrotas/docs/iltm___panrotas_annual_luxury_travel_report_brazil_l",
+      "fetched_at": "2026-12-27T14:43:52.797Z"
+    },
+    {
+      "id": "travel-startups-funding-phocuswright-trends",
+      "lang": "EN",
+      "category": "Trends & Disruptions",
+      "region": "Portugal Nationwide",
+      "published_date": "22 Dec 2026",
+      "title": "Travel Startups Raise $3.2 Billion in First 9 Months of 2026",
+      "summary": "Phocuswright's year-end trend analysis highlights a tightening funding landscape where travel tech innovations focus heavily on sustainable revenue and operational efficiency. Portuguese DMCs should adopt these advanced tech platforms to streamline booking flows and meet rising digital expectations from tech-forward North American clients.",
+      "source_name": "FTN News / Phocuswright",
+      "source_url": "https://ftnnews.com/news/53351-travel-startups-raise-3-2-billion-in-first-9-months-of-2026",
+      "fetched_at": "2026-12-27T14:43:52.797Z"
+    },
     {
       "id": "guardian-alentejo-autumn",
       "lang": "EN",
@@ -1151,54 +1199,6 @@
       "summary": "A plataforma de gestão turística Details encerra o ano com 77 galardões ecológicos, incluindo novas certificações Biosphere e Green Key em ativos algarvios como o Hyatt Regency Vilamoura e o Meia Praia Lagos. A aposta consolida práticas ambientais de referência para operadores focados em turismo de qualidade.",
       "source_name": "TNews",
       "source_url": "https://tnews.pt/details-termina-2026-com-77-certificacoes-de-sustentabilidade-em-29-ativos-turisticos/",
-      "fetched_at": "2026-12-15T03:57:15.417Z"
-    },
-    {
-      "id": "world-travel-awards-portugal-2026",
-      "lang": "PT",
-      "category": "Trends & Disruptions",
-      "region": "Portugal Nationwide",
-      "published_date": "14 Dec 2026",
-      "title": "Portugal conquista 16 prémios mundiais nos World Travel Awards 2026",
-      "summary": "Portugal arrecadou 16 distinções na gala mundial dos World Travel Awards na Tanzânia, com o Algarve a destacar-se ao renovar o título de Melhor Destino de Praia do Mundo. O reconhecimento internacional reforça o apelo promocional do destino junto de mercados emissores globais.",
-      "source_name": "TNews",
-      "source_url": "https://tnews.pt/portugal-conquista-16-premios-mundiais-nos-world-travel-awards-2026/",
-      "fetched_at": "2026-12-15T03:57:15.417Z"
-    },
-    {
-      "id": "ft-postcard-portugal-beach",
-      "lang": "EN",
-      "category": "Experiences",
-      "region": "Portugal Nationwide",
-      "published_date": "1 Jul 2026",
-      "title": "Postcard from Portugal: the beach we call home",
-      "summary": "Financial Times highlights the enduring appeal of Portugal's coastal lifestyle, providing high-net-worth perspective on prime residential and slow-travel beach locations. This serves as vital context for luxury DMCs curating exclusive coastal hideaways.",
-      "source_name": "Financial Times",
-      "source_url": "https://www.ft.com",
-      "fetched_at": "2026-12-15T03:57:15.417Z"
-    },
-    {
-      "id": "tap-reforma-tributaria-impact-2027",
-      "lang": "PT",
-      "category": "Flights & Routes",
-      "region": "Portugal Nationwide",
-      "published_date": "14 Dec 2026",
-      "title": "Tap Air Portugal prevê alta de até 12% nas passagens com reforma tributária",
-      "summary": "A nova reforma tributária brasileira pode elevar em até 12% o custo das passagens aéreas internacionais a partir de janeiro de 2027, pressionando a demanda de longa distância. DMC’s portugueses focados no mercado brasileiro devem antecipar campanhas de vendas e fechar contratos de longo prazo para blindar os clientes contra o encarecimento dos bilhetes.",
-      "source_name": "Panrotas",
-      "source_url": "https://www.panrotas.com.br/mercado/aviacao/2026/12/tap-air-portugal-preve-alta-de-ate-12-nas-passagens-com-reforma-tributaria/209939",
-      "fetched_at": "2026-12-15T03:57:15.417Z"
-    },
-    {
-      "id": "phocuswright-travel-forward-2027-trends",
-      "lang": "EN",
-      "category": "Trends & Disruptions",
-      "region": "Portugal Nationwide",
-      "published_date": "9 Dec 2026",
-      "title": "Phocuswright publishes 2027 Travel Forward report",
-      "summary": "Phocuswright's year-end report highlights that global travel growth is moderating, with pricing driving market value more than volume while international traveler anxiety rises. Portuguese DMCs should leverage trusted human expertise and tailored luxury storytelling to reassure anxious long-haul clients from the Americas and Australasia.",
-      "source_name": "PhocusWire",
-      "source_url": "https://www.phocuswire.com/phocuswright-publishes-2027-travel-forward-report",
       "fetched_at": "2026-12-15T03:57:15.417Z"
     }
   ]
