@@ -1,6 +1,102 @@
 {
-  "updated_at": "2026-12-22T13:56:09.385Z",
+  "updated_at": "2026-12-28T18:15:12.522Z",
   "items": [
+    {
+      "id": "tour-wine-tourism-in-portugal-6-days-alen-123708ee",
+      "operator": "Wine Tourism in Portugal",
+      "title": "6 days Alentejo Luxury Tour",
+      "theme": "Wine, Food & Culture",
+      "regions": [
+        "Alentejo/Comporta",
+        "Lisbon"
+      ],
+      "duration_days": 6,
+      "price_pp_display": "EUR 4,170 pp",
+      "estimated_pp_usd": 4500,
+      "summary": "Immerse yourself in Europe's golden wine region with 5-star accommodations, spa treatments, and exclusive tastings across Alentejo's sun-drenched plains.",
+      "source_url": "https://www.winetourismportugal.com/",
+      "fetched_at": "2026-12-28T18:15:12.522Z"
+    },
+    {
+      "id": "tour-portugal-magik-private-tours-10-day--0dd57388",
+      "operator": "Portugal Magik Private Tours",
+      "title": "10-Day Michelin Star Restaurants Tour of Portugal",
+      "theme": "Food & Culinary",
+      "regions": [
+        "Lisbon",
+        "Porto/North"
+      ],
+      "duration_days": 10,
+      "price_pp_display": "EUR 4,750 pp",
+      "estimated_pp_usd": 5150,
+      "summary": "An ultra-customized private itinerary connecting Portugal's top gastronomic destinations, featuring exclusive dining reservations at premier Michelin-starred venues in Lisbon and Porto. Stays leverage five-star luxury accommodations and private chauffeured transfers.",
+      "source_url": "https://portugal-magik.com/tour/10-day-michelin-star-restaurants-tour-of-portugal/",
+      "fetched_at": "2026-12-28T18:15:12.522Z"
+    },
+    {
+      "id": "tour-luxury-tours-portugal-7-days-luxury--f20bb3f2",
+      "operator": "Luxury Tours Portugal",
+      "title": "7 Days Luxury Tour in Porto and Douro",
+      "theme": "Wine, Food & Culture",
+      "regions": [
+        "Porto/North",
+        "Douro"
+      ],
+      "duration_days": 7,
+      "price_pp_display": "EUR 6,200 pp",
+      "estimated_pp_usd": 6700,
+      "summary": "A private luxury itinerary exploring Porto's historic architecture and the terraced wine estates of the Douro Valley with high-end private vehicle transfers and curated tastings.",
+      "source_url": "https://www.luxurytoursportugal.com/tours/7-days-luxury-tour-in-porto-and-douro",
+      "fetched_at": "2026-12-28T18:15:12.522Z"
+    },
+    {
+      "id": "tour-luxury-tours-portugal-5-days-luxury--0d763915",
+      "operator": "Luxury Tours Portugal",
+      "title": "5 Days Luxury Tour in Lisbon and Comporta",
+      "theme": "Culture & Heritage",
+      "regions": [
+        "Lisbon",
+        "Alentejo/Comporta"
+      ],
+      "duration_days": 5,
+      "price_pp_display": "EUR 6,325 pp",
+      "estimated_pp_usd": 6850,
+      "summary": "Combines the historic neighborhoods and Manueline architecture of Lisbon with the pristine coastal landscapes and relaxed luxury of Comporta.",
+      "source_url": "https://www.luxurytoursportugal.com/tours/5-days-luxury-tour-in-lisbon-and-comporta-portugal",
+      "fetched_at": "2026-12-28T18:15:12.522Z"
+    },
+    {
+      "id": "tour-luxury-tours-portugal-5-days-luxury--defeb3ec",
+      "operator": "Luxury Tours Portugal",
+      "title": "5 Days Luxury Tour in Lisbon",
+      "theme": "Culture & Heritage",
+      "regions": [
+        "Lisbon"
+      ],
+      "duration_days": 5,
+      "price_pp_display": "EUR 6,400 pp",
+      "estimated_pp_usd": 6900,
+      "summary": "An exclusive private cultural exploration of Lisbon focusing on hidden historic gems, fine-dining gastronomy, and premier nearby regional wine cellars.",
+      "source_url": "https://www.luxurytoursportugal.com/tours/5-days-luxury-tour-in-lisbon",
+      "fetched_at": "2026-12-28T18:15:12.522Z"
+    },
+    {
+      "id": "tour-modern-adventure-portugal-culinary-t-b8259d88",
+      "operator": "Modern Adventure",
+      "title": "Portugal Culinary Tour with David Costa",
+      "theme": "Wine, Food & Culture",
+      "regions": [
+        "Lisbon",
+        "Porto/North",
+        "Douro"
+      ],
+      "duration_days": 7,
+      "price_pp_display": "$13,000 pp",
+      "estimated_pp_usd": 13000,
+      "summary": "An upscale chef-hosted culinary adventure featuring Michelin-starred dining, private rabelo boat cruises in the Douro, and hands-on pastel de nata workshops.",
+      "source_url": "https://modernadventure.com/trip/portugal-culinary-tour-david-costa/",
+      "fetched_at": "2026-12-28T18:15:12.522Z"
+    },
     {
       "id": "tour-the-vinho-7-day-guided-tour-of-north-248d82ca",
       "operator": "The Vinho",
