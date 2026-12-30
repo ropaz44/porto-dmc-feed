@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-12-29T15:55:14.668Z",
+  "updated_at": "2026-12-30T15:27:30.093Z",
   "items": [
+    {
+      "id": "palacete-iglesias-hotel-lisboa",
+      "lang": "PT",
+      "category": "Hotels",
+      "region": "Lisboa",
+      "published_date": "21 Dec 2026",
+      "title": "Câmara de Lisboa dá luz verde a novo hotel de cinco estrelas no Palacete Iglésias, no Chiado",
+      "summary": "A Câmara Municipal de Lisboa aprovou a requalificação do histórico Palacete Iglésias, no Chiado, para a instalação de um hotel de cinco estrelas com 106 unidades de alojamento. O projeto de iniciativa privada prevê obras de ampliação e demolição parcial, impulsionando a oferta hoteleira de luxo na capital.",
+      "source_name": "TNEWS",
+      "source_url": "https://tnews.pt/camara-de-lisboa-da-luz-verde-a-novo-hotel-de-cinco-estrelas-no-palacete-iglesias-no-chiado/",
+      "fetched_at": "2026-12-30T15:27:30.093Z"
+    },
+    {
+      "id": "easyjet-greve-dezembro-janeiro-2026",
+      "lang": "PT",
+      "category": "Flights & Routes",
+      "region": "Portugal Nationwide",
+      "published_date": "29 Dec 2026",
+      "title": "EasyJet cancela 280 voos e prevê operar 61% dos voos programados durante a greve",
+      "summary": "Os tripulantes de cabine da easyJet iniciaram uma greve de cinco dias a abranger o período crítico de passagem de ano, forçando a companhia a cancelar centenas de voos em Portugal. Esta paralisação afeta significativamente a conectividade aeroportuária nacional e exige planos de contingência para os viajantes.",
+      "source_name": "Correio da Manhã",
+      "source_url": "https://www.cmjornal.pt/portugal/detalhe/easyjet-cancela-280-voos-e-preve-operar-61-dos-voos-programados-durante-a-greve",
+      "fetched_at": "2026-12-30T15:27:30.093Z"
+    },
+    {
+      "id": "estrategia-turismo-2035-aprovada",
+      "lang": "PT",
+      "category": "Regulations & Policy",
+      "region": "Portugal Nationwide",
+      "published_date": "3 Dec 2026",
+      "title": "Governo Aprova Estratégia Para o Turismo Até 2035 Com Foco na Criação de Valor e no Interior",
+      "summary": "O Conselho de Ministros aprovou a nova Estratégia Turismo 2035, estruturada para impulsionar o desenvolvimento sustentável em territórios de baixa densidade e valorizar as comunidades locais. O plano serve de orientador para operadores criarem experiências imersivas de longo prazo fora dos grandes centros urbanos.",
+      "source_name": "Rádio Festival",
+      "source_url": "https://www.radiofestival.pt/governo-aprova-estrategia-para-o-turismo-ate-2035-com-foco-na-criacao-de-valor-e-no-interior/",
+      "fetched_at": "2026-12-30T15:27:30.093Z"
+    },
+    {
+      "id": "barometro-turismo-ipdt-natal-fim-ano",
+      "lang": "PT",
+      "category": "Sustainability & Impact",
+      "region": "Portugal Nationwide",
+      "published_date": "28 Dec 2026",
+      "title": "Barómetro do Turismo revela que procura externa alavanca otimismo no Natal e Fim de Ano",
+      "summary": "A 78.ª edição do Barómetro do Turismo do IPDT destaca que a procura externa impulsiona o otimismo do setor no fecho de 2026, embora os operadores enfrentem maiores custos operacionais e desafios de capacidade. Os dados ajudam DMCs a antecipar flutuações de preços e a gerir a sustentabilidade económica da rede de fornecedores.",
+      "source_name": "Publituris",
+      "source_url": "https://www.publituris.pt/barometro-do-turismo-revela-que-procura-externa-alavanca-otimismo-no-natal-e-fim-de-ano",
+      "fetched_at": "2026-12-30T15:27:30.093Z"
+    },
     {
       "id": "madeira-festa-fim-ano-2026",
       "lang": "PT",
@@ -1152,54 +1200,6 @@
       "source_name": "Condé Nast Traveler",
       "source_url": "https://www.cntraveler.com",
       "fetched_at": "2026-12-17T14:31:38.334Z"
-    },
-    {
-      "id": "explore-worldwide-slow-travel-portugal-2027",
-      "lang": "EN",
-      "category": "Trends & Disruptions",
-      "region": "Portugal Nationwide",
-      "published_date": "23 Nov 2026",
-      "title": "Travel Trends 2027: Our Annual Report On Where People Go & Why",
-      "summary": "Explore Worldwide's annual report highlights that long-haul travelers from the US, Canada, and Australasia are increasingly favoring sustainable, low-impact, slow-travel itineraries over rushed multi-country dashes. A Portuguese DMC can capitalize on this by structuring off-peak, immersive programs across Lisbon, Porto, and the Alentejo that emphasize local community connection and climate-conscious transit.",
-      "source_name": "Explore Worldwide",
-      "source_url": "https://www.exploreworldwide.com/travel-trends-2027",
-      "fetched_at": "2026-12-17T14:31:38.334Z"
-    },
-    {
-      "id": "uniqueworld-slow-off-season-travel-2026",
-      "lang": "EN",
-      "category": "Experiences",
-      "region": "Lisboa | Porto & North | Alentejo & Comporta",
-      "published_date": "20 Jul 2026",
-      "title": "Why Slow Travel and Off Season Travel Are Gaining Traction in 2026",
-      "summary": "Industry analysis highlights Portugal as a prime destination for slow travel due to its mild winters, deep cultural roots, and outstanding shoulder-season weather. DMCs should design specialized itineraries focusing on authentic regional lifestyle and hidden-season depth for long-haul clients seeking to bypass peak summer crowds.",
-      "source_name": "Uniqueworld",
-      "source_url": "https://www.uniqueworld.com/why-slow-travel-and-off-season-travel-are-gaining-traction-in-2026",
-      "fetched_at": "2026-12-17T14:31:38.334Z"
-    },
-    {
-      "id": "tucasa-luxury-travel-trends-2027",
-      "lang": "EN",
-      "category": "Trends & Disruptions",
-      "region": "Portugal Nationwide",
-      "published_date": "26 Nov 2026",
-      "title": "Luxury Travel Trends for 2027: 7 Shifts to Know",
-      "summary": "Data shows that affluent long-haul travelers from North America and Australasia are prioritizing experiential hospitality, private coastal access, and bespoke wellness over material goods. A Portuguese DMC should leverage this by integrating exclusive high-end nature retreats and private yacht charters into their luxury portfolios.",
-      "source_name": "Tucasa",
-      "source_url": "https://tucasa.ae/luxury-travel-trends-for-2027-7-shifts-to-know",
-      "fetched_at": "2026-12-17T14:31:38.334Z"
-    },
-    {
-      "id": "sky-express-lisboa-atenas",
-      "lang": "PT",
-      "category": "Flights & Routes",
-      "region": "Lisboa",
-      "published_date": "16 Dec 2026",
-      "title": "SKY express quer chegar aos voos diários entre Lisboa e Atenas e prevê superar os 44 mil passageiros em 2026",
-      "summary": "A companhia aérea SKY express ambiciona operar voos diários na rota entre Lisboa e Atenas, antecipando ultrapassar os 44 mil passageiros transportados nesta ligação durante 2026. Este reforço consolida a conectividade aérea direta entre Portugal e a Grécia, impulsionando o fluxo turístico bilateral.",
-      "source_name": "TNews",
-      "source_url": "https://tnews.pt/sky-express-quer-chegar-aos-voos-diarios-entre-lisboa-e-atenas-e-preve-superar-os-44-mil-passageiros-em-2026/",
-      "fetched_at": "2026-12-16T18:12:05.929Z"
     }
   ]
 }
